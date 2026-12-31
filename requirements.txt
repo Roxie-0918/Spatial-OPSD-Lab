@@ -1,4 +1,4 @@
-# Offline verification (`python -X utf8 -B -S verify_924.py`) requires only Python 3.11+ standard library.
+# Offline verification (`python -X utf8 -B -S verify_924.py`) requires only the Python standard library (Python 3.11 recommended for exact float byte-match in phase918).
 # Install the dependencies below only if you plan to re-run GPU training or inference on Qwen3-VL-2B-Instruct.
 
 # Core deep learning & VLM inference/training (tested on PyTorch 2.14.1+cu126 / Transformers 5.24.0)
