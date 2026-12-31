@@ -105,3 +105,7 @@ python -X utf8 -B -S verify_924.py
   - [Phase 8.6 BLINK 换序与灰图偏置](outputs/Spatial-OPSD-Lab/runs/phase86-01/index.html)
   - [Phase 9.4 5×5 外角捷径反事实干预](outputs/Spatial-OPSD-Lab/runs/phase94-01/index.html)
   - [Phase 9.12 规划与逐格裁图对照](outputs/Spatial-OPSD-Lab/runs/phase912-01/index.html)
+
+---
+
+© 2026 Roxie-0918. 本仓库仅用于个人研究记录与求职展示，未经许可请勿直接复用为个人作品。
