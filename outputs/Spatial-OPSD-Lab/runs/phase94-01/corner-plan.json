@@ -1,0 +1,9 @@
+{
+  "source": "1d9939711a9e3acaf5b98402557100c83ba01aeae31dfe44a814dbf89800aab7",
+  "script": "5192ed63c671e968d0b67680595cb5f301195af80a80aa5b580cbca1609f63e8",
+  "batch": 8,
+  "limit": 6,
+  "test": "same two-step prompt and inner answer, exchange the two opposite outer corners",
+  "diagnostic": "follow both outer digits when both differ from the correct inner digit",
+  "exploratory": true
+}

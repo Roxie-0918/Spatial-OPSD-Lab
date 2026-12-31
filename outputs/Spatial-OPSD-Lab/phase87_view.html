@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>灰图校正 · 空间推理实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f2;color:#16333a;font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1100px;margin:auto;padding:36px 4%}h1{font-size:clamp(24px,4vw,40px);line-height:1.3;margin:12px 0}h2{font-size:21px;margin:26px 0 8px}
+header,.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+p{margin:8px 0}small,a{color:#20655b}section{background:#fff;padding:20px;border-radius:12px;margin-top:12px}
+select,button{border:1px solid #b3c9c2;border-radius:6px;background:white;font:inherit;color:inherit;padding:6px 10px;cursor:pointer;max-width:100%}
+.bar{display:grid;align-items:center;grid-template-columns:145px 1fr 68px;gap:12px;margin:11px 0;font-size:14px}
+.track{background:#edf1ef;height:15px;border-radius:4px}i{display:block;height:100%;background:#206f68;border-radius:4px}
+.scroll{overflow:auto;max-height:440px;margin:12px 0}table{width:100%;white-space:nowrap;font-size:14px;border-collapse:collapse;text-align:center}
+td,th{padding:9px;border-bottom:1px solid #e1e7e6}th{background:#173841;color:white;position:sticky;top:0}
+.up{background:#dcf5ea;color:#125436}.down{background:#ffe3d2;color:#832a11}tr:hover{background:#eef4f2}
+#pictures{display:grid;grid-template-columns:1fr 1fr;gap:12px}figure{margin:12px 0}img{width:100%;border-radius:6px}
+@media(max-width:600px){main{padding:16px}section{padding:12px}.bar{grid-template-columns:112px 1fr 50px;gap:6px;font-size:13px}#pictures{grid-template-columns:1fr}}
+</style>
+<main>
+<header><small>SPATIAL-OPSD-LAB　 /　 8.7 – 8.11</small><a href="report.md">完整实验报告</a></header>
+<h1>扣掉灰图偏好，模型能多答对几题？</h1>
+<p>开发集选择了 λ = 0。以下保留 λ = 1 作为完全扣除灰图分数的对照。两者都用首个回答位置的字母分数。</p>
+<section>
+<div class="controls"><b>同一题，两次都选对物体</b>
+<select id="g" aria-label="数据集"><option value="new">NYU 新场景</option><option value="contrast">NYU 同题换图</option><option value="dev">NYU 开发</option><option value="nyu">NYU 旧留出</option><option value="blink">BLINK</option></select></div>
+<div id="bars"></div><small id="note"></small>
+</section>
+<h2>逐题看校正前后</h2>
+<div class="controls">
+<select id="arm" aria-label="模型"><option value="step512">512 步学生</option><option value="base">基座</option></select>
+<select id="filter" aria-label="筛选方式"><option value="change">校正后改选</option><option value="gain">新增双对</option><option value="lost">失去双对</option><option value="all">全部场景</option></select>
+<small id="count"></small><a href="decisions.csv" download>下载逐项分数</a></div>
+<p>每格的两个字母依次是原顺序、换序。绿色表示新增双对，橙色表示失去双对。</p>
+<div class="scroll"><table><thead><tr><th>场景</th><th>原序 A / B</th><th>正解</th><th>原图生成</th><th>灰图生成</th><th>λ=0</th><th>λ=1</th><th>校正后双对</th></tr></thead><tbody id="rows"></tbody></table></div>
+<h2>同题换图 · 换一张照片，正确答案反过来</h2>
+<section><div class="controls"><select id="pair" aria-label="对照组"></select><button id="show">加载本机原图</button></div>
+<p id="pairtext"></p><small>两图题目相同，物体的远近相反。原图仅在本机实验目录可用，离线作品集不含照片。</small><div id="pictures"></div></section>
+<h2>BLINK · 从基座到第 512 步</h2>
+<p>每列满分 124。灰图没有正确答案，灰图选 A 的次数只反映选项偏好。</p>
+<div class="scroll"><table><thead><tr><th>步数</th><th>训练双对 / 7</th><th>原序正确</th><th>换序正确</th><th>双序都对</th><th>回答不一致</th><th>灰图原序选 A</th><th>原序括号开头</th></tr></thead><tbody id="curve"></tbody></table></div>
+<small>仅回看训练过程。第 512 步在本轮评测前已固定。未使用 BLINK 挑选参数。</small>
+</main>
+<script>
+const d=@@DATA@@;
+const $=id=>document.getElementById(id);
+function row(table,values,style=''){const tr=$(table).insertRow();for(const v of values)tr.insertCell().textContent=v;tr.className=style}
+function draw(){
+ const g=$('g').value,a=$('arm').value,f=$('filter').value,v=d.summary[g];
+ $('bars').innerHTML=['base','step512'].map(arm=>['zero','full'].map(mode=>{
+  const n=v[arm][mode].both;
+  return '<div class="bar"><span>'+(arm==='base'?'基座':'512 步学生')+' · λ='+(mode==='zero'?0:1)+'</span><div class="track"><i style="width:'+100*n/v.n+'%;background:'+(mode==='zero'?'#648297':'#167569')+'"></i></div><b>'+n+'/'+v.n+'</b></div>';
+ }).join('')).join('');
+ const c=v[a].full.vs_zero;
+ $('note').textContent='所选模型完全扣除灰图分数后，新增 '+c.gained.length+' 道双对，失去 '+c.lost.length+' 道。';
+ $('rows').replaceChildren();let count=0;
+ for(const r of d.rows){
+  if(r.arm!==a||r.group!==g)continue;
+  const up=c.gained.includes(r.id),down=c.lost.includes(r.id);
+  if((f==='change'&&r.zero===r.rescored)||(f==='gain'&&!up)||(f==='lost'&&!down))continue;
+  row('rows',[r.id,r.A+' / '+r.B,r.gold+r.swap_gold,r.generated,r.gray,r.zero,r.rescored,r.both?'是':'否'],up?'up':down?'down':'');count++;
+ }
+ $('count').textContent='显示 '+count+' / '+v.n+' 道';
+ if(!count)row('rows',['没有符合条件的场景']);
+}
+const matches=d.rows.filter(r=>r.group==='contrast'&&r.arm==='step512');
+for(const r of matches.filter(r=>r.gold==='A')){const o=document.createElement('option');o.value=r.pair;o.textContent='A. '+r.A+' / B. '+r.B;$('pair').appendChild(o)}
+function pair(load){
+ const group=matches.filter(r=>r.pair===$('pair').value).sort((a,b)=>a.gold.localeCompare(b.gold));
+ $('pairtext').textContent=group.map(r=>r.id+'　正解 '+r.gold+'，学生 '+r.generated[0]+'，灰图 '+r.gray[0]).join('　｜　');
+ $('pictures').replaceChildren();
+ if(load)for(const r of group){
+  const figure=document.createElement('figure'),img=document.createElement('img'),title=document.createElement('figcaption');
+  title.textContent=r.id+' · '+r[r.gold]+' 更近';img.alt=r.id;img.onerror=()=>{img.remove();title.textContent+='（未找到本机图片）'};
+  img.src='../nyu-88/images/'+r.id+'.png';figure.append(img,title);$('pictures').appendChild(figure);
+ }
+}
+for(const v of d.curve)row('curve',[v.arm,v.focus,v.orig_correct,v.swap_correct,v.both,v.unstable,v.orig_gray_A,v.orig_format]);
+$('g').onchange=()=>{$('filter').value='all';draw()};$('arm').onchange=draw;$('filter').onchange=draw;
+$('pair').onchange=()=>pair(false);$('show').onclick=()=>pair(true);draw();pair(false);
+</script></html>

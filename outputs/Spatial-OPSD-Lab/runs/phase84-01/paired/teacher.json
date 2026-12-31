@@ -1,0 +1,18 @@
+{
+  "original": {
+    "text": "B",
+    "eos": true,
+    "ids": [
+      33
+    ]
+  },
+  "swapped": {
+    "text": "A. table",
+    "eos": true,
+    "ids": [
+      32,
+      13,
+      1965
+    ]
+  }
+}

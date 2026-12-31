@@ -1,0 +1,10 @@
+{
+  "final_sha256": "e927acc70d7d3109bd67be91b9f037983a48ddf80e4d35cd14d79bc683ccb73a",
+  "steps": 32,
+  "rollouts": 256,
+  "tokens": 290,
+  "teacher_anchor_drift": 0.0,
+  "reload_checked": true,
+  "peak_gib": 4.222230434417725,
+  "seconds": 125.52608229999987
+}

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一个终点 · Phase 9.4</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f2;color:#192f33;font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif}main{max-width:1024px;margin:auto;padding:32px 20px}
+a{color:#096560}header{display:flex;justify-content:space-between;color:#28786e;letter-spacing:.08em;font-size:14px}
+h1{font-size:clamp(26px,4vw,40px);margin:18px 0 5px;letter-spacing:-.025em}h2{font-size:20px}
+section{padding:20px;background:white;border:1px solid #d8e1df;border-radius:16px;margin:18px 0}
+.controls,.nav,.legend{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.nav{margin-left:auto}select,button{font:inherit;background:#f7faf9;color:#214447;border:1px solid #b7cac6;border-radius:8px;padding:6px 10px;cursor:pointer}
+button:hover,button:focus{background:#dcf4ee}.legend{font-size:14px;color:#46605e}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:center}.grid{display:grid;width:min(100%,290px);margin:14px auto;gap:3px}
+.cell{background:#f1f4f3;font:600 clamp(17px,3vw,26px) monospace;display:grid;place-items:center;aspect-ratio:1;border-radius:6px}
+.walk{background:#d4e5f8}.target{background:#146e62;color:white}.swap{box-shadow:inset 0 0 0 3px #df913b}
+p{margin:6px 0 12px}small{color:#526768}table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}td,th{padding:8px 5px;border-bottom:1px solid #e5eae8}
+td:first-child,th:first-child{text-align:left}.ok{color:#09675a;font-weight:700}.bad{color:#aa4828}.active{background:#ecf8f4}
+#moves{font-size:20px;color:#15594f;font-weight:700;margin:16px 0 6px}#summary{overflow:auto}
+@media(max-width:640px){body{font-size:14px}main{padding:16px 10px}section{padding:12px}td,th{padding:6px 3px}.nav{margin-left:0}.boards{gap:7px}#summary table{min-width:470px}}
+</style>
+<main>
+<header><strong>SPATIAL-OPSD / 09.4</strong><a href="report.md">实验报告 ↗</a></header>
+<h1>走对路径，还是只认角落？</h1>
+<p>从中心出发，每次移动一格。切换路径，比较同一组手写数字上的模型回答。</p>
+<section>
+<div class="controls"><select id="task" aria-label="任务">
+<option value="check-outer">独立复核 · 交换同方向外角</option>
+<option value="check-other">独立复核 · 交换无关外角</option>
+<option value="check-inner">独立复核 · 交换正确内格</option>
+<option value="3-short">3×3 · 两步</option><option value="3-detour">3×3 · 绕行四步</option><option value="3-side">3×3 · 三步</option>
+<option value="5-short">5×5 · 内圈两步</option><option value="5-detour">5×5 · 绕行四步</option><option value="5-side">5×5 · 三步</option>
+<option value="5-outer">5×5 · 外角四步</option><option value="corner">5×5 · 只交换外角</option>
+</select><select id="seed" aria-label="训练种子"><option>913</option><option>916</option><option>917</option></select>
+<span class="nav"><button id="prev">上一对</button><span id="index"></span><button id="next">下一对</button></span></div>
+<div id="moves"></div><p id="hint"></p>
+<div class="legend"><span>浅蓝 · 起点和途经格</span><span>深绿 · 正确终点</span><span>橙框 · 交换的格子</span></div>
+<div class="boards"><div>图一<div id="a" class="grid"></div></div><div>图二<div id="b" class="grid"></div></div></div>
+<table><thead><tr><th>模型</th><th>图一回答</th><th>图二回答</th><th>两图都对</th></tr></thead><tbody id="answers"></tbody></table>
+<p id="direct"></p><small>数字为原始标签重绘。颜色仅用于核对，不是模型注意力。模型实际看到的是未标色的手写网格。</small>
+</section>
+<section id="summary"><h2>同一组模型在不同任务上的表现</h2>
+<p>网格按 40 对、镜像定位按 53 对计算两图都对率，计数按 491 题计算准确率。适配器列取三个种子的均值。</p>
+<table><thead><tr><th>任务</th><th>基座</th><th>同对同序</th><th>同对异序</th><th>每图双序</th></tr></thead><tbody id="rates"></tbody></table></section>
+<small><a href="predictions.csv">逐题回答</a>　<a href="corner_pairs.csv">外角干预记录</a>　<a href="intervals.csv">配对区间</a></small>
+</main>
+<script>
+const P=@@DATA@@;
+const el=id=>document.getElementById(id);
+const names={base:"基座",original:"同对同序",mixed:"同对异序",dual:"每图双序"};
+const labels={"3-short":"3×3 两步","3-detour":"3×3 绕行四步","3-side":"3×3 三步","5-short":"5×5 内圈两步","5-detour":"5×5 绕行四步","5-side":"5×5 三步","5-outer":"5×5 外角四步",count:"真实照片计数",coco:"真实照片镜像定位"};
+const move={left:"左",right:"右",up:"上",down:"下"};
+let idx=0;
+function cell(tr,x,cls=""){const c=tr.insertCell();c.textContent=x;c.className=cls}
+function draw(){
+ const choice=el("task").value, probe=choice==="corner", check=choice.startsWith("check-"), mode=choice.split("-")[1], [size,task]=(probe||check?"5-short":choice).split("-"),n=+size;
+ const key=String(idx).padStart(2,"0")+"-"+size+"-",ids=[key+"A",key+(probe||task==="outer"?"C":"B")];
+ let r=P.data[ids[0]+"-"+task],s=probe?r:P.data[ids[1]+"-"+task],grids=ids.map(k=>P.boards[k]);
+ if(check){
+  const samples=["initial",mode].map(v=>P.confirmation[String(idx).padStart(2,"0")+"-"+v]);
+  grids=samples.map(z=>z.grid);
+  [r,s]=samples.map(z=>({moves:z.moves,gold:z.grid[z.inner]}));
+ }
+ let pos=Math.floor(n*n/2),walk=[pos];
+ for(const m of r.moves){pos+=({left:-1,right:1,up:-n,down:n})[m];walk.push(pos)}
+ el("index").textContent=(idx+1)+" / 40";
+ el("moves").textContent="中心 → "+r.moves.map(v=>move[v]).join(" → ")+"　目标在第 "+(Math.floor(pos/n)+1)+" 行第 "+(pos%n+1)+" 列";
+ el("hint").textContent=probe?"探索性检验 · 两张图的答案不变。看模型是否受到外角干扰。":"两张图的问题相同，只交换两个数字。目标格的正确答案随之改变。";
+ if(check)el("hint").textContent=mode==="inner"?"独立测试 · 正确内格发生变化，回答应随之改变。":"独立测试 · 正确内格不变，交换外角不应影响回答。";
+ grids.forEach((g,j)=>{
+  const board=el(j?"b":"a");board.replaceChildren();board.style.gridTemplateColumns="repeat("+size+",1fr)";
+  [...g].forEach((d,k)=>{const c=document.createElement("div");c.className="cell "+(pos===k?"target":walk.includes(k)?"walk":"")+(grids[0][k]!==grids[1][k]?" swap":"");c.textContent=d;board.appendChild(c)})
+ });
+ el("answers").replaceChildren();
+ for(const arm of Object.keys(names)){
+  const k=arm==="base"?"base":arm+"-"+el("seed").value,c=P.corner[k+"-"+idx];
+  const z=P.trace[k+"-"+idx],x=check?z.start:probe?c.answerA:r[k],y=check?z[mode+"_answer"]:probe?c.answerC:s[k],tr=el("answers").insertRow();
+  cell(tr,names[arm]);cell(tr,x||"空",x===r.gold?"ok":"bad");cell(tr,y||"空",y===s.gold?"ok":"bad");
+  cell(tr,x===r.gold&&y===s.gold?"✓":"—");
+ }
+ const coord=task==="detour"?"short":task;
+ el("direct").textContent=probe?"同方向外角数字为 "+[P.corner["base-"+idx].cornerA,P.corner["base-"+idx].cornerC].join(" → ")+(P.corner["base-"+idx].eligible?"。":"。与目标数字有重合，此对不计入追随率。"):"直接提示行列时，基座回答 "+ids.map(k=>P.data[k+"-"+coord+"-coord"].base).join("、")+"。";
+ if(check)el("direct").textContent="正确答案 "+r.gold+" → "+s.gold+"。可切换上方三种独立复核，比较同一张底图的不同交换方式。";
+ el("rates").replaceChildren();
+ for(const [k,title] of Object.entries(labels)){
+  const tr=el("rates").insertRow();if(k===choice)tr.className="active";cell(tr,title);for(const v of P.rates[k])cell(tr,v.toFixed(1)+"%")
+ }
+}
+el("task").onchange=el("seed").onchange=draw;
+el("prev").onclick=()=>{idx=(idx+39)%40;draw()};el("next").onclick=()=>{idx=(idx+1)%40;draw()};draw();
+</script></html>

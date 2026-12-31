@@ -1,0 +1,43 @@
+{
+  "spec": {
+    "seed": 91401,
+    "n": 32,
+    "models": [
+      "base",
+      "correction-913",
+      "correction-916",
+      "correction-917"
+    ],
+    "steps": [
+      5,
+      6
+    ],
+    "batch": 8,
+    "planner_tokens": 512,
+    "direct_tokens": 512,
+    "ocr_tokens": 6,
+    "ocr": "What handwritten digit is shown? Reply with the digit only.",
+    "bootstrap_seed": 91402,
+    "replicates": 5000,
+    "primary": "correction: planned crop minus direct whole-image, both original and edited correct",
+    "other": "opposite-cell negative control, planner success, base, length, strict direct",
+    "scoring": "EOS and last line only for planning and direct. Invalid and missing reads are wrong.",
+    "transfer": "fixed terminal parser; 16 unseen five-step and 16 unseen six-step routes, 32 new boards"
+  },
+  "prior": "abe0545fc8010b66a36184c9ce8b6e38d554ba583dfd84801a1b0fa32926d8bd",
+  "weights": {
+    "base": "base",
+    "correction-913": "05e0de907b84fd2a5860aa2c55498b5d24eeac8d0872ac4706d4b7208eea07b1",
+    "correction-916": "c98613d3d08b34f48a9e3e85eea023b229c5f9ba495f506157f2efa7e825fb43",
+    "correction-917": "1265965a9a91d12a3622d414f721a0d32c0b3e7ddb445d26557ee312b29f1962"
+  },
+  "manifest": "d6af141f80fbd32e15187f76c53428d634c4f4206b900dfdb5ae9fe29ff3168b",
+  "code": {
+    "phase914_design.py": "2f23bfa455358f80cd86689ad27a3faf3a541c63766563d4d5f962f010fc58b1",
+    "phase914_run.py": "6d2e66bd00c9391d35e71a8b2d8dde130d6ce6a01874efcc5990ee8671487f60",
+    "phase913_replay.py": "fdb5c9e574fecc753f0783ca29d635424625e0e7a1daadab9f10e48040f80ebf",
+    "phase913_design.py": "b73ea71d62cdfa460f85717ee98201c34215f42778c81d468c126d1ef8e45271",
+    "phase912_design.py": "d3ec14cc156e45723b5b3bb7638fe45bce7a15e4c2ff006f679bb73c87d269cc",
+    "phase912_run.py": "f28a9e5127b1e9c7f80c1a5db702b35bb0c8fe1b9aa13dd320eb6a4c0a31778b"
+  }
+}

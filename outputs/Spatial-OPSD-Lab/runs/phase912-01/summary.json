@@ -1,0 +1,209 @@
+{
+  "arms": {
+    "correction": {
+      "route": {
+        "pair": 0,
+        "single": 0
+      },
+      "both": {
+        "pair": 0,
+        "single": 0
+      },
+      "center": {
+        "pair": 39.166666666666664,
+        "single": 50.208333333333336
+      },
+      "coordinate": {
+        "pair": 29.166666666666668,
+        "single": 38.958333333333336
+      },
+      "planned": {
+        "pair": 0,
+        "single": 0
+      },
+      "oracle": {
+        "pair": 93.75,
+        "single": 96.875
+      }
+    },
+    "base": {
+      "route": {
+        "pair": 0,
+        "single": 0.625
+      },
+      "both": {
+        "pair": 0,
+        "single": 0
+      },
+      "center": {
+        "pair": 22.5,
+        "single": 28.749999999999996
+      },
+      "coordinate": {
+        "pair": 33.75,
+        "single": 44.375
+      },
+      "planned": {
+        "pair": 0,
+        "single": 0
+      },
+      "oracle": {
+        "pair": 91.25,
+        "single": 95.625
+      }
+    }
+  },
+  "per_model": {
+    "base": {
+      "route": {
+        "pair": 0,
+        "single": 0.625
+      },
+      "both": {
+        "pair": 0,
+        "single": 0
+      },
+      "center": {
+        "pair": 22.5,
+        "single": 28.749999999999996
+      },
+      "coordinate": {
+        "pair": 33.75,
+        "single": 44.375
+      },
+      "planned": {
+        "pair": 0,
+        "single": 0
+      },
+      "oracle": {
+        "pair": 91.25,
+        "single": 95.625
+      }
+    },
+    "correction-913": {
+      "route": {
+        "pair": 0,
+        "single": 0
+      },
+      "both": {
+        "pair": 0,
+        "single": 0
+      },
+      "center": {
+        "pair": 43.75,
+        "single": 52.5
+      },
+      "coordinate": {
+        "pair": 28.749999999999996,
+        "single": 38.75
+      },
+      "planned": {
+        "pair": 0,
+        "single": 0
+      },
+      "oracle": {
+        "pair": 93.75,
+        "single": 96.875
+      }
+    },
+    "correction-916": {
+      "route": {
+        "pair": 0,
+        "single": 0
+      },
+      "both": {
+        "pair": 0,
+        "single": 0
+      },
+      "center": {
+        "pair": 40.0,
+        "single": 49.375
+      },
+      "coordinate": {
+        "pair": 30.0,
+        "single": 39.375
+      },
+      "planned": {
+        "pair": 0,
+        "single": 0
+      },
+      "oracle": {
+        "pair": 93.75,
+        "single": 96.875
+      }
+    },
+    "correction-917": {
+      "route": {
+        "pair": 0,
+        "single": 0
+      },
+      "both": {
+        "pair": 0,
+        "single": 0
+      },
+      "center": {
+        "pair": 33.75,
+        "single": 48.75
+      },
+      "coordinate": {
+        "pair": 28.749999999999996,
+        "single": 38.75
+      },
+      "planned": {
+        "pair": 0,
+        "single": 0
+      },
+      "oracle": {
+        "pair": 93.75,
+        "single": 96.875
+      }
+    }
+  },
+  "scores": {
+    "base": {
+      "short": 0,
+      "side": 0,
+      "detour": 0,
+      "outer": 0
+    },
+    "correction-913": {
+      "short": 0,
+      "side": 0,
+      "detour": 0,
+      "outer": 0
+    },
+    "correction-916": {
+      "short": 0,
+      "side": 0,
+      "detour": 0,
+      "outer": 0
+    },
+    "correction-917": {
+      "short": 0,
+      "side": 0,
+      "detour": 0,
+      "outer": 0
+    }
+  },
+  "paired": {
+    "center-route": [
+      39.17,
+      29.58,
+      48.75
+    ],
+    "oracle-coordinate": [
+      64.58,
+      52.92,
+      75.42
+    ],
+    "planned-oracle": [
+      -93.75,
+      -98.33,
+      -88.75
+    ]
+  },
+  "equal_crops": 0,
+  "disagreements": 0,
+  "syntax_valid": 0,
+  "calls": 1408
+}

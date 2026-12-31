@@ -1,0 +1,185 @@
+{
+  "question": "Which of these two objects is nearer to the camera? Compare their typical visible surface depths.",
+  "answers": {
+    "base": {
+      "original": {
+        "rgb": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.6224593312018546
+        },
+        "reworded": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.5312093733737563
+        },
+        "gray": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.7549149868676283
+        }
+      },
+      "swapped": {
+        "rgb": {
+          "raw": "B",
+          "ended": true,
+          "p_A": 0.4073334000459302
+        },
+        "reworded": {
+          "raw": "B",
+          "ended": true,
+          "p_A": 0.4378234991142019
+        },
+        "gray": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.5312093733737563
+        }
+      }
+    },
+    "single": {
+      "original": {
+        "rgb": {
+          "raw": "B",
+          "ended": true,
+          "p_A": 0.37754066879814546
+        },
+        "reworded": {
+          "raw": "B",
+          "ended": true,
+          "p_A": 0.29421497216298875
+        },
+        "gray": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.5312093733737563
+        }
+      },
+      "swapped": {
+        "rgb": {
+          "raw": "B",
+          "ended": true,
+          "p_A": 0.22270013882530884
+        },
+        "reworded": {
+          "raw": "B",
+          "ended": true,
+          "p_A": 0.24508501313237172
+        },
+        "gray": {
+          "raw": "B",
+          "ended": true,
+          "p_A": 0.32082130082460697
+        }
+      }
+    },
+    "swapped": {
+      "original": {
+        "rgb": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.8354835371034369
+        },
+        "reworded": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.7549149868676283
+        },
+        "gray": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.9046505351008906
+        }
+      },
+      "swapped": {
+        "rgb": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.679178699175393
+        },
+        "reworded": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.7057850278370112
+        },
+        "gray": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.7772998611746911
+        }
+      }
+    },
+    "paired": {
+      "original": {
+        "rgb": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.5926665999540697
+        },
+        "reworded": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.5
+        },
+        "gray": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.7310585786300049
+        }
+      },
+      "swapped": {
+        "rgb": {
+          "raw": "B",
+          "ended": true,
+          "p_A": 0.46879062662624377
+        },
+        "reworded": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.5
+        },
+        "gray": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.5621765008857981
+        }
+      }
+    },
+    "long": {
+      "original": {
+        "rgb": {
+          "raw": "B",
+          "ended": true,
+          "p_A": 0.34864513533394575
+        },
+        "reworded": {
+          "raw": "B",
+          "ended": true,
+          "p_A": 0.34864513533394575
+        },
+        "gray": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.6224593312018546
+        }
+      },
+      "swapped": {
+        "rgb": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.6513548646660542
+        },
+        "reworded": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.6224593312018546
+        },
+        "gray": {
+          "raw": "A",
+          "ended": true,
+          "p_A": 0.6513548646660542
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "key": "vis-916",
+  "protocol": "43676852e6f0aee68beb68ef831bf1f16f2f678604a27c675baaf98bcb6d301b",
+  "initial": "bb505de2e01fe7e0ce459dac71493f2f10c4dc03bcae8657066622aba2499853",
+  "weights": "e971619ce7da7daf2b545de7715fe59715685726e907d25f1dddcc1aab19cd5e",
+  "steps": "55a055896ba149507b4a9d17e4c55979dce9a59aa90a774b8f5cc7123369bdb5",
+  "drift": 0.0,
+  "adapter": "038c44d91aaf004c1f6cddbb777a6d76ac4ab096ab6e03a553d403ecf0561105",
+  "seconds": 14.842999999997119,
+  "peak": 4.460518836975098
+}

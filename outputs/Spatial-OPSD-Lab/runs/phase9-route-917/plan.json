@@ -1,0 +1,36 @@
+{
+  "seed": 917,
+  "train_seed": 914,
+  "eval_seed": 915,
+  "train_pairs": 120,
+  "eval_pairs": 80,
+  "batch_size": 2,
+  "steps": 120,
+  "lr": 0.0001,
+  "weight_decay": 0,
+  "clip": 1,
+  "max_tokens": 6,
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "last_layers": 8
+  },
+  "backbone": "Qwen3-VL-2B-Instruct",
+  "primary": "both images correct on a fresh route pair, one final checkpoint",
+  "controls": [
+    "wording",
+    "locate",
+    "gray"
+  ],
+  "teacher": "frozen base with derived target coordinates",
+  "student": "same RGB with two-step prompt",
+  "loss": "on-policy reverse KL, full vocabulary, EOS excluded",
+  "initial": "802a6eb99412e639dc2d06f3fbf7b9a8654db9f7574c77c5af62d886ef1142b8",
+  "split": "73a7bac28a70a997675cb24eb3f5401e69c3dd95c7c3c0aa3c46db4fa6bff71d",
+  "script": "9fc120d33d26987a149f12af1645c56d50926e0acd5eaedc032019e181c220c8",
+  "source": "f0ce0210e440e1d1f4e22511d099ca4441e58ee3ed46e938d9b15e5876c41123",
+  "train_inputs": {
+    "train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+    "train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c"
+  }
+}

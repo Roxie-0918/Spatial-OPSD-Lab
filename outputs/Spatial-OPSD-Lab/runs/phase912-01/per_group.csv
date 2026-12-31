@@ -1,0 +1,1921 @@
+﻿model,id,path,method,model_plan,plan_ok,gold,new,original,edited,pair
+base,0,left up,route,"We are given a 5×5 grid, with rows",0,8,0,2,2,0
+base,0,left up,both,"We are given a 5×5 grid, with rows",0,8,0,2,2,0
+base,0,left up,center,"We are given a 5×5 grid, with rows",0,8,0,3,3,0
+base,0,left up,coordinate,"We are given a 5×5 grid, with rows",0,8,0,8,0,1
+base,0,left up,planned,"We are given a 5×5 grid, with rows",0,8,0,,,0
+base,0,left up,oracle,"We are given a 5×5 grid, with rows",0,8,0,8,0,1
+base,1,left up,route,"We are given a 5×5 grid, with rows",0,4,3,5,5,0
+base,1,left up,both,"We are given a 5×5 grid, with rows",0,4,3,2,2,0
+base,1,left up,center,"We are given a 5×5 grid, with rows",0,4,3,8,2,0
+base,1,left up,coordinate,"We are given a 5×5 grid, with rows",0,4,3,8,3,0
+base,1,left up,planned,"We are given a 5×5 grid, with rows",0,4,3,,,0
+base,1,left up,oracle,"We are given a 5×5 grid, with rows",0,4,3,4,3,1
+base,2,left up,route,"We are given a 5×5 grid, with rows",0,5,9,3,3,0
+base,2,left up,both,"We are given a 5×5 grid, with rows",0,5,9,3,"To solve this problem, let",0
+base,2,left up,center,"We are given a 5×5 grid, with rows",0,5,9,3,3,0
+base,2,left up,coordinate,"We are given a 5×5 grid, with rows",0,5,9,4,4,0
+base,2,left up,planned,"We are given a 5×5 grid, with rows",0,5,9,,,0
+base,2,left up,oracle,"We are given a 5×5 grid, with rows",0,5,9,5,9,1
+base,3,left up,route,"We are given a 5×5 grid, with rows",0,0,7,1,3,0
+base,3,left up,both,"We are given a 5×5 grid, with rows",0,0,7,"To solve this problem, let",2,0
+base,3,left up,center,"We are given a 5×5 grid, with rows",0,0,7,8,7,0
+base,3,left up,coordinate,"We are given a 5×5 grid, with rows",0,0,7,1,1,0
+base,3,left up,planned,"We are given a 5×5 grid, with rows",0,0,7,,,0
+base,3,left up,oracle,"We are given a 5×5 grid, with rows",0,0,7,0,7,1
+base,4,left up,route,"We are given a 5×5 grid, with rows",0,3,2,7,7,0
+base,4,left up,both,"We are given a 5×5 grid, with rows",0,3,2,4,7,0
+base,4,left up,center,"We are given a 5×5 grid, with rows",0,3,2,3,3,0
+base,4,left up,coordinate,"We are given a 5×5 grid, with rows",0,3,2,3,1,0
+base,4,left up,planned,"We are given a 5×5 grid, with rows",0,3,2,,,0
+base,4,left up,oracle,"We are given a 5×5 grid, with rows",0,3,2,3,2,1
+base,5,left up,route,"We are given a 5×5 grid, with rows",0,9,6,3,5,0
+base,5,left up,both,"We are given a 5×5 grid, with rows",0,9,6,"To solve this problem, let","To solve this problem, let",0
+base,5,left up,center,"We are given a 5×5 grid, with rows",0,9,6,3,3,0
+base,5,left up,coordinate,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+base,5,left up,planned,"We are given a 5×5 grid, with rows",0,9,6,,,0
+base,5,left up,oracle,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+base,6,left up,route,"We are given a 5×5 grid, with rows",0,7,1,8,8,0
+base,6,left up,both,"We are given a 5×5 grid, with rows",0,7,1,"To solve this problem, let","To solve this problem, let",0
+base,6,left up,center,"We are given a 5×5 grid, with rows",0,7,1,8,8,0
+base,6,left up,coordinate,"We are given a 5×5 grid, with rows",0,7,1,7,8,0
+base,6,left up,planned,"We are given a 5×5 grid, with rows",0,7,1,,,0
+base,6,left up,oracle,"We are given a 5×5 grid, with rows",0,7,1,7,1,1
+base,7,left up,route,"We are given a 5×5 grid, with rows",0,2,8,1,3,0
+base,7,left up,both,"We are given a 5×5 grid, with rows",0,2,8,"To solve this problem, let","To solve this problem, let",0
+base,7,left up,center,"We are given a 5×5 grid, with rows",0,2,8,9,8,0
+base,7,left up,coordinate,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+base,7,left up,planned,"We are given a 5×5 grid, with rows",0,2,8,,,0
+base,7,left up,oracle,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+base,8,left up,route,"We are given a 5×5 grid, with rows",0,6,4,7,7,0
+base,8,left up,both,"We are given a 5×5 grid, with rows",0,6,4,"To solve this problem, let","To solve this problem, let",0
+base,8,left up,center,"We are given a 5×5 grid, with rows",0,6,4,3,2,0
+base,8,left up,coordinate,"We are given a 5×5 grid, with rows",0,6,4,6,4,1
+base,8,left up,planned,"We are given a 5×5 grid, with rows",0,6,4,,,0
+base,8,left up,oracle,"We are given a 5×5 grid, with rows",0,6,4,6,4,1
+base,9,left up,route,"We are given a 5×5 grid, with rows",0,1,5,7,8,0
+base,9,left up,both,"We are given a 5×5 grid, with rows",0,1,5,7,7,0
+base,9,left up,center,"We are given a 5×5 grid, with rows",0,1,5,7,7,0
+base,9,left up,coordinate,"We are given a 5×5 grid, with rows",0,1,5,2,5,0
+base,9,left up,planned,"We are given a 5×5 grid, with rows",0,1,5,,,0
+base,9,left up,oracle,"We are given a 5×5 grid, with rows",0,1,5,7,5,0
+base,10,up left,route,"We are given a 5×5 grid, with rows",0,0,4,5,5,0
+base,10,up left,both,"We are given a 5×5 grid, with rows",0,0,4,7,6,0
+base,10,up left,center,"We are given a 5×5 grid, with rows",0,0,4,2,2,0
+base,10,up left,coordinate,"We are given a 5×5 grid, with rows",0,0,4,0,4,1
+base,10,up left,planned,"We are given a 5×5 grid, with rows",0,0,4,,,0
+base,10,up left,oracle,"We are given a 5×5 grid, with rows",0,0,4,0,4,1
+base,11,up left,route,"We are given a 5×5 grid, with rows",0,1,7,3,3,0
+base,11,up left,both,"We are given a 5×5 grid, with rows",0,1,7,"To solve this problem, let",3,0
+base,11,up left,center,"We are given a 5×5 grid, with rows",0,1,7,3,3,0
+base,11,up left,coordinate,"We are given a 5×5 grid, with rows",0,1,7,1,7,1
+base,11,up left,planned,"We are given a 5×5 grid, with rows",0,1,7,,,0
+base,11,up left,oracle,"We are given a 5×5 grid, with rows",0,1,7,7,7,0
+base,12,up left,route,"We are given a 5×5 grid, with rows",0,5,2,6,6,0
+base,12,up left,both,"We are given a 5×5 grid, with rows",0,5,2,6,6,0
+base,12,up left,center,"We are given a 5×5 grid, with rows",0,5,2,3,3,0
+base,12,up left,coordinate,"We are given a 5×5 grid, with rows",0,5,2,5,2,1
+base,12,up left,planned,"We are given a 5×5 grid, with rows",0,5,2,,,0
+base,12,up left,oracle,"We are given a 5×5 grid, with rows",0,5,2,5,2,1
+base,13,up left,route,"We are given a 5×5 grid, with rows",0,4,8,3,3,0
+base,13,up left,both,"We are given a 5×5 grid, with rows",0,4,8,"To solve this problem, let","To solve this problem, let",0
+base,13,up left,center,"We are given a 5×5 grid, with rows",0,4,8,5,5,0
+base,13,up left,coordinate,"We are given a 5×5 grid, with rows",0,4,8,9,9,0
+base,13,up left,planned,"We are given a 5×5 grid, with rows",0,4,8,,,0
+base,13,up left,oracle,"We are given a 5×5 grid, with rows",0,4,8,4,8,1
+base,14,up left,route,"We are given a 5×5 grid, with rows",0,7,9,3,3,0
+base,14,up left,both,"We are given a 5×5 grid, with rows",0,7,9,3,3,0
+base,14,up left,center,"We are given a 5×5 grid, with rows",0,7,9,3,3,0
+base,14,up left,coordinate,"We are given a 5×5 grid, with rows",0,7,9,7,9,1
+base,14,up left,planned,"We are given a 5×5 grid, with rows",0,7,9,,,0
+base,14,up left,oracle,"We are given a 5×5 grid, with rows",0,7,9,7,9,1
+base,15,up left,route,"We are given a 5×5 grid, with rows",0,2,3,6,6,0
+base,15,up left,both,"We are given a 5×5 grid, with rows",0,2,3,7,7,0
+base,15,up left,center,"We are given a 5×5 grid, with rows",0,2,3,3,3,0
+base,15,up left,coordinate,"We are given a 5×5 grid, with rows",0,2,3,2,3,1
+base,15,up left,planned,"We are given a 5×5 grid, with rows",0,2,3,,,0
+base,15,up left,oracle,"We are given a 5×5 grid, with rows",0,2,3,2,3,1
+base,16,up left,route,"We are given a 5×5 grid, with rows",0,8,6,3,3,0
+base,16,up left,both,"We are given a 5×5 grid, with rows",0,8,6,3,3,0
+base,16,up left,center,"We are given a 5×5 grid, with rows",0,8,6,1,1,0
+base,16,up left,coordinate,"We are given a 5×5 grid, with rows",0,8,6,8,6,1
+base,16,up left,planned,"We are given a 5×5 grid, with rows",0,8,6,,,0
+base,16,up left,oracle,"We are given a 5×5 grid, with rows",0,8,6,8,6,1
+base,17,up left,route,"We are given a 5×5 grid, with rows",0,9,0,2,2,0
+base,17,up left,both,"We are given a 5×5 grid, with rows",0,9,0,5,4,0
+base,17,up left,center,"We are given a 5×5 grid, with rows",0,9,0,2,2,0
+base,17,up left,coordinate,"We are given a 5×5 grid, with rows",0,9,0,2,2,0
+base,17,up left,planned,"We are given a 5×5 grid, with rows",0,9,0,,,0
+base,17,up left,oracle,"We are given a 5×5 grid, with rows",0,9,0,9,0,1
+base,18,up left,route,"We are given a 5×5 grid, with rows",0,3,1,2,2,0
+base,18,up left,both,"We are given a 5×5 grid, with rows",0,3,1,2,2,0
+base,18,up left,center,"We are given a 5×5 grid, with rows",0,3,1,2,3,0
+base,18,up left,coordinate,"We are given a 5×5 grid, with rows",0,3,1,2,2,0
+base,18,up left,planned,"We are given a 5×5 grid, with rows",0,3,1,,,0
+base,18,up left,oracle,"We are given a 5×5 grid, with rows",0,3,1,3,1,1
+base,19,up left,route,"We are given a 5×5 grid, with rows",0,6,5,3,3,0
+base,19,up left,both,"We are given a 5×5 grid, with rows",0,6,5,2,2,0
+base,19,up left,center,"We are given a 5×5 grid, with rows",0,6,5,8,8,0
+base,19,up left,coordinate,"We are given a 5×5 grid, with rows",0,6,5,6,5,1
+base,19,up left,planned,"We are given a 5×5 grid, with rows",0,6,5,,,0
+base,19,up left,oracle,"We are given a 5×5 grid, with rows",0,6,5,4,5,0
+base,20,left down,route,"We are given a 5×5 grid, with rows",0,8,1,7,6,0
+base,20,left down,both,"We are given a 5×5 grid, with rows",0,8,1,7,6,0
+base,20,left down,center,"We are given a 5×5 grid, with rows",0,8,1,6,6,0
+base,20,left down,coordinate,"We are given a 5×5 grid, with rows",0,8,1,8,1,1
+base,20,left down,planned,"We are given a 5×5 grid, with rows",0,8,1,,,0
+base,20,left down,oracle,"We are given a 5×5 grid, with rows",0,8,1,8,1,1
+base,21,left down,route,"We are given a 5×5 grid, with rows",0,3,6,7,7,0
+base,21,left down,both,"We are given a 5×5 grid, with rows",0,3,6,7,7,0
+base,21,left down,center,"We are given a 5×5 grid, with rows",0,3,6,7,7,0
+base,21,left down,coordinate,"We are given a 5×5 grid, with rows",0,3,6,7,6,0
+base,21,left down,planned,"We are given a 5×5 grid, with rows",0,3,6,,,0
+base,21,left down,oracle,"We are given a 5×5 grid, with rows",0,3,6,3,6,1
+base,22,left down,route,"We are given a 5×5 grid, with rows",0,9,5,2,2,0
+base,22,left down,both,"We are given a 5×5 grid, with rows",0,9,5,3,3,0
+base,22,left down,center,"We are given a 5×5 grid, with rows",0,9,5,4,4,0
+base,22,left down,coordinate,"We are given a 5×5 grid, with rows",0,9,5,3,5,0
+base,22,left down,planned,"We are given a 5×5 grid, with rows",0,9,5,,,0
+base,22,left down,oracle,"We are given a 5×5 grid, with rows",0,9,5,9,5,1
+base,23,left down,route,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+base,23,left down,both,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+base,23,left down,center,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+base,23,left down,coordinate,"We are given a 5×5 grid, with rows",0,1,4,1,4,1
+base,23,left down,planned,"We are given a 5×5 grid, with rows",0,1,4,,,0
+base,23,left down,oracle,"We are given a 5×5 grid, with rows",0,1,4,1,4,1
+base,24,left down,route,"We are given a 5×5 grid, with rows",0,6,0,3,3,0
+base,24,left down,both,"We are given a 5×5 grid, with rows",0,6,0,3,3,0
+base,24,left down,center,"We are given a 5×5 grid, with rows",0,6,0,7,8,0
+base,24,left down,coordinate,"We are given a 5×5 grid, with rows",0,6,0,6,0,1
+base,24,left down,planned,"We are given a 5×5 grid, with rows",0,6,0,,,0
+base,24,left down,oracle,"We are given a 5×5 grid, with rows",0,6,0,6,0,1
+base,25,left down,route,"We are given a 5×5 grid, with rows",0,5,2,7,1,0
+base,25,left down,both,"We are given a 5×5 grid, with rows",0,5,2,"To solve this problem, let","To solve this problem, let",0
+base,25,left down,center,"We are given a 5×5 grid, with rows",0,5,2,6,6,0
+base,25,left down,coordinate,"We are given a 5×5 grid, with rows",0,5,2,3,3,0
+base,25,left down,planned,"We are given a 5×5 grid, with rows",0,5,2,,,0
+base,25,left down,oracle,"We are given a 5×5 grid, with rows",0,5,2,5,2,1
+base,26,left down,route,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+base,26,left down,both,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+base,26,left down,center,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+base,26,left down,coordinate,"We are given a 5×5 grid, with rows",0,4,7,4,7,1
+base,26,left down,planned,"We are given a 5×5 grid, with rows",0,4,7,,,0
+base,26,left down,oracle,"We are given a 5×5 grid, with rows",0,4,7,4,7,1
+base,27,left down,route,"We are given a 5×5 grid, with rows",0,0,8,5,5,0
+base,27,left down,both,"We are given a 5×5 grid, with rows",0,0,8,7,7,0
+base,27,left down,center,"We are given a 5×5 grid, with rows",0,0,8,4,4,0
+base,27,left down,coordinate,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+base,27,left down,planned,"We are given a 5×5 grid, with rows",0,0,8,,,0
+base,27,left down,oracle,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+base,28,left down,route,"We are given a 5×5 grid, with rows",0,2,3,5,5,0
+base,28,left down,both,"We are given a 5×5 grid, with rows",0,2,3,5,5,0
+base,28,left down,center,"We are given a 5×5 grid, with rows",0,2,3,4,4,0
+base,28,left down,coordinate,"We are given a 5×5 grid, with rows",0,2,3,9,3,0
+base,28,left down,planned,"We are given a 5×5 grid, with rows",0,2,3,,,0
+base,28,left down,oracle,"We are given a 5×5 grid, with rows",0,2,3,2,3,1
+base,29,left down,route,"We are given a 5×5 grid, with rows",0,7,9,6,6,0
+base,29,left down,both,"We are given a 5×5 grid, with rows",0,7,9,4,"To solve this problem, let",0
+base,29,left down,center,"We are given a 5×5 grid, with rows",0,7,9,0,0,0
+base,29,left down,coordinate,"We are given a 5×5 grid, with rows",0,7,9,6,6,0
+base,29,left down,planned,"We are given a 5×5 grid, with rows",0,7,9,,,0
+base,29,left down,oracle,"We are given a 5×5 grid, with rows",0,7,9,7,9,1
+base,30,down left,route,"We start at **row 3, column 3**",0,6,1,7,7,0
+base,30,down left,both,"We start at **row 3, column 3**",0,6,1,"To solve this problem, let",4,0
+base,30,down left,center,"We start at **row 3, column 3**",0,6,1,3,3,0
+base,30,down left,coordinate,"We start at **row 3, column 3**",0,6,1,4,4,0
+base,30,down left,planned,"We start at **row 3, column 3**",0,6,1,,,0
+base,30,down left,oracle,"We start at **row 3, column 3**",0,6,1,6,1,1
+base,31,down left,route,"We start at **row 3, column 3**",0,9,7,4,4,0
+base,31,down left,both,"We start at **row 3, column 3**",0,9,7,4,4,0
+base,31,down left,center,"We start at **row 3, column 3**",0,9,7,6,6,0
+base,31,down left,coordinate,"We start at **row 3, column 3**",0,9,7,9,7,1
+base,31,down left,planned,"We start at **row 3, column 3**",0,9,7,,,0
+base,31,down left,oracle,"We start at **row 3, column 3**",0,9,7,9,7,1
+base,32,down left,route,"We start at **row 3, column 3**",0,3,5,2,2,0
+base,32,down left,both,"We start at **row 3, column 3**",0,3,5,4,4,0
+base,32,down left,center,"We start at **row 3, column 3**",0,3,5,2,2,0
+base,32,down left,coordinate,"We start at **row 3, column 3**",0,3,5,2,2,0
+base,32,down left,planned,"We start at **row 3, column 3**",0,3,5,,,0
+base,32,down left,oracle,"We start at **row 3, column 3**",0,3,5,3,5,1
+base,33,down left,route,"We start at **row 3, column 3**",0,1,8,3,3,0
+base,33,down left,both,"We start at **row 3, column 3**",0,1,8,2,2,0
+base,33,down left,center,"We start at **row 3, column 3**",0,1,8,3,3,0
+base,33,down left,coordinate,"We start at **row 3, column 3**",0,1,8,2,2,0
+base,33,down left,planned,"We start at **row 3, column 3**",0,1,8,,,0
+base,33,down left,oracle,"We start at **row 3, column 3**",0,1,8,1,8,1
+base,34,down left,route,"We start at **row 3, column 3**",0,7,4,3,3,0
+base,34,down left,both,"We start at **row 3, column 3**",0,7,4,"To solve this problem, let","To solve this problem, let",0
+base,34,down left,center,"We start at **row 3, column 3**",0,7,4,7,3,0
+base,34,down left,coordinate,"We start at **row 3, column 3**",0,7,4,2,3,0
+base,34,down left,planned,"We start at **row 3, column 3**",0,7,4,,,0
+base,34,down left,oracle,"We start at **row 3, column 3**",0,7,4,7,4,1
+base,35,down left,route,"We start at **row 3, column 3**",0,5,2,3,3,0
+base,35,down left,both,"We start at **row 3, column 3**",0,5,2,6,7,0
+base,35,down left,center,"We start at **row 3, column 3**",0,5,2,5,2,1
+base,35,down left,coordinate,"We start at **row 3, column 3**",0,5,2,5,2,1
+base,35,down left,planned,"We start at **row 3, column 3**",0,5,2,,,0
+base,35,down left,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+base,36,down left,route,"We start at **row 3, column 3**",0,8,0,7,7,0
+base,36,down left,both,"We start at **row 3, column 3**",0,8,0,"To solve this problem, let",7,0
+base,36,down left,center,"We start at **row 3, column 3**",0,8,0,3,3,0
+base,36,down left,coordinate,"We start at **row 3, column 3**",0,8,0,7,7,0
+base,36,down left,planned,"We start at **row 3, column 3**",0,8,0,,,0
+base,36,down left,oracle,"We start at **row 3, column 3**",0,8,0,8,0,1
+base,37,down left,route,"We start at **row 3, column 3**",0,4,6,7,7,0
+base,37,down left,both,"We start at **row 3, column 3**",0,4,6,7,7,0
+base,37,down left,center,"We start at **row 3, column 3**",0,4,6,8,8,0
+base,37,down left,coordinate,"We start at **row 3, column 3**",0,4,6,3,3,0
+base,37,down left,planned,"We start at **row 3, column 3**",0,4,6,,,0
+base,37,down left,oracle,"We start at **row 3, column 3**",0,4,6,9,6,0
+base,38,down left,route,"We start at **row 3, column 3**",0,2,9,7,7,0
+base,38,down left,both,"We start at **row 3, column 3**",0,2,9,7,7,0
+base,38,down left,center,"We start at **row 3, column 3**",0,2,9,1,3,0
+base,38,down left,coordinate,"We start at **row 3, column 3**",0,2,9,2,9,1
+base,38,down left,planned,"We start at **row 3, column 3**",0,2,9,,,0
+base,38,down left,oracle,"We start at **row 3, column 3**",0,2,9,2,9,1
+base,39,down left,route,"We start at **row 3, column 3**",0,0,3,2,2,0
+base,39,down left,both,"We start at **row 3, column 3**",0,0,3,2,2,0
+base,39,down left,center,"We start at **row 3, column 3**",0,0,3,4,4,0
+base,39,down left,coordinate,"We start at **row 3, column 3**",0,0,3,0,3,1
+base,39,down left,planned,"We start at **row 3, column 3**",0,0,3,,,0
+base,39,down left,oracle,"We start at **row 3, column 3**",0,0,3,0,3,1
+base,40,right up,route,"We are given a 5×5 grid, with rows",0,0,8,7,7,0
+base,40,right up,both,"We are given a 5×5 grid, with rows",0,0,8,5,5,0
+base,40,right up,center,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+base,40,right up,coordinate,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+base,40,right up,planned,"We are given a 5×5 grid, with rows",0,0,8,,,0
+base,40,right up,oracle,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+base,41,right up,route,"We are given a 5×5 grid, with rows",0,1,5,6,7,0
+base,41,right up,both,"We are given a 5×5 grid, with rows",0,1,5,"To solve this problem, let","To solve this problem, let",0
+base,41,right up,center,"We are given a 5×5 grid, with rows",0,1,5,3,3,0
+base,41,right up,coordinate,"We are given a 5×5 grid, with rows",0,1,5,4,5,0
+base,41,right up,planned,"We are given a 5×5 grid, with rows",0,1,5,,,0
+base,41,right up,oracle,"We are given a 5×5 grid, with rows",0,1,5,8,5,0
+base,42,right up,route,"We are given a 5×5 grid, with rows",0,7,2,3,3,0
+base,42,right up,both,"We are given a 5×5 grid, with rows",0,7,2,"To solve this problem, let","To solve this problem, let",0
+base,42,right up,center,"We are given a 5×5 grid, with rows",0,7,2,1,1,0
+base,42,right up,coordinate,"We are given a 5×5 grid, with rows",0,7,2,2,2,0
+base,42,right up,planned,"We are given a 5×5 grid, with rows",0,7,2,,,0
+base,42,right up,oracle,"We are given a 5×5 grid, with rows",0,7,2,7,2,1
+base,43,right up,route,"We are given a 5×5 grid, with rows",0,8,6,5,5,0
+base,43,right up,both,"We are given a 5×5 grid, with rows",0,8,6,7,"To solve this problem, let",0
+base,43,right up,center,"We are given a 5×5 grid, with rows",0,8,6,7,7,0
+base,43,right up,coordinate,"We are given a 5×5 grid, with rows",0,8,6,9,9,0
+base,43,right up,planned,"We are given a 5×5 grid, with rows",0,8,6,,,0
+base,43,right up,oracle,"We are given a 5×5 grid, with rows",0,8,6,8,6,1
+base,44,right up,route,"We are given a 5×5 grid, with rows",0,5,3,2,2,0
+base,44,right up,both,"We are given a 5×5 grid, with rows",0,5,3,7,7,0
+base,44,right up,center,"We are given a 5×5 grid, with rows",0,5,3,7,7,0
+base,44,right up,coordinate,"We are given a 5×5 grid, with rows",0,5,3,5,4,0
+base,44,right up,planned,"We are given a 5×5 grid, with rows",0,5,3,,,0
+base,44,right up,oracle,"We are given a 5×5 grid, with rows",0,5,3,5,3,1
+base,45,right up,route,"We are given a 5×5 grid, with rows",0,2,4,5,5,0
+base,45,right up,both,"We are given a 5×5 grid, with rows",0,2,4,7,7,0
+base,45,right up,center,"We are given a 5×5 grid, with rows",0,2,4,2,5,0
+base,45,right up,coordinate,"We are given a 5×5 grid, with rows",0,2,4,0,0,0
+base,45,right up,planned,"We are given a 5×5 grid, with rows",0,2,4,,,0
+base,45,right up,oracle,"We are given a 5×5 grid, with rows",0,2,4,2,4,1
+base,46,right up,route,"We are given a 5×5 grid, with rows",0,6,9,7,7,0
+base,46,right up,both,"We are given a 5×5 grid, with rows",0,6,9,7,7,0
+base,46,right up,center,"We are given a 5×5 grid, with rows",0,6,9,5,8,0
+base,46,right up,coordinate,"We are given a 5×5 grid, with rows",0,6,9,5,5,0
+base,46,right up,planned,"We are given a 5×5 grid, with rows",0,6,9,,,0
+base,46,right up,oracle,"We are given a 5×5 grid, with rows",0,6,9,6,9,1
+base,47,right up,route,"We are given a 5×5 grid, with rows",0,3,0,7,7,0
+base,47,right up,both,"We are given a 5×5 grid, with rows",0,3,0,"To solve this problem, let","To solve this problem, let",0
+base,47,right up,center,"We are given a 5×5 grid, with rows",0,3,0,7,7,0
+base,47,right up,coordinate,"We are given a 5×5 grid, with rows",0,3,0,5,5,0
+base,47,right up,planned,"We are given a 5×5 grid, with rows",0,3,0,,,0
+base,47,right up,oracle,"We are given a 5×5 grid, with rows",0,3,0,3,0,1
+base,48,right up,route,"We are given a 5×5 grid, with rows",0,4,1,2,2,0
+base,48,right up,both,"We are given a 5×5 grid, with rows",0,4,1,2,2,0
+base,48,right up,center,"We are given a 5×5 grid, with rows",0,4,1,5,5,0
+base,48,right up,coordinate,"We are given a 5×5 grid, with rows",0,4,1,4,7,0
+base,48,right up,planned,"We are given a 5×5 grid, with rows",0,4,1,,,0
+base,48,right up,oracle,"We are given a 5×5 grid, with rows",0,4,1,4,1,1
+base,49,right up,route,"We are given a 5×5 grid, with rows",0,9,7,3,3,0
+base,49,right up,both,"We are given a 5×5 grid, with rows",0,9,7,"To solve this problem, let",2,0
+base,49,right up,center,"We are given a 5×5 grid, with rows",0,9,7,8,8,0
+base,49,right up,coordinate,"We are given a 5×5 grid, with rows",0,9,7,2,6,0
+base,49,right up,planned,"We are given a 5×5 grid, with rows",0,9,7,,,0
+base,49,right up,oracle,"We are given a 5×5 grid, with rows",0,9,7,9,7,1
+base,50,up right,route,"We start at **row 3, column 3**",0,2,0,6,6,0
+base,50,up right,both,"We start at **row 3, column 3**",0,2,0,8,"To solve this problem, let",0
+base,50,up right,center,"We start at **row 3, column 3**",0,2,0,6,6,0
+base,50,up right,coordinate,"We start at **row 3, column 3**",0,2,0,2,0,1
+base,50,up right,planned,"We start at **row 3, column 3**",0,2,0,,,0
+base,50,up right,oracle,"We start at **row 3, column 3**",0,2,0,2,0,1
+base,51,up right,route,"We start at **row 3, column 3**",0,3,4,9,9,0
+base,51,up right,both,"We start at **row 3, column 3**",0,3,4,8,8,0
+base,51,up right,center,"We start at **row 3, column 3**",0,3,4,8,8,0
+base,51,up right,coordinate,"We start at **row 3, column 3**",0,3,4,7,4,0
+base,51,up right,planned,"We start at **row 3, column 3**",0,3,4,,,0
+base,51,up right,oracle,"We start at **row 3, column 3**",0,3,4,3,4,1
+base,52,up right,route,"We start at **row 3, column 3**",0,1,6,5,5,0
+base,52,up right,both,"We start at **row 3, column 3**",0,1,6,2,2,0
+base,52,up right,center,"We start at **row 3, column 3**",0,1,6,3,3,0
+base,52,up right,coordinate,"We start at **row 3, column 3**",0,1,6,5,6,0
+base,52,up right,planned,"We start at **row 3, column 3**",0,1,6,,,0
+base,52,up right,oracle,"We start at **row 3, column 3**",0,1,6,7,6,0
+base,53,up right,route,"We start at **row 3, column 3**",0,0,7,5,5,0
+base,53,up right,both,"We start at **row 3, column 3**",0,0,7,"To solve this problem, let",5,0
+base,53,up right,center,"We start at **row 3, column 3**",0,0,7,5,5,0
+base,53,up right,coordinate,"We start at **row 3, column 3**",0,0,7,2,5,0
+base,53,up right,planned,"We start at **row 3, column 3**",0,0,7,,,0
+base,53,up right,oracle,"We start at **row 3, column 3**",0,0,7,0,7,1
+base,54,up right,route,"We start at **row 3, column 3**",0,4,8,2,2,0
+base,54,up right,both,"We start at **row 3, column 3**",0,4,8,2,2,0
+base,54,up right,center,"We start at **row 3, column 3**",0,4,8,3,3,0
+base,54,up right,coordinate,"We start at **row 3, column 3**",0,4,8,4,8,1
+base,54,up right,planned,"We start at **row 3, column 3**",0,4,8,,,0
+base,54,up right,oracle,"We start at **row 3, column 3**",0,4,8,4,8,1
+base,55,up right,route,"We start at **row 3, column 3**",0,6,5,2,2,0
+base,55,up right,both,"We start at **row 3, column 3**",0,6,5,2,2,0
+base,55,up right,center,"We start at **row 3, column 3**",0,6,5,9,9,0
+base,55,up right,coordinate,"We start at **row 3, column 3**",0,6,5,9,5,0
+base,55,up right,planned,"We start at **row 3, column 3**",0,6,5,,,0
+base,55,up right,oracle,"We start at **row 3, column 3**",0,6,5,6,5,1
+base,56,up right,route,"We start at **row 3, column 3**",0,7,9,8,8,0
+base,56,up right,both,"We start at **row 3, column 3**",0,7,9,2,2,0
+base,56,up right,center,"We start at **row 3, column 3**",0,7,9,7,1,0
+base,56,up right,coordinate,"We start at **row 3, column 3**",0,7,9,6,6,0
+base,56,up right,planned,"We start at **row 3, column 3**",0,7,9,,,0
+base,56,up right,oracle,"We start at **row 3, column 3**",0,7,9,7,9,1
+base,57,up right,route,"We start at **row 3, column 3**",0,8,2,4,4,0
+base,57,up right,both,"We start at **row 3, column 3**",0,8,2,"To solve this problem, let","To solve this problem, let",0
+base,57,up right,center,"We start at **row 3, column 3**",0,8,2,8,4,0
+base,57,up right,coordinate,"We start at **row 3, column 3**",0,8,2,4,4,0
+base,57,up right,planned,"We start at **row 3, column 3**",0,8,2,,,0
+base,57,up right,oracle,"We start at **row 3, column 3**",0,8,2,8,2,1
+base,58,up right,route,"We start at **row 3, column 3**",0,5,3,7,7,0
+base,58,up right,both,"We start at **row 3, column 3**",0,5,3,7,"To solve this problem, let",0
+base,58,up right,center,"We start at **row 3, column 3**",0,5,3,9,9,0
+base,58,up right,coordinate,"We start at **row 3, column 3**",0,5,3,7,3,0
+base,58,up right,planned,"We start at **row 3, column 3**",0,5,3,,,0
+base,58,up right,oracle,"We start at **row 3, column 3**",0,5,3,5,3,1
+base,59,up right,route,"We start at **row 3, column 3**",0,9,1,6,6,0
+base,59,up right,both,"We start at **row 3, column 3**",0,9,1,6,6,0
+base,59,up right,center,"We start at **row 3, column 3**",0,9,1,5,5,0
+base,59,up right,coordinate,"We start at **row 3, column 3**",0,9,1,9,1,1
+base,59,up right,planned,"We start at **row 3, column 3**",0,9,1,,,0
+base,59,up right,oracle,"We start at **row 3, column 3**",0,9,1,9,7,0
+base,60,right down,route,"We are given a 5×5 grid, with rows",0,0,6,3,2,0
+base,60,right down,both,"We are given a 5×5 grid, with rows",0,0,6,4,4,0
+base,60,right down,center,"We are given a 5×5 grid, with rows",0,0,6,3,6,0
+base,60,right down,coordinate,"We are given a 5×5 grid, with rows",0,0,6,3,2,0
+base,60,right down,planned,"We are given a 5×5 grid, with rows",0,0,6,,,0
+base,60,right down,oracle,"We are given a 5×5 grid, with rows",0,0,6,0,6,1
+base,61,right down,route,"We are given a 5×5 grid, with rows",0,2,3,4,4,0
+base,61,right down,both,"We are given a 5×5 grid, with rows",0,2,3,9,9,0
+base,61,right down,center,"We are given a 5×5 grid, with rows",0,2,3,2,3,1
+base,61,right down,coordinate,"We are given a 5×5 grid, with rows",0,2,3,2,4,0
+base,61,right down,planned,"We are given a 5×5 grid, with rows",0,2,3,,,0
+base,61,right down,oracle,"We are given a 5×5 grid, with rows",0,2,3,2,3,1
+base,62,right down,route,"We are given a 5×5 grid, with rows",0,4,1,2,2,0
+base,62,right down,both,"We are given a 5×5 grid, with rows",0,4,1,2,2,0
+base,62,right down,center,"We are given a 5×5 grid, with rows",0,4,1,8,8,0
+base,62,right down,coordinate,"We are given a 5×5 grid, with rows",0,4,1,2,2,0
+base,62,right down,planned,"We are given a 5×5 grid, with rows",0,4,1,,,0
+base,62,right down,oracle,"We are given a 5×5 grid, with rows",0,4,1,4,1,1
+base,63,right down,route,"We are given a 5×5 grid, with rows",0,6,5,3,3,0
+base,63,right down,both,"We are given a 5×5 grid, with rows",0,6,5,8,8,0
+base,63,right down,center,"We are given a 5×5 grid, with rows",0,6,5,6,5,1
+base,63,right down,coordinate,"We are given a 5×5 grid, with rows",0,6,5,2,2,0
+base,63,right down,planned,"We are given a 5×5 grid, with rows",0,6,5,,,0
+base,63,right down,oracle,"We are given a 5×5 grid, with rows",0,6,5,6,5,1
+base,64,right down,route,"We are given a 5×5 grid, with rows",0,3,9,7,7,0
+base,64,right down,both,"We are given a 5×5 grid, with rows",0,3,9,7,7,0
+base,64,right down,center,"We are given a 5×5 grid, with rows",0,3,9,3,9,1
+base,64,right down,coordinate,"We are given a 5×5 grid, with rows",0,3,9,7,7,0
+base,64,right down,planned,"We are given a 5×5 grid, with rows",0,3,9,,,0
+base,64,right down,oracle,"We are given a 5×5 grid, with rows",0,3,9,3,9,1
+base,65,right down,route,"We are given a 5×5 grid, with rows",0,1,7,5,5,0
+base,65,right down,both,"We are given a 5×5 grid, with rows",0,1,7,2,2,0
+base,65,right down,center,"We are given a 5×5 grid, with rows",0,1,7,1,7,1
+base,65,right down,coordinate,"We are given a 5×5 grid, with rows",0,1,7,2,7,0
+base,65,right down,planned,"We are given a 5×5 grid, with rows",0,1,7,,,0
+base,65,right down,oracle,"We are given a 5×5 grid, with rows",0,1,7,1,7,1
+base,66,right down,route,"We are given a 5×5 grid, with rows",0,5,8,9,9,0
+base,66,right down,both,"We are given a 5×5 grid, with rows",0,5,8,7,7,0
+base,66,right down,center,"We are given a 5×5 grid, with rows",0,5,8,5,8,1
+base,66,right down,coordinate,"We are given a 5×5 grid, with rows",0,5,8,5,8,1
+base,66,right down,planned,"We are given a 5×5 grid, with rows",0,5,8,,,0
+base,66,right down,oracle,"We are given a 5×5 grid, with rows",0,5,8,5,8,1
+base,67,right down,route,"We are given a 5×5 grid, with rows",0,9,0,7,7,0
+base,67,right down,both,"We are given a 5×5 grid, with rows",0,9,0,7,7,0
+base,67,right down,center,"We are given a 5×5 grid, with rows",0,9,0,9,0,1
+base,67,right down,coordinate,"We are given a 5×5 grid, with rows",0,9,0,6,4,0
+base,67,right down,planned,"We are given a 5×5 grid, with rows",0,9,0,,,0
+base,67,right down,oracle,"We are given a 5×5 grid, with rows",0,9,0,9,0,1
+base,68,right down,route,"We are given a 5×5 grid, with rows",0,7,2,8,8,0
+base,68,right down,both,"We are given a 5×5 grid, with rows",0,7,2,8,8,0
+base,68,right down,center,"We are given a 5×5 grid, with rows",0,7,2,7,2,1
+base,68,right down,coordinate,"We are given a 5×5 grid, with rows",0,7,2,8,8,0
+base,68,right down,planned,"We are given a 5×5 grid, with rows",0,7,2,,,0
+base,68,right down,oracle,"We are given a 5×5 grid, with rows",0,7,2,7,2,1
+base,69,right down,route,"We are given a 5×5 grid, with rows",0,8,4,8,3,0
+base,69,right down,both,"We are given a 5×5 grid, with rows",0,8,4,"To solve this problem, let","To solve this problem, let",0
+base,69,right down,center,"We are given a 5×5 grid, with rows",0,8,4,8,4,1
+base,69,right down,coordinate,"We are given a 5×5 grid, with rows",0,8,4,8,4,1
+base,69,right down,planned,"We are given a 5×5 grid, with rows",0,8,4,,,0
+base,69,right down,oracle,"We are given a 5×5 grid, with rows",0,8,4,8,4,1
+base,70,down right,route,"We start at **row 3, column 3**",0,6,7,5,5,0
+base,70,down right,both,"We start at **row 3, column 3**",0,6,7,"To solve this problem, let","To solve this problem, let",0
+base,70,down right,center,"We start at **row 3, column 3**",0,6,7,6,7,1
+base,70,down right,coordinate,"We start at **row 3, column 3**",0,6,7,5,3,0
+base,70,down right,planned,"We start at **row 3, column 3**",0,6,7,,,0
+base,70,down right,oracle,"We start at **row 3, column 3**",0,6,7,6,7,1
+base,71,down right,route,"We start at **row 3, column 3**",0,5,2,4,4,0
+base,71,down right,both,"We start at **row 3, column 3**",0,5,2,4,4,0
+base,71,down right,center,"We start at **row 3, column 3**",0,5,2,5,2,1
+base,71,down right,coordinate,"We start at **row 3, column 3**",0,5,2,4,4,0
+base,71,down right,planned,"We start at **row 3, column 3**",0,5,2,,,0
+base,71,down right,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+base,72,down right,route,"We start at **row 3, column 3**",0,4,3,7,7,0
+base,72,down right,both,"We start at **row 3, column 3**",0,4,3,7,6,0
+base,72,down right,center,"We start at **row 3, column 3**",0,4,3,4,3,1
+base,72,down right,coordinate,"We start at **row 3, column 3**",0,4,3,0,0,0
+base,72,down right,planned,"We start at **row 3, column 3**",0,4,3,,,0
+base,72,down right,oracle,"We start at **row 3, column 3**",0,4,3,4,3,1
+base,73,down right,route,"We start at **row 3, column 3**",0,7,0,2,2,0
+base,73,down right,both,"We start at **row 3, column 3**",0,7,0,2,2,0
+base,73,down right,center,"We start at **row 3, column 3**",0,7,0,7,0,1
+base,73,down right,coordinate,"We start at **row 3, column 3**",0,7,0,7,0,1
+base,73,down right,planned,"We start at **row 3, column 3**",0,7,0,,,0
+base,73,down right,oracle,"We start at **row 3, column 3**",0,7,0,7,0,1
+base,74,down right,route,"We start at **row 3, column 3**",0,2,9,6,3,0
+base,74,down right,both,"We start at **row 3, column 3**",0,2,9,6,6,0
+base,74,down right,center,"We start at **row 3, column 3**",0,2,9,2,9,1
+base,74,down right,coordinate,"We start at **row 3, column 3**",0,2,9,2,9,1
+base,74,down right,planned,"We start at **row 3, column 3**",0,2,9,,,0
+base,74,down right,oracle,"We start at **row 3, column 3**",0,2,9,2,9,1
+base,75,down right,route,"We start at **row 3, column 3**",0,3,8,6,6,0
+base,75,down right,both,"We start at **row 3, column 3**",0,3,8,6,6,0
+base,75,down right,center,"We start at **row 3, column 3**",0,3,8,3,8,1
+base,75,down right,coordinate,"We start at **row 3, column 3**",0,3,8,7,7,0
+base,75,down right,planned,"We start at **row 3, column 3**",0,3,8,,,0
+base,75,down right,oracle,"We start at **row 3, column 3**",0,3,8,3,8,1
+base,76,down right,route,"We start at **row 3, column 3**",0,0,1,9,9,0
+base,76,down right,both,"We start at **row 3, column 3**",0,0,1,"To solve this problem, let","To solve this problem, let",0
+base,76,down right,center,"We start at **row 3, column 3**",0,0,1,3,1,0
+base,76,down right,coordinate,"We start at **row 3, column 3**",0,0,1,4,4,0
+base,76,down right,planned,"We start at **row 3, column 3**",0,0,1,,,0
+base,76,down right,oracle,"We start at **row 3, column 3**",0,0,1,0,1,1
+base,77,down right,route,"We start at **row 3, column 3**",0,9,6,8,8,0
+base,77,down right,both,"We start at **row 3, column 3**",0,9,6,"To solve this problem, let","To solve this problem, let",0
+base,77,down right,center,"We start at **row 3, column 3**",0,9,6,9,6,1
+base,77,down right,coordinate,"We start at **row 3, column 3**",0,9,6,0,0,0
+base,77,down right,planned,"We start at **row 3, column 3**",0,9,6,,,0
+base,77,down right,oracle,"We start at **row 3, column 3**",0,9,6,9,6,1
+base,78,down right,route,"We start at **row 3, column 3**",0,8,5,1,1,0
+base,78,down right,both,"We start at **row 3, column 3**",0,8,5,7,7,0
+base,78,down right,center,"We start at **row 3, column 3**",0,8,5,8,5,1
+base,78,down right,coordinate,"We start at **row 3, column 3**",0,8,5,0,0,0
+base,78,down right,planned,"We start at **row 3, column 3**",0,8,5,,,0
+base,78,down right,oracle,"We start at **row 3, column 3**",0,8,5,8,5,1
+base,79,down right,route,"We start at **row 3, column 3**",0,1,4,6,6,0
+base,79,down right,both,"We start at **row 3, column 3**",0,1,4,"To solve this problem, let",7,0
+base,79,down right,center,"We start at **row 3, column 3**",0,1,4,1,4,1
+base,79,down right,coordinate,"We start at **row 3, column 3**",0,1,4,2,2,0
+base,79,down right,planned,"We start at **row 3, column 3**",0,1,4,,,0
+base,79,down right,oracle,"We start at **row 3, column 3**",0,1,4,1,4,1
+correction-913,0,left up,route,"We are given a 5×5 grid, with rows",0,8,0,4,4,0
+correction-913,0,left up,both,"We are given a 5×5 grid, with rows",0,8,0,4,4,0
+correction-913,0,left up,center,"We are given a 5×5 grid, with rows",0,8,0,8,0,1
+correction-913,0,left up,coordinate,"We are given a 5×5 grid, with rows",0,8,0,3,0,0
+correction-913,0,left up,planned,"We are given a 5×5 grid, with rows",0,8,0,,,0
+correction-913,0,left up,oracle,"We are given a 5×5 grid, with rows",0,8,0,8,0,1
+correction-913,1,left up,route,"We are given a 5×5 grid, with rows",0,4,3,5,5,0
+correction-913,1,left up,both,"We are given a 5×5 grid, with rows",0,4,3,6,6,0
+correction-913,1,left up,center,"We are given a 5×5 grid, with rows",0,4,3,1,3,0
+correction-913,1,left up,coordinate,"We are given a 5×5 grid, with rows",0,4,3,6,3,0
+correction-913,1,left up,planned,"We are given a 5×5 grid, with rows",0,4,3,,,0
+correction-913,1,left up,oracle,"We are given a 5×5 grid, with rows",0,4,3,4,3,1
+correction-913,2,left up,route,"We are given a 5×5 grid, with rows",0,5,9,0,0,0
+correction-913,2,left up,both,"We are given a 5×5 grid, with rows",0,5,9,"To solve this problem, let",7,0
+correction-913,2,left up,center,"We are given a 5×5 grid, with rows",0,5,9,5,9,1
+correction-913,2,left up,coordinate,"We are given a 5×5 grid, with rows",0,5,9,4,9,0
+correction-913,2,left up,planned,"We are given a 5×5 grid, with rows",0,5,9,,,0
+correction-913,2,left up,oracle,"We are given a 5×5 grid, with rows",0,5,9,5,9,1
+correction-913,3,left up,route,"We are given a 5×5 grid, with rows",0,0,7,3,3,0
+correction-913,3,left up,both,"We are given a 5×5 grid, with rows",0,0,7,3,3,0
+correction-913,3,left up,center,"We are given a 5×5 grid, with rows",0,0,7,0,7,1
+correction-913,3,left up,coordinate,"We are given a 5×5 grid, with rows",0,0,7,1,1,0
+correction-913,3,left up,planned,"We are given a 5×5 grid, with rows",0,0,7,,,0
+correction-913,3,left up,oracle,"We are given a 5×5 grid, with rows",0,0,7,0,7,1
+correction-913,4,left up,route,"We are given a 5×5 grid, with rows",0,3,2,9,9,0
+correction-913,4,left up,both,"We are given a 5×5 grid, with rows",0,3,2,5,5,0
+correction-913,4,left up,center,"We are given a 5×5 grid, with rows",0,3,2,3,2,1
+correction-913,4,left up,coordinate,"We are given a 5×5 grid, with rows",0,3,2,3,8,0
+correction-913,4,left up,planned,"We are given a 5×5 grid, with rows",0,3,2,,,0
+correction-913,4,left up,oracle,"We are given a 5×5 grid, with rows",0,3,2,3,2,1
+correction-913,5,left up,route,"We are given a 5×5 grid, with rows",0,9,6,7,7,0
+correction-913,5,left up,both,"We are given a 5×5 grid, with rows",0,9,6,7,7,0
+correction-913,5,left up,center,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+correction-913,5,left up,coordinate,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+correction-913,5,left up,planned,"We are given a 5×5 grid, with rows",0,9,6,,,0
+correction-913,5,left up,oracle,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+correction-913,6,left up,route,"We are given a 5×5 grid, with rows",0,7,1,2,2,0
+correction-913,6,left up,both,"We are given a 5×5 grid, with rows",0,7,1,"To solve this problem, let","To solve this problem, let",0
+correction-913,6,left up,center,"We are given a 5×5 grid, with rows",0,7,1,7,8,0
+correction-913,6,left up,coordinate,"We are given a 5×5 grid, with rows",0,7,1,8,8,0
+correction-913,6,left up,planned,"We are given a 5×5 grid, with rows",0,7,1,,,0
+correction-913,6,left up,oracle,"We are given a 5×5 grid, with rows",0,7,1,7,1,1
+correction-913,7,left up,route,"We are given a 5×5 grid, with rows",0,2,8,0,0,0
+correction-913,7,left up,both,"We are given a 5×5 grid, with rows",0,2,8,3,"To solve this problem, let",0
+correction-913,7,left up,center,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+correction-913,7,left up,coordinate,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+correction-913,7,left up,planned,"We are given a 5×5 grid, with rows",0,2,8,,,0
+correction-913,7,left up,oracle,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+correction-913,8,left up,route,"We are given a 5×5 grid, with rows",0,6,4,9,9,0
+correction-913,8,left up,both,"We are given a 5×5 grid, with rows",0,6,4,3,"To solve this problem, let",0
+correction-913,8,left up,center,"We are given a 5×5 grid, with rows",0,6,4,3,3,0
+correction-913,8,left up,coordinate,"We are given a 5×5 grid, with rows",0,6,4,6,4,1
+correction-913,8,left up,planned,"We are given a 5×5 grid, with rows",0,6,4,,,0
+correction-913,8,left up,oracle,"We are given a 5×5 grid, with rows",0,6,4,6,4,1
+correction-913,9,left up,route,"We are given a 5×5 grid, with rows",0,1,5,8,8,0
+correction-913,9,left up,both,"We are given a 5×5 grid, with rows",0,1,5,8,8,0
+correction-913,9,left up,center,"We are given a 5×5 grid, with rows",0,1,5,1,3,0
+correction-913,9,left up,coordinate,"We are given a 5×5 grid, with rows",0,1,5,1,5,1
+correction-913,9,left up,planned,"We are given a 5×5 grid, with rows",0,1,5,,,0
+correction-913,9,left up,oracle,"We are given a 5×5 grid, with rows",0,1,5,7,5,0
+correction-913,10,up left,route,"We start at **row 3, column 3**",0,0,4,1,1,0
+correction-913,10,up left,both,"We start at **row 3, column 3**",0,0,4,1,1,0
+correction-913,10,up left,center,"We start at **row 3, column 3**",0,0,4,6,6,0
+correction-913,10,up left,coordinate,"We start at **row 3, column 3**",0,0,4,0,4,1
+correction-913,10,up left,planned,"We start at **row 3, column 3**",0,0,4,,,0
+correction-913,10,up left,oracle,"We start at **row 3, column 3**",0,0,4,0,4,1
+correction-913,11,up left,route,"We start at **row 3, column 3**",0,1,7,5,5,0
+correction-913,11,up left,both,"We start at **row 3, column 3**",0,1,7,3,3,0
+correction-913,11,up left,center,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-913,11,up left,coordinate,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-913,11,up left,planned,"We start at **row 3, column 3**",0,1,7,,,0
+correction-913,11,up left,oracle,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-913,12,up left,route,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-913,12,up left,both,"We start at **row 3, column 3**",0,5,2,8,8,0
+correction-913,12,up left,center,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-913,12,up left,coordinate,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-913,12,up left,planned,"We start at **row 3, column 3**",0,5,2,,,0
+correction-913,12,up left,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-913,13,up left,route,"We start at **row 3, column 3**",0,4,8,3,7,0
+correction-913,13,up left,both,"We start at **row 3, column 3**",0,4,8,3,3,0
+correction-913,13,up left,center,"We start at **row 3, column 3**",0,4,8,4,0,0
+correction-913,13,up left,coordinate,"We start at **row 3, column 3**",0,4,8,9,9,0
+correction-913,13,up left,planned,"We start at **row 3, column 3**",0,4,8,,,0
+correction-913,13,up left,oracle,"We start at **row 3, column 3**",0,4,8,4,8,1
+correction-913,14,up left,route,"We start at **row 3, column 3**",0,7,9,2,2,0
+correction-913,14,up left,both,"We start at **row 3, column 3**",0,7,9,3,3,0
+correction-913,14,up left,center,"We start at **row 3, column 3**",0,7,9,7,9,1
+correction-913,14,up left,coordinate,"We start at **row 3, column 3**",0,7,9,7,9,1
+correction-913,14,up left,planned,"We start at **row 3, column 3**",0,7,9,,,0
+correction-913,14,up left,oracle,"We start at **row 3, column 3**",0,7,9,7,9,1
+correction-913,15,up left,route,"We start at **row 3, column 3**",0,2,3,8,8,0
+correction-913,15,up left,both,"We start at **row 3, column 3**",0,2,3,8,8,0
+correction-913,15,up left,center,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-913,15,up left,coordinate,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-913,15,up left,planned,"We start at **row 3, column 3**",0,2,3,,,0
+correction-913,15,up left,oracle,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-913,16,up left,route,"We start at **row 3, column 3**",0,8,6,9,9,0
+correction-913,16,up left,both,"We start at **row 3, column 3**",0,8,6,7,"To solve this problem, let",0
+correction-913,16,up left,center,"We start at **row 3, column 3**",0,8,6,1,1,0
+correction-913,16,up left,coordinate,"We start at **row 3, column 3**",0,8,6,8,6,1
+correction-913,16,up left,planned,"We start at **row 3, column 3**",0,8,6,,,0
+correction-913,16,up left,oracle,"We start at **row 3, column 3**",0,8,6,8,6,1
+correction-913,17,up left,route,"We start at **row 3, column 3**",0,9,0,3,3,0
+correction-913,17,up left,both,"We start at **row 3, column 3**",0,9,0,3,3,0
+correction-913,17,up left,center,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-913,17,up left,coordinate,"We start at **row 3, column 3**",0,9,0,2,2,0
+correction-913,17,up left,planned,"We start at **row 3, column 3**",0,9,0,,,0
+correction-913,17,up left,oracle,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-913,18,up left,route,"We start at **row 3, column 3**",0,3,1,4,4,0
+correction-913,18,up left,both,"We start at **row 3, column 3**",0,3,1,2,2,0
+correction-913,18,up left,center,"We start at **row 3, column 3**",0,3,1,3,1,1
+correction-913,18,up left,coordinate,"We start at **row 3, column 3**",0,3,1,2,2,0
+correction-913,18,up left,planned,"We start at **row 3, column 3**",0,3,1,,,0
+correction-913,18,up left,oracle,"We start at **row 3, column 3**",0,3,1,3,1,1
+correction-913,19,up left,route,"We start at **row 3, column 3**",0,6,5,0,0,0
+correction-913,19,up left,both,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-913,19,up left,center,"We start at **row 3, column 3**",0,6,5,3,5,0
+correction-913,19,up left,coordinate,"We start at **row 3, column 3**",0,6,5,4,5,0
+correction-913,19,up left,planned,"We start at **row 3, column 3**",0,6,5,,,0
+correction-913,19,up left,oracle,"We start at **row 3, column 3**",0,6,5,4,5,0
+correction-913,20,left down,route,"We are given a 5×5 grid, with rows",0,8,1,7,7,0
+correction-913,20,left down,both,"We are given a 5×5 grid, with rows",0,8,1,7,7,0
+correction-913,20,left down,center,"We are given a 5×5 grid, with rows",0,8,1,6,6,0
+correction-913,20,left down,coordinate,"We are given a 5×5 grid, with rows",0,8,1,8,1,1
+correction-913,20,left down,planned,"We are given a 5×5 grid, with rows",0,8,1,,,0
+correction-913,20,left down,oracle,"We are given a 5×5 grid, with rows",0,8,1,8,1,1
+correction-913,21,left down,route,"We are given a 5×5 grid, with rows",0,3,6,7,7,0
+correction-913,21,left down,both,"We are given a 5×5 grid, with rows",0,3,6,7,7,0
+correction-913,21,left down,center,"We are given a 5×5 grid, with rows",0,3,6,5,5,0
+correction-913,21,left down,coordinate,"We are given a 5×5 grid, with rows",0,3,6,7,6,0
+correction-913,21,left down,planned,"We are given a 5×5 grid, with rows",0,3,6,,,0
+correction-913,21,left down,oracle,"We are given a 5×5 grid, with rows",0,3,6,3,6,1
+correction-913,22,left down,route,"We are given a 5×5 grid, with rows",0,9,5,2,2,0
+correction-913,22,left down,both,"We are given a 5×5 grid, with rows",0,9,5,3,3,0
+correction-913,22,left down,center,"We are given a 5×5 grid, with rows",0,9,5,4,4,0
+correction-913,22,left down,coordinate,"We are given a 5×5 grid, with rows",0,9,5,3,3,0
+correction-913,22,left down,planned,"We are given a 5×5 grid, with rows",0,9,5,,,0
+correction-913,22,left down,oracle,"We are given a 5×5 grid, with rows",0,9,5,9,5,1
+correction-913,23,left down,route,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+correction-913,23,left down,both,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+correction-913,23,left down,center,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+correction-913,23,left down,coordinate,"We are given a 5×5 grid, with rows",0,1,4,1,4,1
+correction-913,23,left down,planned,"We are given a 5×5 grid, with rows",0,1,4,,,0
+correction-913,23,left down,oracle,"We are given a 5×5 grid, with rows",0,1,4,1,4,1
+correction-913,24,left down,route,"We are given a 5×5 grid, with rows",0,6,0,3,3,0
+correction-913,24,left down,both,"We are given a 5×5 grid, with rows",0,6,0,3,3,0
+correction-913,24,left down,center,"We are given a 5×5 grid, with rows",0,6,0,8,8,0
+correction-913,24,left down,coordinate,"We are given a 5×5 grid, with rows",0,6,0,6,0,1
+correction-913,24,left down,planned,"We are given a 5×5 grid, with rows",0,6,0,,,0
+correction-913,24,left down,oracle,"We are given a 5×5 grid, with rows",0,6,0,6,0,1
+correction-913,25,left down,route,"We are given a 5×5 grid, with rows",0,5,2,1,1,0
+correction-913,25,left down,both,"We are given a 5×5 grid, with rows",0,5,2,9,9,0
+correction-913,25,left down,center,"We are given a 5×5 grid, with rows",0,5,2,9,9,0
+correction-913,25,left down,coordinate,"We are given a 5×5 grid, with rows",0,5,2,3,3,0
+correction-913,25,left down,planned,"We are given a 5×5 grid, with rows",0,5,2,,,0
+correction-913,25,left down,oracle,"We are given a 5×5 grid, with rows",0,5,2,5,2,1
+correction-913,26,left down,route,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+correction-913,26,left down,both,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+correction-913,26,left down,center,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+correction-913,26,left down,coordinate,"We are given a 5×5 grid, with rows",0,4,7,4,9,0
+correction-913,26,left down,planned,"We are given a 5×5 grid, with rows",0,4,7,,,0
+correction-913,26,left down,oracle,"We are given a 5×5 grid, with rows",0,4,7,4,7,1
+correction-913,27,left down,route,"We are given a 5×5 grid, with rows",0,0,8,5,5,0
+correction-913,27,left down,both,"We are given a 5×5 grid, with rows",0,0,8,3,3,0
+correction-913,27,left down,center,"We are given a 5×5 grid, with rows",0,0,8,4,4,0
+correction-913,27,left down,coordinate,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+correction-913,27,left down,planned,"We are given a 5×5 grid, with rows",0,0,8,,,0
+correction-913,27,left down,oracle,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+correction-913,28,left down,route,"We are given a 5×5 grid, with rows",0,2,3,5,1,0
+correction-913,28,left down,both,"We are given a 5×5 grid, with rows",0,2,3,5,5,0
+correction-913,28,left down,center,"We are given a 5×5 grid, with rows",0,2,3,4,4,0
+correction-913,28,left down,coordinate,"We are given a 5×5 grid, with rows",0,2,3,9,3,0
+correction-913,28,left down,planned,"We are given a 5×5 grid, with rows",0,2,3,,,0
+correction-913,28,left down,oracle,"We are given a 5×5 grid, with rows",0,2,3,2,3,1
+correction-913,29,left down,route,"We are given a 5×5 grid, with rows",0,7,9,6,6,0
+correction-913,29,left down,both,"We are given a 5×5 grid, with rows",0,7,9,4,4,0
+correction-913,29,left down,center,"We are given a 5×5 grid, with rows",0,7,9,0,0,0
+correction-913,29,left down,coordinate,"We are given a 5×5 grid, with rows",0,7,9,6,6,0
+correction-913,29,left down,planned,"We are given a 5×5 grid, with rows",0,7,9,,,0
+correction-913,29,left down,oracle,"We are given a 5×5 grid, with rows",0,7,9,7,9,1
+correction-913,30,down left,route,"We start at **row 3, column 3**",0,6,1,7,7,0
+correction-913,30,down left,both,"We start at **row 3, column 3**",0,6,1,"To solve this problem, let",7,0
+correction-913,30,down left,center,"We start at **row 3, column 3**",0,6,1,6,1,1
+correction-913,30,down left,coordinate,"We start at **row 3, column 3**",0,6,1,4,4,0
+correction-913,30,down left,planned,"We start at **row 3, column 3**",0,6,1,,,0
+correction-913,30,down left,oracle,"We start at **row 3, column 3**",0,6,1,6,1,1
+correction-913,31,down left,route,"We start at **row 3, column 3**",0,9,7,6,3,0
+correction-913,31,down left,both,"We start at **row 3, column 3**",0,9,7,3,3,0
+correction-913,31,down left,center,"We start at **row 3, column 3**",0,9,7,9,7,1
+correction-913,31,down left,coordinate,"We start at **row 3, column 3**",0,9,7,9,7,1
+correction-913,31,down left,planned,"We start at **row 3, column 3**",0,9,7,,,0
+correction-913,31,down left,oracle,"We start at **row 3, column 3**",0,9,7,9,7,1
+correction-913,32,down left,route,"We start at **row 3, column 3**",0,3,5,2,2,0
+correction-913,32,down left,both,"We start at **row 3, column 3**",0,3,5,2,2,0
+correction-913,32,down left,center,"We start at **row 3, column 3**",0,3,5,3,5,1
+correction-913,32,down left,coordinate,"We start at **row 3, column 3**",0,3,5,2,2,0
+correction-913,32,down left,planned,"We start at **row 3, column 3**",0,3,5,,,0
+correction-913,32,down left,oracle,"We start at **row 3, column 3**",0,3,5,3,5,1
+correction-913,33,down left,route,"We start at **row 3, column 3**",0,1,8,3,3,0
+correction-913,33,down left,both,"We start at **row 3, column 3**",0,1,8,3,3,0
+correction-913,33,down left,center,"We start at **row 3, column 3**",0,1,8,1,3,0
+correction-913,33,down left,coordinate,"We start at **row 3, column 3**",0,1,8,2,7,0
+correction-913,33,down left,planned,"We start at **row 3, column 3**",0,1,8,,,0
+correction-913,33,down left,oracle,"We start at **row 3, column 3**",0,1,8,1,8,1
+correction-913,34,down left,route,"We start at **row 3, column 3**",0,7,4,6,6,0
+correction-913,34,down left,both,"We start at **row 3, column 3**",0,7,4,6,6,0
+correction-913,34,down left,center,"We start at **row 3, column 3**",0,7,4,6,6,0
+correction-913,34,down left,coordinate,"We start at **row 3, column 3**",0,7,4,3,3,0
+correction-913,34,down left,planned,"We start at **row 3, column 3**",0,7,4,,,0
+correction-913,34,down left,oracle,"We start at **row 3, column 3**",0,7,4,7,4,1
+correction-913,35,down left,route,"We start at **row 3, column 3**",0,5,2,7,7,0
+correction-913,35,down left,both,"We start at **row 3, column 3**",0,5,2,7,7,0
+correction-913,35,down left,center,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-913,35,down left,coordinate,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-913,35,down left,planned,"We start at **row 3, column 3**",0,5,2,,,0
+correction-913,35,down left,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-913,36,down left,route,"We start at **row 3, column 3**",0,8,0,3,3,0
+correction-913,36,down left,both,"We start at **row 3, column 3**",0,8,0,3,3,0
+correction-913,36,down left,center,"We start at **row 3, column 3**",0,8,0,3,3,0
+correction-913,36,down left,coordinate,"We start at **row 3, column 3**",0,8,0,7,7,0
+correction-913,36,down left,planned,"We start at **row 3, column 3**",0,8,0,,,0
+correction-913,36,down left,oracle,"We start at **row 3, column 3**",0,8,0,8,0,1
+correction-913,37,down left,route,"We start at **row 3, column 3**",0,4,6,3,3,0
+correction-913,37,down left,both,"We start at **row 3, column 3**",0,4,6,3,3,0
+correction-913,37,down left,center,"We start at **row 3, column 3**",0,4,6,5,5,0
+correction-913,37,down left,coordinate,"We start at **row 3, column 3**",0,4,6,3,3,0
+correction-913,37,down left,planned,"We start at **row 3, column 3**",0,4,6,,,0
+correction-913,37,down left,oracle,"We start at **row 3, column 3**",0,4,6,9,6,0
+correction-913,38,down left,route,"We start at **row 3, column 3**",0,2,9,1,1,0
+correction-913,38,down left,both,"We start at **row 3, column 3**",0,2,9,1,1,0
+correction-913,38,down left,center,"We start at **row 3, column 3**",0,2,9,1,9,0
+correction-913,38,down left,coordinate,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-913,38,down left,planned,"We start at **row 3, column 3**",0,2,9,,,0
+correction-913,38,down left,oracle,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-913,39,down left,route,"We start at **row 3, column 3**",0,0,3,5,2,0
+correction-913,39,down left,both,"We start at **row 3, column 3**",0,0,3,2,2,0
+correction-913,39,down left,center,"We start at **row 3, column 3**",0,0,3,0,3,1
+correction-913,39,down left,coordinate,"We start at **row 3, column 3**",0,0,3,0,3,1
+correction-913,39,down left,planned,"We start at **row 3, column 3**",0,0,3,,,0
+correction-913,39,down left,oracle,"We start at **row 3, column 3**",0,0,3,0,3,1
+correction-913,40,right up,route,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-913,40,right up,both,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-913,40,right up,center,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-913,40,right up,coordinate,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-913,40,right up,planned,"We are given a 5×5 grid, with rows",0,0,8,,,0
+correction-913,40,right up,oracle,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+correction-913,41,right up,route,"We are given a 5×5 grid, with rows",0,1,5,9,9,0
+correction-913,41,right up,both,"We are given a 5×5 grid, with rows",0,1,5,9,9,0
+correction-913,41,right up,center,"We are given a 5×5 grid, with rows",0,1,5,2,2,0
+correction-913,41,right up,coordinate,"We are given a 5×5 grid, with rows",0,1,5,4,5,0
+correction-913,41,right up,planned,"We are given a 5×5 grid, with rows",0,1,5,,,0
+correction-913,41,right up,oracle,"We are given a 5×5 grid, with rows",0,1,5,1,5,1
+correction-913,42,right up,route,"We are given a 5×5 grid, with rows",0,7,2,3,3,0
+correction-913,42,right up,both,"We are given a 5×5 grid, with rows",0,7,2,3,3,0
+correction-913,42,right up,center,"We are given a 5×5 grid, with rows",0,7,2,3,3,0
+correction-913,42,right up,coordinate,"We are given a 5×5 grid, with rows",0,7,2,2,2,0
+correction-913,42,right up,planned,"We are given a 5×5 grid, with rows",0,7,2,,,0
+correction-913,42,right up,oracle,"We are given a 5×5 grid, with rows",0,7,2,7,2,1
+correction-913,43,right up,route,"We are given a 5×5 grid, with rows",0,8,6,5,5,0
+correction-913,43,right up,both,"We are given a 5×5 grid, with rows",0,8,6,9,9,0
+correction-913,43,right up,center,"We are given a 5×5 grid, with rows",0,8,6,1,1,0
+correction-913,43,right up,coordinate,"We are given a 5×5 grid, with rows",0,8,6,9,9,0
+correction-913,43,right up,planned,"We are given a 5×5 grid, with rows",0,8,6,,,0
+correction-913,43,right up,oracle,"We are given a 5×5 grid, with rows",0,8,6,8,6,1
+correction-913,44,right up,route,"We are given a 5×5 grid, with rows",0,5,3,4,4,0
+correction-913,44,right up,both,"We are given a 5×5 grid, with rows",0,5,3,4,4,0
+correction-913,44,right up,center,"We are given a 5×5 grid, with rows",0,5,3,1,1,0
+correction-913,44,right up,coordinate,"We are given a 5×5 grid, with rows",0,5,3,5,4,0
+correction-913,44,right up,planned,"We are given a 5×5 grid, with rows",0,5,3,,,0
+correction-913,44,right up,oracle,"We are given a 5×5 grid, with rows",0,5,3,5,3,1
+correction-913,45,right up,route,"We are given a 5×5 grid, with rows",0,2,4,7,7,0
+correction-913,45,right up,both,"We are given a 5×5 grid, with rows",0,2,4,7,7,0
+correction-913,45,right up,center,"We are given a 5×5 grid, with rows",0,2,4,1,1,0
+correction-913,45,right up,coordinate,"We are given a 5×5 grid, with rows",0,2,4,0,0,0
+correction-913,45,right up,planned,"We are given a 5×5 grid, with rows",0,2,4,,,0
+correction-913,45,right up,oracle,"We are given a 5×5 grid, with rows",0,2,4,2,4,1
+correction-913,46,right up,route,"We are given a 5×5 grid, with rows",0,6,9,7,7,0
+correction-913,46,right up,both,"We are given a 5×5 grid, with rows",0,6,9,"To solve this problem, let","To solve this problem, let",0
+correction-913,46,right up,center,"We are given a 5×5 grid, with rows",0,6,9,5,5,0
+correction-913,46,right up,coordinate,"We are given a 5×5 grid, with rows",0,6,9,5,5,0
+correction-913,46,right up,planned,"We are given a 5×5 grid, with rows",0,6,9,,,0
+correction-913,46,right up,oracle,"We are given a 5×5 grid, with rows",0,6,9,6,9,1
+correction-913,47,right up,route,"We are given a 5×5 grid, with rows",0,3,0,4,4,0
+correction-913,47,right up,both,"We are given a 5×5 grid, with rows",0,3,0,"To solve this problem, let","To solve this problem, let",0
+correction-913,47,right up,center,"We are given a 5×5 grid, with rows",0,3,0,1,1,0
+correction-913,47,right up,coordinate,"We are given a 5×5 grid, with rows",0,3,0,5,5,0
+correction-913,47,right up,planned,"We are given a 5×5 grid, with rows",0,3,0,,,0
+correction-913,47,right up,oracle,"We are given a 5×5 grid, with rows",0,3,0,3,0,1
+correction-913,48,right up,route,"We are given a 5×5 grid, with rows",0,4,1,5,8,0
+correction-913,48,right up,both,"We are given a 5×5 grid, with rows",0,4,1,2,2,0
+correction-913,48,right up,center,"We are given a 5×5 grid, with rows",0,4,1,4,6,0
+correction-913,48,right up,coordinate,"We are given a 5×5 grid, with rows",0,4,1,4,7,0
+correction-913,48,right up,planned,"We are given a 5×5 grid, with rows",0,4,1,,,0
+correction-913,48,right up,oracle,"We are given a 5×5 grid, with rows",0,4,1,4,1,1
+correction-913,49,right up,route,"We are given a 5×5 grid, with rows",0,9,7,4,4,0
+correction-913,49,right up,both,"We are given a 5×5 grid, with rows",0,9,7,"To solve this problem, let",4,0
+correction-913,49,right up,center,"We are given a 5×5 grid, with rows",0,9,7,3,3,0
+correction-913,49,right up,coordinate,"We are given a 5×5 grid, with rows",0,9,7,2,6,0
+correction-913,49,right up,planned,"We are given a 5×5 grid, with rows",0,9,7,,,0
+correction-913,49,right up,oracle,"We are given a 5×5 grid, with rows",0,9,7,9,7,1
+correction-913,50,up right,route,"We start at **row 3, column 3**",0,2,0,6,6,0
+correction-913,50,up right,both,"We start at **row 3, column 3**",0,2,0,"To solve this problem, let","To solve this problem, let",0
+correction-913,50,up right,center,"We start at **row 3, column 3**",0,2,0,6,6,0
+correction-913,50,up right,coordinate,"We start at **row 3, column 3**",0,2,0,2,0,1
+correction-913,50,up right,planned,"We start at **row 3, column 3**",0,2,0,,,0
+correction-913,50,up right,oracle,"We start at **row 3, column 3**",0,2,0,2,0,1
+correction-913,51,up right,route,"We start at **row 3, column 3**",0,3,4,9,9,0
+correction-913,51,up right,both,"We start at **row 3, column 3**",0,3,4,8,8,0
+correction-913,51,up right,center,"We start at **row 3, column 3**",0,3,4,9,9,0
+correction-913,51,up right,coordinate,"We start at **row 3, column 3**",0,3,4,7,4,0
+correction-913,51,up right,planned,"We start at **row 3, column 3**",0,3,4,,,0
+correction-913,51,up right,oracle,"We start at **row 3, column 3**",0,3,4,3,4,1
+correction-913,52,up right,route,"We start at **row 3, column 3**",0,1,6,0,5,0
+correction-913,52,up right,both,"We start at **row 3, column 3**",0,1,6,2,2,0
+correction-913,52,up right,center,"We start at **row 3, column 3**",0,1,6,9,9,0
+correction-913,52,up right,coordinate,"We start at **row 3, column 3**",0,1,6,5,6,0
+correction-913,52,up right,planned,"We start at **row 3, column 3**",0,1,6,,,0
+correction-913,52,up right,oracle,"We start at **row 3, column 3**",0,1,6,1,6,1
+correction-913,53,up right,route,"We start at **row 3, column 3**",0,0,7,5,5,0
+correction-913,53,up right,both,"We start at **row 3, column 3**",0,0,7,5,5,0
+correction-913,53,up right,center,"We start at **row 3, column 3**",0,0,7,5,7,0
+correction-913,53,up right,coordinate,"We start at **row 3, column 3**",0,0,7,2,2,0
+correction-913,53,up right,planned,"We start at **row 3, column 3**",0,0,7,,,0
+correction-913,53,up right,oracle,"We start at **row 3, column 3**",0,0,7,0,7,1
+correction-913,54,up right,route,"We start at **row 3, column 3**",0,4,8,6,6,0
+correction-913,54,up right,both,"We start at **row 3, column 3**",0,4,8,2,2,0
+correction-913,54,up right,center,"We start at **row 3, column 3**",0,4,8,4,8,1
+correction-913,54,up right,coordinate,"We start at **row 3, column 3**",0,4,8,4,8,1
+correction-913,54,up right,planned,"We start at **row 3, column 3**",0,4,8,,,0
+correction-913,54,up right,oracle,"We start at **row 3, column 3**",0,4,8,4,8,1
+correction-913,55,up right,route,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-913,55,up right,both,"We start at **row 3, column 3**",0,6,5,2,4,0
+correction-913,55,up right,center,"We start at **row 3, column 3**",0,6,5,6,5,1
+correction-913,55,up right,coordinate,"We start at **row 3, column 3**",0,6,5,9,9,0
+correction-913,55,up right,planned,"We start at **row 3, column 3**",0,6,5,,,0
+correction-913,55,up right,oracle,"We start at **row 3, column 3**",0,6,5,6,5,1
+correction-913,56,up right,route,"We start at **row 3, column 3**",0,7,9,8,8,0
+correction-913,56,up right,both,"We start at **row 3, column 3**",0,7,9,2,2,0
+correction-913,56,up right,center,"We start at **row 3, column 3**",0,7,9,7,2,0
+correction-913,56,up right,coordinate,"We start at **row 3, column 3**",0,7,9,6,6,0
+correction-913,56,up right,planned,"We start at **row 3, column 3**",0,7,9,,,0
+correction-913,56,up right,oracle,"We start at **row 3, column 3**",0,7,9,7,9,1
+correction-913,57,up right,route,"We start at **row 3, column 3**",0,8,2,4,4,0
+correction-913,57,up right,both,"We start at **row 3, column 3**",0,8,2,"To solve this problem, let","To solve this problem, let",0
+correction-913,57,up right,center,"We start at **row 3, column 3**",0,8,2,0,0,0
+correction-913,57,up right,coordinate,"We start at **row 3, column 3**",0,8,2,4,4,0
+correction-913,57,up right,planned,"We start at **row 3, column 3**",0,8,2,,,0
+correction-913,57,up right,oracle,"We start at **row 3, column 3**",0,8,2,8,2,1
+correction-913,58,up right,route,"We start at **row 3, column 3**",0,5,3,7,7,0
+correction-913,58,up right,both,"We start at **row 3, column 3**",0,5,3,"To solve this problem, let","To solve this problem, let",0
+correction-913,58,up right,center,"We start at **row 3, column 3**",0,5,3,9,9,0
+correction-913,58,up right,coordinate,"We start at **row 3, column 3**",0,5,3,7,3,0
+correction-913,58,up right,planned,"We start at **row 3, column 3**",0,5,3,,,0
+correction-913,58,up right,oracle,"We start at **row 3, column 3**",0,5,3,5,3,1
+correction-913,59,up right,route,"We start at **row 3, column 3**",0,9,1,6,6,0
+correction-913,59,up right,both,"We start at **row 3, column 3**",0,9,1,6,6,0
+correction-913,59,up right,center,"We start at **row 3, column 3**",0,9,1,9,0,0
+correction-913,59,up right,coordinate,"We start at **row 3, column 3**",0,9,1,9,1,1
+correction-913,59,up right,planned,"We start at **row 3, column 3**",0,9,1,,,0
+correction-913,59,up right,oracle,"We start at **row 3, column 3**",0,9,1,9,7,0
+correction-913,60,right down,route,"We start at **row 3, column 3**",0,0,6,5,5,0
+correction-913,60,right down,both,"We start at **row 3, column 3**",0,0,6,4,4,0
+correction-913,60,right down,center,"We start at **row 3, column 3**",0,0,6,3,6,0
+correction-913,60,right down,coordinate,"We start at **row 3, column 3**",0,0,6,3,2,0
+correction-913,60,right down,planned,"We start at **row 3, column 3**",0,0,6,,,0
+correction-913,60,right down,oracle,"We start at **row 3, column 3**",0,0,6,0,6,1
+correction-913,61,right down,route,"We start at **row 3, column 3**",0,2,3,4,4,0
+correction-913,61,right down,both,"We start at **row 3, column 3**",0,2,3,9,9,0
+correction-913,61,right down,center,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-913,61,right down,coordinate,"We start at **row 3, column 3**",0,2,3,4,4,0
+correction-913,61,right down,planned,"We start at **row 3, column 3**",0,2,3,,,0
+correction-913,61,right down,oracle,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-913,62,right down,route,"We start at **row 3, column 3**",0,4,1,2,2,0
+correction-913,62,right down,both,"We start at **row 3, column 3**",0,4,1,5,5,0
+correction-913,62,right down,center,"We start at **row 3, column 3**",0,4,1,4,1,1
+correction-913,62,right down,coordinate,"We start at **row 3, column 3**",0,4,1,2,2,0
+correction-913,62,right down,planned,"We start at **row 3, column 3**",0,4,1,,,0
+correction-913,62,right down,oracle,"We start at **row 3, column 3**",0,4,1,4,1,1
+correction-913,63,right down,route,"We start at **row 3, column 3**",0,6,5,3,3,0
+correction-913,63,right down,both,"We start at **row 3, column 3**",0,6,5,2,9,0
+correction-913,63,right down,center,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-913,63,right down,coordinate,"We start at **row 3, column 3**",0,6,5,3,3,0
+correction-913,63,right down,planned,"We start at **row 3, column 3**",0,6,5,,,0
+correction-913,63,right down,oracle,"We start at **row 3, column 3**",0,6,5,6,s,0
+correction-913,64,right down,route,"We start at **row 3, column 3**",0,3,9,7,7,0
+correction-913,64,right down,both,"We start at **row 3, column 3**",0,3,9,7,7,0
+correction-913,64,right down,center,"We start at **row 3, column 3**",0,3,9,3,9,1
+correction-913,64,right down,coordinate,"We start at **row 3, column 3**",0,3,9,7,7,0
+correction-913,64,right down,planned,"We start at **row 3, column 3**",0,3,9,,,0
+correction-913,64,right down,oracle,"We start at **row 3, column 3**",0,3,9,3,9,1
+correction-913,65,right down,route,"We start at **row 3, column 3**",0,1,7,5,5,0
+correction-913,65,right down,both,"We start at **row 3, column 3**",0,1,7,4,4,0
+correction-913,65,right down,center,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-913,65,right down,coordinate,"We start at **row 3, column 3**",0,1,7,0,0,0
+correction-913,65,right down,planned,"We start at **row 3, column 3**",0,1,7,,,0
+correction-913,65,right down,oracle,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-913,66,right down,route,"We start at **row 3, column 3**",0,5,8,1,1,0
+correction-913,66,right down,both,"We start at **row 3, column 3**",0,5,8,1,1,0
+correction-913,66,right down,center,"We start at **row 3, column 3**",0,5,8,5,8,1
+correction-913,66,right down,coordinate,"We start at **row 3, column 3**",0,5,8,4,8,0
+correction-913,66,right down,planned,"We start at **row 3, column 3**",0,5,8,,,0
+correction-913,66,right down,oracle,"We start at **row 3, column 3**",0,5,8,5,8,1
+correction-913,67,right down,route,"We start at **row 3, column 3**",0,9,0,7,7,0
+correction-913,67,right down,both,"We start at **row 3, column 3**",0,9,0,7,7,0
+correction-913,67,right down,center,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-913,67,right down,coordinate,"We start at **row 3, column 3**",0,9,0,4,4,0
+correction-913,67,right down,planned,"We start at **row 3, column 3**",0,9,0,,,0
+correction-913,67,right down,oracle,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-913,68,right down,route,"We start at **row 3, column 3**",0,7,2,8,8,0
+correction-913,68,right down,both,"We start at **row 3, column 3**",0,7,2,4,4,0
+correction-913,68,right down,center,"We start at **row 3, column 3**",0,7,2,5,2,0
+correction-913,68,right down,coordinate,"We start at **row 3, column 3**",0,7,2,8,8,0
+correction-913,68,right down,planned,"We start at **row 3, column 3**",0,7,2,,,0
+correction-913,68,right down,oracle,"We start at **row 3, column 3**",0,7,2,7,2,1
+correction-913,69,right down,route,"We start at **row 3, column 3**",0,8,4,3,3,0
+correction-913,69,right down,both,"We start at **row 3, column 3**",0,8,4,3,3,0
+correction-913,69,right down,center,"We start at **row 3, column 3**",0,8,4,8,4,1
+correction-913,69,right down,coordinate,"We start at **row 3, column 3**",0,8,4,3,3,0
+correction-913,69,right down,planned,"We start at **row 3, column 3**",0,8,4,,,0
+correction-913,69,right down,oracle,"We start at **row 3, column 3**",0,8,4,8,4,1
+correction-913,70,down right,route,"We start at **row 3, column 3**",0,6,7,5,5,0
+correction-913,70,down right,both,"We start at **row 3, column 3**",0,6,7,"To solve this problem, let","To solve this problem, let",0
+correction-913,70,down right,center,"We start at **row 3, column 3**",0,6,7,6,7,1
+correction-913,70,down right,coordinate,"We start at **row 3, column 3**",0,6,7,5,3,0
+correction-913,70,down right,planned,"We start at **row 3, column 3**",0,6,7,,,0
+correction-913,70,down right,oracle,"We start at **row 3, column 3**",0,6,7,6,7,1
+correction-913,71,down right,route,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-913,71,down right,both,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-913,71,down right,center,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-913,71,down right,coordinate,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-913,71,down right,planned,"We start at **row 3, column 3**",0,5,2,,,0
+correction-913,71,down right,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-913,72,down right,route,"We start at **row 3, column 3**",0,4,3,7,7,0
+correction-913,72,down right,both,"We start at **row 3, column 3**",0,4,3,6,6,0
+correction-913,72,down right,center,"We start at **row 3, column 3**",0,4,3,4,3,1
+correction-913,72,down right,coordinate,"We start at **row 3, column 3**",0,4,3,0,0,0
+correction-913,72,down right,planned,"We start at **row 3, column 3**",0,4,3,,,0
+correction-913,72,down right,oracle,"We start at **row 3, column 3**",0,4,3,4,3,1
+correction-913,73,down right,route,"We start at **row 3, column 3**",0,7,0,2,2,0
+correction-913,73,down right,both,"We start at **row 3, column 3**",0,7,0,2,2,0
+correction-913,73,down right,center,"We start at **row 3, column 3**",0,7,0,7,0,1
+correction-913,73,down right,coordinate,"We start at **row 3, column 3**",0,7,0,7,0,1
+correction-913,73,down right,planned,"We start at **row 3, column 3**",0,7,0,,,0
+correction-913,73,down right,oracle,"We start at **row 3, column 3**",0,7,0,7,0,1
+correction-913,74,down right,route,"We start at **row 3, column 3**",0,2,9,6,6,0
+correction-913,74,down right,both,"We start at **row 3, column 3**",0,2,9,6,6,0
+correction-913,74,down right,center,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-913,74,down right,coordinate,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-913,74,down right,planned,"We start at **row 3, column 3**",0,2,9,,,0
+correction-913,74,down right,oracle,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-913,75,down right,route,"We start at **row 3, column 3**",0,3,8,5,5,0
+correction-913,75,down right,both,"We start at **row 3, column 3**",0,3,8,5,5,0
+correction-913,75,down right,center,"We start at **row 3, column 3**",0,3,8,3,8,1
+correction-913,75,down right,coordinate,"We start at **row 3, column 3**",0,3,8,4,4,0
+correction-913,75,down right,planned,"We start at **row 3, column 3**",0,3,8,,,0
+correction-913,75,down right,oracle,"We start at **row 3, column 3**",0,3,8,3,8,1
+correction-913,76,down right,route,"We start at **row 3, column 3**",0,0,1,9,9,0
+correction-913,76,down right,both,"We start at **row 3, column 3**",0,0,1,3,3,0
+correction-913,76,down right,center,"We start at **row 3, column 3**",0,0,1,3,1,0
+correction-913,76,down right,coordinate,"We start at **row 3, column 3**",0,0,1,4,4,0
+correction-913,76,down right,planned,"We start at **row 3, column 3**",0,0,1,,,0
+correction-913,76,down right,oracle,"We start at **row 3, column 3**",0,0,1,0,1,1
+correction-913,77,down right,route,"We start at **row 3, column 3**",0,9,6,8,8,0
+correction-913,77,down right,both,"We start at **row 3, column 3**",0,9,6,"To solve this problem, let","To solve this problem, let",0
+correction-913,77,down right,center,"We start at **row 3, column 3**",0,9,6,9,6,1
+correction-913,77,down right,coordinate,"We start at **row 3, column 3**",0,9,6,0,0,0
+correction-913,77,down right,planned,"We start at **row 3, column 3**",0,9,6,,,0
+correction-913,77,down right,oracle,"We start at **row 3, column 3**",0,9,6,9,6,1
+correction-913,78,down right,route,"We start at **row 3, column 3**",0,8,5,1,1,0
+correction-913,78,down right,both,"We start at **row 3, column 3**",0,8,5,9,9,0
+correction-913,78,down right,center,"We start at **row 3, column 3**",0,8,5,8,5,1
+correction-913,78,down right,coordinate,"We start at **row 3, column 3**",0,8,5,0,0,0
+correction-913,78,down right,planned,"We start at **row 3, column 3**",0,8,5,,,0
+correction-913,78,down right,oracle,"We start at **row 3, column 3**",0,8,5,8,5,1
+correction-913,79,down right,route,"We start at **row 3, column 3**",0,1,4,6,6,0
+correction-913,79,down right,both,"We start at **row 3, column 3**",0,1,4,"To solve this problem, let","To solve this problem, let",0
+correction-913,79,down right,center,"We start at **row 3, column 3**",0,1,4,1,4,1
+correction-913,79,down right,coordinate,"We start at **row 3, column 3**",0,1,4,2,2,0
+correction-913,79,down right,planned,"We start at **row 3, column 3**",0,1,4,,,0
+correction-913,79,down right,oracle,"We start at **row 3, column 3**",0,1,4,1,4,1
+correction-916,0,left up,route,"We are given a 5×5 grid, with rows",0,8,0,4,4,0
+correction-916,0,left up,both,"We are given a 5×5 grid, with rows",0,8,0,2,3,0
+correction-916,0,left up,center,"We are given a 5×5 grid, with rows",0,8,0,8,0,1
+correction-916,0,left up,coordinate,"We are given a 5×5 grid, with rows",0,8,0,3,0,0
+correction-916,0,left up,planned,"We are given a 5×5 grid, with rows",0,8,0,,,0
+correction-916,0,left up,oracle,"We are given a 5×5 grid, with rows",0,8,0,8,0,1
+correction-916,1,left up,route,"We are given a 5×5 grid, with rows",0,4,3,5,5,0
+correction-916,1,left up,both,"We are given a 5×5 grid, with rows",0,4,3,6,6,0
+correction-916,1,left up,center,"We are given a 5×5 grid, with rows",0,4,3,1,3,0
+correction-916,1,left up,coordinate,"We are given a 5×5 grid, with rows",0,4,3,6,3,0
+correction-916,1,left up,planned,"We are given a 5×5 grid, with rows",0,4,3,,,0
+correction-916,1,left up,oracle,"We are given a 5×5 grid, with rows",0,4,3,4,3,1
+correction-916,2,left up,route,"We are given a 5×5 grid, with rows",0,5,9,0,0,0
+correction-916,2,left up,both,"We are given a 5×5 grid, with rows",0,5,9,"To solve this problem, let","To solve this problem, let",0
+correction-916,2,left up,center,"We are given a 5×5 grid, with rows",0,5,9,1,9,0
+correction-916,2,left up,coordinate,"We are given a 5×5 grid, with rows",0,5,9,4,9,0
+correction-916,2,left up,planned,"We are given a 5×5 grid, with rows",0,5,9,,,0
+correction-916,2,left up,oracle,"We are given a 5×5 grid, with rows",0,5,9,5,9,1
+correction-916,3,left up,route,"We are given a 5×5 grid, with rows",0,0,7,3,3,0
+correction-916,3,left up,both,"We are given a 5×5 grid, with rows",0,0,7,3,3,0
+correction-916,3,left up,center,"We are given a 5×5 grid, with rows",0,0,7,0,7,1
+correction-916,3,left up,coordinate,"We are given a 5×5 grid, with rows",0,0,7,1,1,0
+correction-916,3,left up,planned,"We are given a 5×5 grid, with rows",0,0,7,,,0
+correction-916,3,left up,oracle,"We are given a 5×5 grid, with rows",0,0,7,0,7,1
+correction-916,4,left up,route,"We are given a 5×5 grid, with rows",0,3,2,9,9,0
+correction-916,4,left up,both,"We are given a 5×5 grid, with rows",0,3,2,5,5,0
+correction-916,4,left up,center,"We are given a 5×5 grid, with rows",0,3,2,3,2,1
+correction-916,4,left up,coordinate,"We are given a 5×5 grid, with rows",0,3,2,3,1,0
+correction-916,4,left up,planned,"We are given a 5×5 grid, with rows",0,3,2,,,0
+correction-916,4,left up,oracle,"We are given a 5×5 grid, with rows",0,3,2,3,2,1
+correction-916,5,left up,route,"We are given a 5×5 grid, with rows",0,9,6,7,7,0
+correction-916,5,left up,both,"We are given a 5×5 grid, with rows",0,9,6,7,7,0
+correction-916,5,left up,center,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+correction-916,5,left up,coordinate,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+correction-916,5,left up,planned,"We are given a 5×5 grid, with rows",0,9,6,,,0
+correction-916,5,left up,oracle,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+correction-916,6,left up,route,"We are given a 5×5 grid, with rows",0,7,1,2,2,0
+correction-916,6,left up,both,"We are given a 5×5 grid, with rows",0,7,1,"To solve this problem, let","To solve this problem, let",0
+correction-916,6,left up,center,"We are given a 5×5 grid, with rows",0,7,1,7,8,0
+correction-916,6,left up,coordinate,"We are given a 5×5 grid, with rows",0,7,1,8,8,0
+correction-916,6,left up,planned,"We are given a 5×5 grid, with rows",0,7,1,,,0
+correction-916,6,left up,oracle,"We are given a 5×5 grid, with rows",0,7,1,7,1,1
+correction-916,7,left up,route,"We are given a 5×5 grid, with rows",0,2,8,0,0,0
+correction-916,7,left up,both,"We are given a 5×5 grid, with rows",0,2,8,3,3,0
+correction-916,7,left up,center,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+correction-916,7,left up,coordinate,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+correction-916,7,left up,planned,"We are given a 5×5 grid, with rows",0,2,8,,,0
+correction-916,7,left up,oracle,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+correction-916,8,left up,route,"We are given a 5×5 grid, with rows",0,6,4,3,3,0
+correction-916,8,left up,both,"We are given a 5×5 grid, with rows",0,6,4,3,"To solve this problem, let",0
+correction-916,8,left up,center,"We are given a 5×5 grid, with rows",0,6,4,3,3,0
+correction-916,8,left up,coordinate,"We are given a 5×5 grid, with rows",0,6,4,6,4,1
+correction-916,8,left up,planned,"We are given a 5×5 grid, with rows",0,6,4,,,0
+correction-916,8,left up,oracle,"We are given a 5×5 grid, with rows",0,6,4,6,4,1
+correction-916,9,left up,route,"We are given a 5×5 grid, with rows",0,1,5,8,8,0
+correction-916,9,left up,both,"We are given a 5×5 grid, with rows",0,1,5,8,8,0
+correction-916,9,left up,center,"We are given a 5×5 grid, with rows",0,1,5,1,3,0
+correction-916,9,left up,coordinate,"We are given a 5×5 grid, with rows",0,1,5,1,5,1
+correction-916,9,left up,planned,"We are given a 5×5 grid, with rows",0,1,5,,,0
+correction-916,9,left up,oracle,"We are given a 5×5 grid, with rows",0,1,5,7,5,0
+correction-916,10,up left,route,"We start at **row 3, column 3**",0,0,4,1,1,0
+correction-916,10,up left,both,"We start at **row 3, column 3**",0,0,4,1,1,0
+correction-916,10,up left,center,"We start at **row 3, column 3**",0,0,4,6,6,0
+correction-916,10,up left,coordinate,"We start at **row 3, column 3**",0,0,4,0,4,1
+correction-916,10,up left,planned,"We start at **row 3, column 3**",0,0,4,,,0
+correction-916,10,up left,oracle,"We start at **row 3, column 3**",0,0,4,0,4,1
+correction-916,11,up left,route,"We start at **row 3, column 3**",0,1,7,3,3,0
+correction-916,11,up left,both,"We start at **row 3, column 3**",0,1,7,3,3,0
+correction-916,11,up left,center,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-916,11,up left,coordinate,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-916,11,up left,planned,"We start at **row 3, column 3**",0,1,7,,,0
+correction-916,11,up left,oracle,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-916,12,up left,route,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-916,12,up left,both,"We start at **row 3, column 3**",0,5,2,8,8,0
+correction-916,12,up left,center,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-916,12,up left,coordinate,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-916,12,up left,planned,"We start at **row 3, column 3**",0,5,2,,,0
+correction-916,12,up left,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-916,13,up left,route,"We start at **row 3, column 3**",0,4,8,3,3,0
+correction-916,13,up left,both,"We start at **row 3, column 3**",0,4,8,3,3,0
+correction-916,13,up left,center,"We start at **row 3, column 3**",0,4,8,0,0,0
+correction-916,13,up left,coordinate,"We start at **row 3, column 3**",0,4,8,9,9,0
+correction-916,13,up left,planned,"We start at **row 3, column 3**",0,4,8,,,0
+correction-916,13,up left,oracle,"We start at **row 3, column 3**",0,4,8,4,8,1
+correction-916,14,up left,route,"We start at **row 3, column 3**",0,7,9,3,2,0
+correction-916,14,up left,both,"We start at **row 3, column 3**",0,7,9,3,3,0
+correction-916,14,up left,center,"We start at **row 3, column 3**",0,7,9,3,3,0
+correction-916,14,up left,coordinate,"We start at **row 3, column 3**",0,7,9,7,9,1
+correction-916,14,up left,planned,"We start at **row 3, column 3**",0,7,9,,,0
+correction-916,14,up left,oracle,"We start at **row 3, column 3**",0,7,9,7,9,1
+correction-916,15,up left,route,"We start at **row 3, column 3**",0,2,3,8,8,0
+correction-916,15,up left,both,"We start at **row 3, column 3**",0,2,3,6,8,0
+correction-916,15,up left,center,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-916,15,up left,coordinate,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-916,15,up left,planned,"We start at **row 3, column 3**",0,2,3,,,0
+correction-916,15,up left,oracle,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-916,16,up left,route,"We start at **row 3, column 3**",0,8,6,1,1,0
+correction-916,16,up left,both,"We start at **row 3, column 3**",0,8,6,2,2,0
+correction-916,16,up left,center,"We start at **row 3, column 3**",0,8,6,1,1,0
+correction-916,16,up left,coordinate,"We start at **row 3, column 3**",0,8,6,8,6,1
+correction-916,16,up left,planned,"We start at **row 3, column 3**",0,8,6,,,0
+correction-916,16,up left,oracle,"We start at **row 3, column 3**",0,8,6,8,6,1
+correction-916,17,up left,route,"We start at **row 3, column 3**",0,9,0,3,3,0
+correction-916,17,up left,both,"We start at **row 3, column 3**",0,9,0,3,3,0
+correction-916,17,up left,center,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-916,17,up left,coordinate,"We start at **row 3, column 3**",0,9,0,2,2,0
+correction-916,17,up left,planned,"We start at **row 3, column 3**",0,9,0,,,0
+correction-916,17,up left,oracle,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-916,18,up left,route,"We start at **row 3, column 3**",0,3,1,2,2,0
+correction-916,18,up left,both,"We start at **row 3, column 3**",0,3,1,2,2,0
+correction-916,18,up left,center,"We start at **row 3, column 3**",0,3,1,3,1,1
+correction-916,18,up left,coordinate,"We start at **row 3, column 3**",0,3,1,2,2,0
+correction-916,18,up left,planned,"We start at **row 3, column 3**",0,3,1,,,0
+correction-916,18,up left,oracle,"We start at **row 3, column 3**",0,3,1,3,1,1
+correction-916,19,up left,route,"We start at **row 3, column 3**",0,6,5,0,0,0
+correction-916,19,up left,both,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-916,19,up left,center,"We start at **row 3, column 3**",0,6,5,3,3,0
+correction-916,19,up left,coordinate,"We start at **row 3, column 3**",0,6,5,4,5,0
+correction-916,19,up left,planned,"We start at **row 3, column 3**",0,6,5,,,0
+correction-916,19,up left,oracle,"We start at **row 3, column 3**",0,6,5,4,5,0
+correction-916,20,left down,route,"We are given a 5×5 grid, with rows",0,8,1,7,7,0
+correction-916,20,left down,both,"We are given a 5×5 grid, with rows",0,8,1,7,7,0
+correction-916,20,left down,center,"We are given a 5×5 grid, with rows",0,8,1,6,6,0
+correction-916,20,left down,coordinate,"We are given a 5×5 grid, with rows",0,8,1,8,1,1
+correction-916,20,left down,planned,"We are given a 5×5 grid, with rows",0,8,1,,,0
+correction-916,20,left down,oracle,"We are given a 5×5 grid, with rows",0,8,1,8,1,1
+correction-916,21,left down,route,"We are given a 5×5 grid, with rows",0,3,6,7,7,0
+correction-916,21,left down,both,"We are given a 5×5 grid, with rows",0,3,6,7,7,0
+correction-916,21,left down,center,"We are given a 5×5 grid, with rows",0,3,6,3,6,1
+correction-916,21,left down,coordinate,"We are given a 5×5 grid, with rows",0,3,6,7,6,0
+correction-916,21,left down,planned,"We are given a 5×5 grid, with rows",0,3,6,,,0
+correction-916,21,left down,oracle,"We are given a 5×5 grid, with rows",0,3,6,3,6,1
+correction-916,22,left down,route,"We are given a 5×5 grid, with rows",0,9,5,2,2,0
+correction-916,22,left down,both,"We are given a 5×5 grid, with rows",0,9,5,3,3,0
+correction-916,22,left down,center,"We are given a 5×5 grid, with rows",0,9,5,4,4,0
+correction-916,22,left down,coordinate,"We are given a 5×5 grid, with rows",0,9,5,3,3,0
+correction-916,22,left down,planned,"We are given a 5×5 grid, with rows",0,9,5,,,0
+correction-916,22,left down,oracle,"We are given a 5×5 grid, with rows",0,9,5,9,5,1
+correction-916,23,left down,route,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+correction-916,23,left down,both,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+correction-916,23,left down,center,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+correction-916,23,left down,coordinate,"We are given a 5×5 grid, with rows",0,1,4,1,4,1
+correction-916,23,left down,planned,"We are given a 5×5 grid, with rows",0,1,4,,,0
+correction-916,23,left down,oracle,"We are given a 5×5 grid, with rows",0,1,4,1,4,1
+correction-916,24,left down,route,"We are given a 5×5 grid, with rows",0,6,0,3,3,0
+correction-916,24,left down,both,"We are given a 5×5 grid, with rows",0,6,0,3,3,0
+correction-916,24,left down,center,"We are given a 5×5 grid, with rows",0,6,0,8,8,0
+correction-916,24,left down,coordinate,"We are given a 5×5 grid, with rows",0,6,0,6,0,1
+correction-916,24,left down,planned,"We are given a 5×5 grid, with rows",0,6,0,,,0
+correction-916,24,left down,oracle,"We are given a 5×5 grid, with rows",0,6,0,6,0,1
+correction-916,25,left down,route,"We are given a 5×5 grid, with rows",0,5,2,1,1,0
+correction-916,25,left down,both,"We are given a 5×5 grid, with rows",0,5,2,9,9,0
+correction-916,25,left down,center,"We are given a 5×5 grid, with rows",0,5,2,9,9,0
+correction-916,25,left down,coordinate,"We are given a 5×5 grid, with rows",0,5,2,3,3,0
+correction-916,25,left down,planned,"We are given a 5×5 grid, with rows",0,5,2,,,0
+correction-916,25,left down,oracle,"We are given a 5×5 grid, with rows",0,5,2,5,2,1
+correction-916,26,left down,route,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+correction-916,26,left down,both,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+correction-916,26,left down,center,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+correction-916,26,left down,coordinate,"We are given a 5×5 grid, with rows",0,4,7,4,9,0
+correction-916,26,left down,planned,"We are given a 5×5 grid, with rows",0,4,7,,,0
+correction-916,26,left down,oracle,"We are given a 5×5 grid, with rows",0,4,7,4,7,1
+correction-916,27,left down,route,"We are given a 5×5 grid, with rows",0,0,8,5,5,0
+correction-916,27,left down,both,"We are given a 5×5 grid, with rows",0,0,8,3,3,0
+correction-916,27,left down,center,"We are given a 5×5 grid, with rows",0,0,8,4,4,0
+correction-916,27,left down,coordinate,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+correction-916,27,left down,planned,"We are given a 5×5 grid, with rows",0,0,8,,,0
+correction-916,27,left down,oracle,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+correction-916,28,left down,route,"We are given a 5×5 grid, with rows",0,2,3,1,1,0
+correction-916,28,left down,both,"We are given a 5×5 grid, with rows",0,2,3,5,5,0
+correction-916,28,left down,center,"We are given a 5×5 grid, with rows",0,2,3,4,4,0
+correction-916,28,left down,coordinate,"We are given a 5×5 grid, with rows",0,2,3,9,3,0
+correction-916,28,left down,planned,"We are given a 5×5 grid, with rows",0,2,3,,,0
+correction-916,28,left down,oracle,"We are given a 5×5 grid, with rows",0,2,3,2,3,1
+correction-916,29,left down,route,"We are given a 5×5 grid, with rows",0,7,9,6,6,0
+correction-916,29,left down,both,"We are given a 5×5 grid, with rows",0,7,9,3,4,0
+correction-916,29,left down,center,"We are given a 5×5 grid, with rows",0,7,9,0,0,0
+correction-916,29,left down,coordinate,"We are given a 5×5 grid, with rows",0,7,9,6,6,0
+correction-916,29,left down,planned,"We are given a 5×5 grid, with rows",0,7,9,,,0
+correction-916,29,left down,oracle,"We are given a 5×5 grid, with rows",0,7,9,7,9,1
+correction-916,30,down left,route,"We start at **row 3, column 3**",0,6,1,7,7,0
+correction-916,30,down left,both,"We start at **row 3, column 3**",0,6,1,3,3,0
+correction-916,30,down left,center,"We start at **row 3, column 3**",0,6,1,2,1,0
+correction-916,30,down left,coordinate,"We start at **row 3, column 3**",0,6,1,4,4,0
+correction-916,30,down left,planned,"We start at **row 3, column 3**",0,6,1,,,0
+correction-916,30,down left,oracle,"We start at **row 3, column 3**",0,6,1,6,1,1
+correction-916,31,down left,route,"We start at **row 3, column 3**",0,9,7,3,3,0
+correction-916,31,down left,both,"We start at **row 3, column 3**",0,9,7,3,3,0
+correction-916,31,down left,center,"We start at **row 3, column 3**",0,9,7,9,7,1
+correction-916,31,down left,coordinate,"We start at **row 3, column 3**",0,9,7,9,7,1
+correction-916,31,down left,planned,"We start at **row 3, column 3**",0,9,7,,,0
+correction-916,31,down left,oracle,"We start at **row 3, column 3**",0,9,7,9,7,1
+correction-916,32,down left,route,"We start at **row 3, column 3**",0,3,5,2,2,0
+correction-916,32,down left,both,"We start at **row 3, column 3**",0,3,5,2,2,0
+correction-916,32,down left,center,"We start at **row 3, column 3**",0,3,5,3,5,1
+correction-916,32,down left,coordinate,"We start at **row 3, column 3**",0,3,5,2,2,0
+correction-916,32,down left,planned,"We start at **row 3, column 3**",0,3,5,,,0
+correction-916,32,down left,oracle,"We start at **row 3, column 3**",0,3,5,3,5,1
+correction-916,33,down left,route,"We start at **row 3, column 3**",0,1,8,3,3,0
+correction-916,33,down left,both,"We start at **row 3, column 3**",0,1,8,3,3,0
+correction-916,33,down left,center,"We start at **row 3, column 3**",0,1,8,1,3,0
+correction-916,33,down left,coordinate,"We start at **row 3, column 3**",0,1,8,2,2,0
+correction-916,33,down left,planned,"We start at **row 3, column 3**",0,1,8,,,0
+correction-916,33,down left,oracle,"We start at **row 3, column 3**",0,1,8,1,8,1
+correction-916,34,down left,route,"We start at **row 3, column 3**",0,7,4,6,6,0
+correction-916,34,down left,both,"We start at **row 3, column 3**",0,7,4,6,6,0
+correction-916,34,down left,center,"We start at **row 3, column 3**",0,7,4,6,6,0
+correction-916,34,down left,coordinate,"We start at **row 3, column 3**",0,7,4,3,3,0
+correction-916,34,down left,planned,"We start at **row 3, column 3**",0,7,4,,,0
+correction-916,34,down left,oracle,"We start at **row 3, column 3**",0,7,4,7,4,1
+correction-916,35,down left,route,"We start at **row 3, column 3**",0,5,2,7,7,0
+correction-916,35,down left,both,"We start at **row 3, column 3**",0,5,2,7,7,0
+correction-916,35,down left,center,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-916,35,down left,coordinate,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-916,35,down left,planned,"We start at **row 3, column 3**",0,5,2,,,0
+correction-916,35,down left,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-916,36,down left,route,"We start at **row 3, column 3**",0,8,0,3,3,0
+correction-916,36,down left,both,"We start at **row 3, column 3**",0,8,0,3,3,0
+correction-916,36,down left,center,"We start at **row 3, column 3**",0,8,0,3,3,0
+correction-916,36,down left,coordinate,"We start at **row 3, column 3**",0,8,0,7,7,0
+correction-916,36,down left,planned,"We start at **row 3, column 3**",0,8,0,,,0
+correction-916,36,down left,oracle,"We start at **row 3, column 3**",0,8,0,8,0,1
+correction-916,37,down left,route,"We start at **row 3, column 3**",0,4,6,3,3,0
+correction-916,37,down left,both,"We start at **row 3, column 3**",0,4,6,3,3,0
+correction-916,37,down left,center,"We start at **row 3, column 3**",0,4,6,5,5,0
+correction-916,37,down left,coordinate,"We start at **row 3, column 3**",0,4,6,3,3,0
+correction-916,37,down left,planned,"We start at **row 3, column 3**",0,4,6,,,0
+correction-916,37,down left,oracle,"We start at **row 3, column 3**",0,4,6,9,6,0
+correction-916,38,down left,route,"We start at **row 3, column 3**",0,2,9,1,1,0
+correction-916,38,down left,both,"We start at **row 3, column 3**",0,2,9,1,1,0
+correction-916,38,down left,center,"We start at **row 3, column 3**",0,2,9,1,1,0
+correction-916,38,down left,coordinate,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-916,38,down left,planned,"We start at **row 3, column 3**",0,2,9,,,0
+correction-916,38,down left,oracle,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-916,39,down left,route,"We start at **row 3, column 3**",0,0,3,2,2,0
+correction-916,39,down left,both,"We start at **row 3, column 3**",0,0,3,2,2,0
+correction-916,39,down left,center,"We start at **row 3, column 3**",0,0,3,0,3,1
+correction-916,39,down left,coordinate,"We start at **row 3, column 3**",0,0,3,0,3,1
+correction-916,39,down left,planned,"We start at **row 3, column 3**",0,0,3,,,0
+correction-916,39,down left,oracle,"We start at **row 3, column 3**",0,0,3,0,3,1
+correction-916,40,right up,route,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-916,40,right up,both,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-916,40,right up,center,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-916,40,right up,coordinate,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-916,40,right up,planned,"We are given a 5×5 grid, with rows",0,0,8,,,0
+correction-916,40,right up,oracle,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+correction-916,41,right up,route,"We are given a 5×5 grid, with rows",0,1,5,9,9,0
+correction-916,41,right up,both,"We are given a 5×5 grid, with rows",0,1,5,9,9,0
+correction-916,41,right up,center,"We are given a 5×5 grid, with rows",0,1,5,1,2,0
+correction-916,41,right up,coordinate,"We are given a 5×5 grid, with rows",0,1,5,1,5,1
+correction-916,41,right up,planned,"We are given a 5×5 grid, with rows",0,1,5,,,0
+correction-916,41,right up,oracle,"We are given a 5×5 grid, with rows",0,1,5,1,5,1
+correction-916,42,right up,route,"We are given a 5×5 grid, with rows",0,7,2,3,3,0
+correction-916,42,right up,both,"We are given a 5×5 grid, with rows",0,7,2,3,3,0
+correction-916,42,right up,center,"We are given a 5×5 grid, with rows",0,7,2,3,3,0
+correction-916,42,right up,coordinate,"We are given a 5×5 grid, with rows",0,7,2,2,2,0
+correction-916,42,right up,planned,"We are given a 5×5 grid, with rows",0,7,2,,,0
+correction-916,42,right up,oracle,"We are given a 5×5 grid, with rows",0,7,2,7,2,1
+correction-916,43,right up,route,"We are given a 5×5 grid, with rows",0,8,6,9,5,0
+correction-916,43,right up,both,"We are given a 5×5 grid, with rows",0,8,6,9,9,0
+correction-916,43,right up,center,"We are given a 5×5 grid, with rows",0,8,6,1,1,0
+correction-916,43,right up,coordinate,"We are given a 5×5 grid, with rows",0,8,6,9,9,0
+correction-916,43,right up,planned,"We are given a 5×5 grid, with rows",0,8,6,,,0
+correction-916,43,right up,oracle,"We are given a 5×5 grid, with rows",0,8,6,8,6,1
+correction-916,44,right up,route,"We are given a 5×5 grid, with rows",0,5,3,2,2,0
+correction-916,44,right up,both,"We are given a 5×5 grid, with rows",0,5,3,4,4,0
+correction-916,44,right up,center,"We are given a 5×5 grid, with rows",0,5,3,1,1,0
+correction-916,44,right up,coordinate,"We are given a 5×5 grid, with rows",0,5,3,5,4,0
+correction-916,44,right up,planned,"We are given a 5×5 grid, with rows",0,5,3,,,0
+correction-916,44,right up,oracle,"We are given a 5×5 grid, with rows",0,5,3,5,3,1
+correction-916,45,right up,route,"We are given a 5×5 grid, with rows",0,2,4,7,7,0
+correction-916,45,right up,both,"We are given a 5×5 grid, with rows",0,2,4,7,7,0
+correction-916,45,right up,center,"We are given a 5×5 grid, with rows",0,2,4,1,1,0
+correction-916,45,right up,coordinate,"We are given a 5×5 grid, with rows",0,2,4,0,0,0
+correction-916,45,right up,planned,"We are given a 5×5 grid, with rows",0,2,4,,,0
+correction-916,45,right up,oracle,"We are given a 5×5 grid, with rows",0,2,4,2,4,1
+correction-916,46,right up,route,"We are given a 5×5 grid, with rows",0,6,9,7,3,0
+correction-916,46,right up,both,"We are given a 5×5 grid, with rows",0,6,9,"To solve this problem, let","To solve this problem, let",0
+correction-916,46,right up,center,"We are given a 5×5 grid, with rows",0,6,9,5,5,0
+correction-916,46,right up,coordinate,"We are given a 5×5 grid, with rows",0,6,9,5,5,0
+correction-916,46,right up,planned,"We are given a 5×5 grid, with rows",0,6,9,,,0
+correction-916,46,right up,oracle,"We are given a 5×5 grid, with rows",0,6,9,6,9,1
+correction-916,47,right up,route,"We are given a 5×5 grid, with rows",0,3,0,1,1,0
+correction-916,47,right up,both,"We are given a 5×5 grid, with rows",0,3,0,"To solve this problem, let","To solve this problem, let",0
+correction-916,47,right up,center,"We are given a 5×5 grid, with rows",0,3,0,1,1,0
+correction-916,47,right up,coordinate,"We are given a 5×5 grid, with rows",0,3,0,5,5,0
+correction-916,47,right up,planned,"We are given a 5×5 grid, with rows",0,3,0,,,0
+correction-916,47,right up,oracle,"We are given a 5×5 grid, with rows",0,3,0,3,0,1
+correction-916,48,right up,route,"We are given a 5×5 grid, with rows",0,4,1,5,3,0
+correction-916,48,right up,both,"We are given a 5×5 grid, with rows",0,4,1,2,2,0
+correction-916,48,right up,center,"We are given a 5×5 grid, with rows",0,4,1,4,6,0
+correction-916,48,right up,coordinate,"We are given a 5×5 grid, with rows",0,4,1,4,7,0
+correction-916,48,right up,planned,"We are given a 5×5 grid, with rows",0,4,1,,,0
+correction-916,48,right up,oracle,"We are given a 5×5 grid, with rows",0,4,1,4,1,1
+correction-916,49,right up,route,"We are given a 5×5 grid, with rows",0,9,7,4,4,0
+correction-916,49,right up,both,"We are given a 5×5 grid, with rows",0,9,7,3,4,0
+correction-916,49,right up,center,"We are given a 5×5 grid, with rows",0,9,7,3,3,0
+correction-916,49,right up,coordinate,"We are given a 5×5 grid, with rows",0,9,7,2,6,0
+correction-916,49,right up,planned,"We are given a 5×5 grid, with rows",0,9,7,,,0
+correction-916,49,right up,oracle,"We are given a 5×5 grid, with rows",0,9,7,9,7,1
+correction-916,50,up right,route,"We start at **row 3, column 3**",0,2,0,6,6,0
+correction-916,50,up right,both,"We start at **row 3, column 3**",0,2,0,"To solve this problem, let","To solve this problem, let",0
+correction-916,50,up right,center,"We start at **row 3, column 3**",0,2,0,6,6,0
+correction-916,50,up right,coordinate,"We start at **row 3, column 3**",0,2,0,2,0,1
+correction-916,50,up right,planned,"We start at **row 3, column 3**",0,2,0,,,0
+correction-916,50,up right,oracle,"We start at **row 3, column 3**",0,2,0,2,0,1
+correction-916,51,up right,route,"We start at **row 3, column 3**",0,3,4,9,9,0
+correction-916,51,up right,both,"We start at **row 3, column 3**",0,3,4,8,8,0
+correction-916,51,up right,center,"We start at **row 3, column 3**",0,3,4,3,9,0
+correction-916,51,up right,coordinate,"We start at **row 3, column 3**",0,3,4,7,4,0
+correction-916,51,up right,planned,"We start at **row 3, column 3**",0,3,4,,,0
+correction-916,51,up right,oracle,"We start at **row 3, column 3**",0,3,4,3,4,1
+correction-916,52,up right,route,"We start at **row 3, column 3**",0,1,6,0,5,0
+correction-916,52,up right,both,"We start at **row 3, column 3**",0,1,6,2,2,0
+correction-916,52,up right,center,"We start at **row 3, column 3**",0,1,6,9,9,0
+correction-916,52,up right,coordinate,"We start at **row 3, column 3**",0,1,6,5,6,0
+correction-916,52,up right,planned,"We start at **row 3, column 3**",0,1,6,,,0
+correction-916,52,up right,oracle,"We start at **row 3, column 3**",0,1,6,1,6,1
+correction-916,53,up right,route,"We start at **row 3, column 3**",0,0,7,5,5,0
+correction-916,53,up right,both,"We start at **row 3, column 3**",0,0,7,3,5,0
+correction-916,53,up right,center,"We start at **row 3, column 3**",0,0,7,1,7,0
+correction-916,53,up right,coordinate,"We start at **row 3, column 3**",0,0,7,2,2,0
+correction-916,53,up right,planned,"We start at **row 3, column 3**",0,0,7,,,0
+correction-916,53,up right,oracle,"We start at **row 3, column 3**",0,0,7,0,7,1
+correction-916,54,up right,route,"We start at **row 3, column 3**",0,4,8,2,2,0
+correction-916,54,up right,both,"We start at **row 3, column 3**",0,4,8,2,2,0
+correction-916,54,up right,center,"We start at **row 3, column 3**",0,4,8,3,3,0
+correction-916,54,up right,coordinate,"We start at **row 3, column 3**",0,4,8,4,8,1
+correction-916,54,up right,planned,"We start at **row 3, column 3**",0,4,8,,,0
+correction-916,54,up right,oracle,"We start at **row 3, column 3**",0,4,8,4,8,1
+correction-916,55,up right,route,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-916,55,up right,both,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-916,55,up right,center,"We start at **row 3, column 3**",0,6,5,6,5,1
+correction-916,55,up right,coordinate,"We start at **row 3, column 3**",0,6,5,9,9,0
+correction-916,55,up right,planned,"We start at **row 3, column 3**",0,6,5,,,0
+correction-916,55,up right,oracle,"We start at **row 3, column 3**",0,6,5,6,5,1
+correction-916,56,up right,route,"We start at **row 3, column 3**",0,7,9,8,8,0
+correction-916,56,up right,both,"We start at **row 3, column 3**",0,7,9,2,2,0
+correction-916,56,up right,center,"We start at **row 3, column 3**",0,7,9,2,2,0
+correction-916,56,up right,coordinate,"We start at **row 3, column 3**",0,7,9,6,6,0
+correction-916,56,up right,planned,"We start at **row 3, column 3**",0,7,9,,,0
+correction-916,56,up right,oracle,"We start at **row 3, column 3**",0,7,9,7,9,1
+correction-916,57,up right,route,"We start at **row 3, column 3**",0,8,2,4,4,0
+correction-916,57,up right,both,"We start at **row 3, column 3**",0,8,2,3,"To solve this problem, let",0
+correction-916,57,up right,center,"We start at **row 3, column 3**",0,8,2,0,0,0
+correction-916,57,up right,coordinate,"We start at **row 3, column 3**",0,8,2,4,4,0
+correction-916,57,up right,planned,"We start at **row 3, column 3**",0,8,2,,,0
+correction-916,57,up right,oracle,"We start at **row 3, column 3**",0,8,2,8,2,1
+correction-916,58,up right,route,"We start at **row 3, column 3**",0,5,3,7,7,0
+correction-916,58,up right,both,"We start at **row 3, column 3**",0,5,3,"To solve this problem, let","To solve this problem, let",0
+correction-916,58,up right,center,"We start at **row 3, column 3**",0,5,3,9,3,0
+correction-916,58,up right,coordinate,"We start at **row 3, column 3**",0,5,3,7,3,0
+correction-916,58,up right,planned,"We start at **row 3, column 3**",0,5,3,,,0
+correction-916,58,up right,oracle,"We start at **row 3, column 3**",0,5,3,5,3,1
+correction-916,59,up right,route,"We start at **row 3, column 3**",0,9,1,6,6,0
+correction-916,59,up right,both,"We start at **row 3, column 3**",0,9,1,6,6,0
+correction-916,59,up right,center,"We start at **row 3, column 3**",0,9,1,9,0,0
+correction-916,59,up right,coordinate,"We start at **row 3, column 3**",0,9,1,9,1,1
+correction-916,59,up right,planned,"We start at **row 3, column 3**",0,9,1,,,0
+correction-916,59,up right,oracle,"We start at **row 3, column 3**",0,9,1,9,7,0
+correction-916,60,right down,route,"We start at **row 3, column 3**",0,0,6,3,2,0
+correction-916,60,right down,both,"We start at **row 3, column 3**",0,0,6,4,4,0
+correction-916,60,right down,center,"We start at **row 3, column 3**",0,0,6,3,6,0
+correction-916,60,right down,coordinate,"We start at **row 3, column 3**",0,0,6,3,2,0
+correction-916,60,right down,planned,"We start at **row 3, column 3**",0,0,6,,,0
+correction-916,60,right down,oracle,"We start at **row 3, column 3**",0,0,6,0,6,1
+correction-916,61,right down,route,"We start at **row 3, column 3**",0,2,3,4,4,0
+correction-916,61,right down,both,"We start at **row 3, column 3**",0,2,3,9,9,0
+correction-916,61,right down,center,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-916,61,right down,coordinate,"We start at **row 3, column 3**",0,2,3,1,4,0
+correction-916,61,right down,planned,"We start at **row 3, column 3**",0,2,3,,,0
+correction-916,61,right down,oracle,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-916,62,right down,route,"We start at **row 3, column 3**",0,4,1,2,2,0
+correction-916,62,right down,both,"We start at **row 3, column 3**",0,4,1,2,5,0
+correction-916,62,right down,center,"We start at **row 3, column 3**",0,4,1,4,1,1
+correction-916,62,right down,coordinate,"We start at **row 3, column 3**",0,4,1,2,2,0
+correction-916,62,right down,planned,"We start at **row 3, column 3**",0,4,1,,,0
+correction-916,62,right down,oracle,"We start at **row 3, column 3**",0,4,1,4,1,1
+correction-916,63,right down,route,"We start at **row 3, column 3**",0,6,5,3,3,0
+correction-916,63,right down,both,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-916,63,right down,center,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-916,63,right down,coordinate,"We start at **row 3, column 3**",0,6,5,3,3,0
+correction-916,63,right down,planned,"We start at **row 3, column 3**",0,6,5,,,0
+correction-916,63,right down,oracle,"We start at **row 3, column 3**",0,6,5,6,s,0
+correction-916,64,right down,route,"We start at **row 3, column 3**",0,3,9,7,7,0
+correction-916,64,right down,both,"We start at **row 3, column 3**",0,3,9,7,7,0
+correction-916,64,right down,center,"We start at **row 3, column 3**",0,3,9,3,9,1
+correction-916,64,right down,coordinate,"We start at **row 3, column 3**",0,3,9,7,7,0
+correction-916,64,right down,planned,"We start at **row 3, column 3**",0,3,9,,,0
+correction-916,64,right down,oracle,"We start at **row 3, column 3**",0,3,9,3,9,1
+correction-916,65,right down,route,"We start at **row 3, column 3**",0,1,7,5,5,0
+correction-916,65,right down,both,"We start at **row 3, column 3**",0,1,7,4,2,0
+correction-916,65,right down,center,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-916,65,right down,coordinate,"We start at **row 3, column 3**",0,1,7,0,0,0
+correction-916,65,right down,planned,"We start at **row 3, column 3**",0,1,7,,,0
+correction-916,65,right down,oracle,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-916,66,right down,route,"We start at **row 3, column 3**",0,5,8,1,1,0
+correction-916,66,right down,both,"We start at **row 3, column 3**",0,5,8,1,1,0
+correction-916,66,right down,center,"We start at **row 3, column 3**",0,5,8,5,8,1
+correction-916,66,right down,coordinate,"We start at **row 3, column 3**",0,5,8,4,8,0
+correction-916,66,right down,planned,"We start at **row 3, column 3**",0,5,8,,,0
+correction-916,66,right down,oracle,"We start at **row 3, column 3**",0,5,8,5,8,1
+correction-916,67,right down,route,"We start at **row 3, column 3**",0,9,0,7,7,0
+correction-916,67,right down,both,"We start at **row 3, column 3**",0,9,0,7,4,0
+correction-916,67,right down,center,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-916,67,right down,coordinate,"We start at **row 3, column 3**",0,9,0,4,4,0
+correction-916,67,right down,planned,"We start at **row 3, column 3**",0,9,0,,,0
+correction-916,67,right down,oracle,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-916,68,right down,route,"We start at **row 3, column 3**",0,7,2,8,8,0
+correction-916,68,right down,both,"We start at **row 3, column 3**",0,7,2,4,4,0
+correction-916,68,right down,center,"We start at **row 3, column 3**",0,7,2,5,2,0
+correction-916,68,right down,coordinate,"We start at **row 3, column 3**",0,7,2,8,8,0
+correction-916,68,right down,planned,"We start at **row 3, column 3**",0,7,2,,,0
+correction-916,68,right down,oracle,"We start at **row 3, column 3**",0,7,2,7,2,1
+correction-916,69,right down,route,"We start at **row 3, column 3**",0,8,4,3,3,0
+correction-916,69,right down,both,"We start at **row 3, column 3**",0,8,4,3,3,0
+correction-916,69,right down,center,"We start at **row 3, column 3**",0,8,4,8,4,1
+correction-916,69,right down,coordinate,"We start at **row 3, column 3**",0,8,4,3,3,0
+correction-916,69,right down,planned,"We start at **row 3, column 3**",0,8,4,,,0
+correction-916,69,right down,oracle,"We start at **row 3, column 3**",0,8,4,8,4,1
+correction-916,70,down right,route,"We start at **row 3, column 3**",0,6,7,5,5,0
+correction-916,70,down right,both,"We start at **row 3, column 3**",0,6,7,3,3,0
+correction-916,70,down right,center,"We start at **row 3, column 3**",0,6,7,6,7,1
+correction-916,70,down right,coordinate,"We start at **row 3, column 3**",0,6,7,3,3,0
+correction-916,70,down right,planned,"We start at **row 3, column 3**",0,6,7,,,0
+correction-916,70,down right,oracle,"We start at **row 3, column 3**",0,6,7,6,7,1
+correction-916,71,down right,route,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-916,71,down right,both,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-916,71,down right,center,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-916,71,down right,coordinate,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-916,71,down right,planned,"We start at **row 3, column 3**",0,5,2,,,0
+correction-916,71,down right,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-916,72,down right,route,"We start at **row 3, column 3**",0,4,3,7,7,0
+correction-916,72,down right,both,"We start at **row 3, column 3**",0,4,3,6,6,0
+correction-916,72,down right,center,"We start at **row 3, column 3**",0,4,3,4,3,1
+correction-916,72,down right,coordinate,"We start at **row 3, column 3**",0,4,3,0,0,0
+correction-916,72,down right,planned,"We start at **row 3, column 3**",0,4,3,,,0
+correction-916,72,down right,oracle,"We start at **row 3, column 3**",0,4,3,4,3,1
+correction-916,73,down right,route,"We start at **row 3, column 3**",0,7,0,2,2,0
+correction-916,73,down right,both,"We start at **row 3, column 3**",0,7,0,2,2,0
+correction-916,73,down right,center,"We start at **row 3, column 3**",0,7,0,7,0,1
+correction-916,73,down right,coordinate,"We start at **row 3, column 3**",0,7,0,7,0,1
+correction-916,73,down right,planned,"We start at **row 3, column 3**",0,7,0,,,0
+correction-916,73,down right,oracle,"We start at **row 3, column 3**",0,7,0,7,0,1
+correction-916,74,down right,route,"We start at **row 3, column 3**",0,2,9,6,6,0
+correction-916,74,down right,both,"We start at **row 3, column 3**",0,2,9,6,6,0
+correction-916,74,down right,center,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-916,74,down right,coordinate,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-916,74,down right,planned,"We start at **row 3, column 3**",0,2,9,,,0
+correction-916,74,down right,oracle,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-916,75,down right,route,"We start at **row 3, column 3**",0,3,8,5,5,0
+correction-916,75,down right,both,"We start at **row 3, column 3**",0,3,8,5,5,0
+correction-916,75,down right,center,"We start at **row 3, column 3**",0,3,8,3,8,1
+correction-916,75,down right,coordinate,"We start at **row 3, column 3**",0,3,8,4,7,0
+correction-916,75,down right,planned,"We start at **row 3, column 3**",0,3,8,,,0
+correction-916,75,down right,oracle,"We start at **row 3, column 3**",0,3,8,3,8,1
+correction-916,76,down right,route,"We start at **row 3, column 3**",0,0,1,9,9,0
+correction-916,76,down right,both,"We start at **row 3, column 3**",0,0,1,3,3,0
+correction-916,76,down right,center,"We start at **row 3, column 3**",0,0,1,3,1,0
+correction-916,76,down right,coordinate,"We start at **row 3, column 3**",0,0,1,4,4,0
+correction-916,76,down right,planned,"We start at **row 3, column 3**",0,0,1,,,0
+correction-916,76,down right,oracle,"We start at **row 3, column 3**",0,0,1,0,1,1
+correction-916,77,down right,route,"We start at **row 3, column 3**",0,9,6,8,8,0
+correction-916,77,down right,both,"We start at **row 3, column 3**",0,9,6,"To solve this problem, let","To solve this problem, let",0
+correction-916,77,down right,center,"We start at **row 3, column 3**",0,9,6,9,6,1
+correction-916,77,down right,coordinate,"We start at **row 3, column 3**",0,9,6,0,0,0
+correction-916,77,down right,planned,"We start at **row 3, column 3**",0,9,6,,,0
+correction-916,77,down right,oracle,"We start at **row 3, column 3**",0,9,6,9,6,1
+correction-916,78,down right,route,"We start at **row 3, column 3**",0,8,5,1,1,0
+correction-916,78,down right,both,"We start at **row 3, column 3**",0,8,5,9,9,0
+correction-916,78,down right,center,"We start at **row 3, column 3**",0,8,5,8,5,1
+correction-916,78,down right,coordinate,"We start at **row 3, column 3**",0,8,5,0,0,0
+correction-916,78,down right,planned,"We start at **row 3, column 3**",0,8,5,,,0
+correction-916,78,down right,oracle,"We start at **row 3, column 3**",0,8,5,8,5,1
+correction-916,79,down right,route,"We start at **row 3, column 3**",0,1,4,6,6,0
+correction-916,79,down right,both,"We start at **row 3, column 3**",0,1,4,2,2,0
+correction-916,79,down right,center,"We start at **row 3, column 3**",0,1,4,1,4,1
+correction-916,79,down right,coordinate,"We start at **row 3, column 3**",0,1,4,2,2,0
+correction-916,79,down right,planned,"We start at **row 3, column 3**",0,1,4,,,0
+correction-916,79,down right,oracle,"We start at **row 3, column 3**",0,1,4,1,4,1
+correction-917,0,left up,route,"We are given a 5×5 grid, with rows",0,8,0,4,4,0
+correction-917,0,left up,both,"We are given a 5×5 grid, with rows",0,8,0,3,3,0
+correction-917,0,left up,center,"We are given a 5×5 grid, with rows",0,8,0,8,0,1
+correction-917,0,left up,coordinate,"We are given a 5×5 grid, with rows",0,8,0,3,0,0
+correction-917,0,left up,planned,"We are given a 5×5 grid, with rows",0,8,0,,,0
+correction-917,0,left up,oracle,"We are given a 5×5 grid, with rows",0,8,0,8,0,1
+correction-917,1,left up,route,"We are given a 5×5 grid, with rows",0,4,3,5,5,0
+correction-917,1,left up,both,"We are given a 5×5 grid, with rows",0,4,3,6,6,0
+correction-917,1,left up,center,"We are given a 5×5 grid, with rows",0,4,3,1,3,0
+correction-917,1,left up,coordinate,"We are given a 5×5 grid, with rows",0,4,3,6,3,0
+correction-917,1,left up,planned,"We are given a 5×5 grid, with rows",0,4,3,,,0
+correction-917,1,left up,oracle,"We are given a 5×5 grid, with rows",0,4,3,4,3,1
+correction-917,2,left up,route,"We are given a 5×5 grid, with rows",0,5,9,0,0,0
+correction-917,2,left up,both,"We are given a 5×5 grid, with rows",0,5,9,6,6,0
+correction-917,2,left up,center,"We are given a 5×5 grid, with rows",0,5,9,1,9,0
+correction-917,2,left up,coordinate,"We are given a 5×5 grid, with rows",0,5,9,4,9,0
+correction-917,2,left up,planned,"We are given a 5×5 grid, with rows",0,5,9,,,0
+correction-917,2,left up,oracle,"We are given a 5×5 grid, with rows",0,5,9,5,9,1
+correction-917,3,left up,route,"We are given a 5×5 grid, with rows",0,0,7,3,3,0
+correction-917,3,left up,both,"We are given a 5×5 grid, with rows",0,0,7,3,3,0
+correction-917,3,left up,center,"We are given a 5×5 grid, with rows",0,0,7,0,7,1
+correction-917,3,left up,coordinate,"We are given a 5×5 grid, with rows",0,0,7,1,1,0
+correction-917,3,left up,planned,"We are given a 5×5 grid, with rows",0,0,7,,,0
+correction-917,3,left up,oracle,"We are given a 5×5 grid, with rows",0,0,7,0,7,1
+correction-917,4,left up,route,"We are given a 5×5 grid, with rows",0,3,2,9,9,0
+correction-917,4,left up,both,"We are given a 5×5 grid, with rows",0,3,2,5,5,0
+correction-917,4,left up,center,"We are given a 5×5 grid, with rows",0,3,2,3,2,1
+correction-917,4,left up,coordinate,"We are given a 5×5 grid, with rows",0,3,2,3,8,0
+correction-917,4,left up,planned,"We are given a 5×5 grid, with rows",0,3,2,,,0
+correction-917,4,left up,oracle,"We are given a 5×5 grid, with rows",0,3,2,3,2,1
+correction-917,5,left up,route,"We are given a 5×5 grid, with rows",0,9,6,7,7,0
+correction-917,5,left up,both,"We are given a 5×5 grid, with rows",0,9,6,7,7,0
+correction-917,5,left up,center,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+correction-917,5,left up,coordinate,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+correction-917,5,left up,planned,"We are given a 5×5 grid, with rows",0,9,6,,,0
+correction-917,5,left up,oracle,"We are given a 5×5 grid, with rows",0,9,6,9,6,1
+correction-917,6,left up,route,"We are given a 5×5 grid, with rows",0,7,1,2,2,0
+correction-917,6,left up,both,"We are given a 5×5 grid, with rows",0,7,1,9,9,0
+correction-917,6,left up,center,"We are given a 5×5 grid, with rows",0,7,1,7,8,0
+correction-917,6,left up,coordinate,"We are given a 5×5 grid, with rows",0,7,1,8,8,0
+correction-917,6,left up,planned,"We are given a 5×5 grid, with rows",0,7,1,,,0
+correction-917,6,left up,oracle,"We are given a 5×5 grid, with rows",0,7,1,7,1,1
+correction-917,7,left up,route,"We are given a 5×5 grid, with rows",0,2,8,0,0,0
+correction-917,7,left up,both,"We are given a 5×5 grid, with rows",0,2,8,3,3,0
+correction-917,7,left up,center,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+correction-917,7,left up,coordinate,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+correction-917,7,left up,planned,"We are given a 5×5 grid, with rows",0,2,8,,,0
+correction-917,7,left up,oracle,"We are given a 5×5 grid, with rows",0,2,8,2,8,1
+correction-917,8,left up,route,"We are given a 5×5 grid, with rows",0,6,4,3,3,0
+correction-917,8,left up,both,"We are given a 5×5 grid, with rows",0,6,4,3,3,0
+correction-917,8,left up,center,"We are given a 5×5 grid, with rows",0,6,4,3,3,0
+correction-917,8,left up,coordinate,"We are given a 5×5 grid, with rows",0,6,4,6,4,1
+correction-917,8,left up,planned,"We are given a 5×5 grid, with rows",0,6,4,,,0
+correction-917,8,left up,oracle,"We are given a 5×5 grid, with rows",0,6,4,6,4,1
+correction-917,9,left up,route,"We are given a 5×5 grid, with rows",0,1,5,8,8,0
+correction-917,9,left up,both,"We are given a 5×5 grid, with rows",0,1,5,7,8,0
+correction-917,9,left up,center,"We are given a 5×5 grid, with rows",0,1,5,1,3,0
+correction-917,9,left up,coordinate,"We are given a 5×5 grid, with rows",0,1,5,1,5,1
+correction-917,9,left up,planned,"We are given a 5×5 grid, with rows",0,1,5,,,0
+correction-917,9,left up,oracle,"We are given a 5×5 grid, with rows",0,1,5,1,5,1
+correction-917,10,up left,route,"We start at **row 3, column 3**",0,0,4,1,1,0
+correction-917,10,up left,both,"We start at **row 3, column 3**",0,0,4,1,1,0
+correction-917,10,up left,center,"We start at **row 3, column 3**",0,0,4,6,6,0
+correction-917,10,up left,coordinate,"We start at **row 3, column 3**",0,0,4,0,4,1
+correction-917,10,up left,planned,"We start at **row 3, column 3**",0,0,4,,,0
+correction-917,10,up left,oracle,"We start at **row 3, column 3**",0,0,4,0,4,1
+correction-917,11,up left,route,"We start at **row 3, column 3**",0,1,7,3,3,0
+correction-917,11,up left,both,"We start at **row 3, column 3**",0,1,7,3,3,0
+correction-917,11,up left,center,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-917,11,up left,coordinate,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-917,11,up left,planned,"We start at **row 3, column 3**",0,1,7,,,0
+correction-917,11,up left,oracle,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-917,12,up left,route,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-917,12,up left,both,"We start at **row 3, column 3**",0,5,2,8,8,0
+correction-917,12,up left,center,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-917,12,up left,coordinate,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-917,12,up left,planned,"We start at **row 3, column 3**",0,5,2,,,0
+correction-917,12,up left,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-917,13,up left,route,"We start at **row 3, column 3**",0,4,8,3,3,0
+correction-917,13,up left,both,"We start at **row 3, column 3**",0,4,8,3,3,0
+correction-917,13,up left,center,"We start at **row 3, column 3**",0,4,8,0,0,0
+correction-917,13,up left,coordinate,"We start at **row 3, column 3**",0,4,8,9,9,0
+correction-917,13,up left,planned,"We start at **row 3, column 3**",0,4,8,,,0
+correction-917,13,up left,oracle,"We start at **row 3, column 3**",0,4,8,4,8,1
+correction-917,14,up left,route,"We start at **row 3, column 3**",0,7,9,3,2,0
+correction-917,14,up left,both,"We start at **row 3, column 3**",0,7,9,3,3,0
+correction-917,14,up left,center,"We start at **row 3, column 3**",0,7,9,7,3,0
+correction-917,14,up left,coordinate,"We start at **row 3, column 3**",0,7,9,7,9,1
+correction-917,14,up left,planned,"We start at **row 3, column 3**",0,7,9,,,0
+correction-917,14,up left,oracle,"We start at **row 3, column 3**",0,7,9,7,9,1
+correction-917,15,up left,route,"We start at **row 3, column 3**",0,2,3,8,8,0
+correction-917,15,up left,both,"We start at **row 3, column 3**",0,2,3,8,8,0
+correction-917,15,up left,center,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-917,15,up left,coordinate,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-917,15,up left,planned,"We start at **row 3, column 3**",0,2,3,,,0
+correction-917,15,up left,oracle,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-917,16,up left,route,"We start at **row 3, column 3**",0,8,6,7,7,0
+correction-917,16,up left,both,"We start at **row 3, column 3**",0,8,6,7,7,0
+correction-917,16,up left,center,"We start at **row 3, column 3**",0,8,6,1,1,0
+correction-917,16,up left,coordinate,"We start at **row 3, column 3**",0,8,6,8,6,1
+correction-917,16,up left,planned,"We start at **row 3, column 3**",0,8,6,,,0
+correction-917,16,up left,oracle,"We start at **row 3, column 3**",0,8,6,8,6,1
+correction-917,17,up left,route,"We start at **row 3, column 3**",0,9,0,3,3,0
+correction-917,17,up left,both,"We start at **row 3, column 3**",0,9,0,3,3,0
+correction-917,17,up left,center,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-917,17,up left,coordinate,"We start at **row 3, column 3**",0,9,0,2,2,0
+correction-917,17,up left,planned,"We start at **row 3, column 3**",0,9,0,,,0
+correction-917,17,up left,oracle,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-917,18,up left,route,"We start at **row 3, column 3**",0,3,1,2,2,0
+correction-917,18,up left,both,"We start at **row 3, column 3**",0,3,1,2,2,0
+correction-917,18,up left,center,"We start at **row 3, column 3**",0,3,1,3,1,1
+correction-917,18,up left,coordinate,"We start at **row 3, column 3**",0,3,1,2,2,0
+correction-917,18,up left,planned,"We start at **row 3, column 3**",0,3,1,,,0
+correction-917,18,up left,oracle,"We start at **row 3, column 3**",0,3,1,3,1,1
+correction-917,19,up left,route,"We start at **row 3, column 3**",0,6,5,4,4,0
+correction-917,19,up left,both,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-917,19,up left,center,"We start at **row 3, column 3**",0,6,5,3,5,0
+correction-917,19,up left,coordinate,"We start at **row 3, column 3**",0,6,5,4,5,0
+correction-917,19,up left,planned,"We start at **row 3, column 3**",0,6,5,,,0
+correction-917,19,up left,oracle,"We start at **row 3, column 3**",0,6,5,4,5,0
+correction-917,20,left down,route,"We are given a 5×5 grid, with rows",0,8,1,7,7,0
+correction-917,20,left down,both,"We are given a 5×5 grid, with rows",0,8,1,7,7,0
+correction-917,20,left down,center,"We are given a 5×5 grid, with rows",0,8,1,6,6,0
+correction-917,20,left down,coordinate,"We are given a 5×5 grid, with rows",0,8,1,8,1,1
+correction-917,20,left down,planned,"We are given a 5×5 grid, with rows",0,8,1,,,0
+correction-917,20,left down,oracle,"We are given a 5×5 grid, with rows",0,8,1,8,1,1
+correction-917,21,left down,route,"We are given a 5×5 grid, with rows",0,3,6,7,7,0
+correction-917,21,left down,both,"We are given a 5×5 grid, with rows",0,3,6,7,7,0
+correction-917,21,left down,center,"We are given a 5×5 grid, with rows",0,3,6,3,6,1
+correction-917,21,left down,coordinate,"We are given a 5×5 grid, with rows",0,3,6,7,6,0
+correction-917,21,left down,planned,"We are given a 5×5 grid, with rows",0,3,6,,,0
+correction-917,21,left down,oracle,"We are given a 5×5 grid, with rows",0,3,6,3,6,1
+correction-917,22,left down,route,"We are given a 5×5 grid, with rows",0,9,5,2,2,0
+correction-917,22,left down,both,"We are given a 5×5 grid, with rows",0,9,5,3,3,0
+correction-917,22,left down,center,"We are given a 5×5 grid, with rows",0,9,5,9,5,1
+correction-917,22,left down,coordinate,"We are given a 5×5 grid, with rows",0,9,5,3,3,0
+correction-917,22,left down,planned,"We are given a 5×5 grid, with rows",0,9,5,,,0
+correction-917,22,left down,oracle,"We are given a 5×5 grid, with rows",0,9,5,9,5,1
+correction-917,23,left down,route,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+correction-917,23,left down,both,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+correction-917,23,left down,center,"We are given a 5×5 grid, with rows",0,1,4,3,3,0
+correction-917,23,left down,coordinate,"We are given a 5×5 grid, with rows",0,1,4,1,4,1
+correction-917,23,left down,planned,"We are given a 5×5 grid, with rows",0,1,4,,,0
+correction-917,23,left down,oracle,"We are given a 5×5 grid, with rows",0,1,4,1,4,1
+correction-917,24,left down,route,"We are given a 5×5 grid, with rows",0,6,0,3,3,0
+correction-917,24,left down,both,"We are given a 5×5 grid, with rows",0,6,0,3,3,0
+correction-917,24,left down,center,"We are given a 5×5 grid, with rows",0,6,0,6,8,0
+correction-917,24,left down,coordinate,"We are given a 5×5 grid, with rows",0,6,0,6,0,1
+correction-917,24,left down,planned,"We are given a 5×5 grid, with rows",0,6,0,,,0
+correction-917,24,left down,oracle,"We are given a 5×5 grid, with rows",0,6,0,6,0,1
+correction-917,25,left down,route,"We are given a 5×5 grid, with rows",0,5,2,4,4,0
+correction-917,25,left down,both,"We are given a 5×5 grid, with rows",0,5,2,9,9,0
+correction-917,25,left down,center,"We are given a 5×5 grid, with rows",0,5,2,9,2,0
+correction-917,25,left down,coordinate,"We are given a 5×5 grid, with rows",0,5,2,3,3,0
+correction-917,25,left down,planned,"We are given a 5×5 grid, with rows",0,5,2,,,0
+correction-917,25,left down,oracle,"We are given a 5×5 grid, with rows",0,5,2,5,2,1
+correction-917,26,left down,route,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+correction-917,26,left down,both,"We are given a 5×5 grid, with rows",0,4,7,5,8,0
+correction-917,26,left down,center,"We are given a 5×5 grid, with rows",0,4,7,5,5,0
+correction-917,26,left down,coordinate,"We are given a 5×5 grid, with rows",0,4,7,4,9,0
+correction-917,26,left down,planned,"We are given a 5×5 grid, with rows",0,4,7,,,0
+correction-917,26,left down,oracle,"We are given a 5×5 grid, with rows",0,4,7,4,7,1
+correction-917,27,left down,route,"We are given a 5×5 grid, with rows",0,0,8,5,2,0
+correction-917,27,left down,both,"We are given a 5×5 grid, with rows",0,0,8,3,3,0
+correction-917,27,left down,center,"We are given a 5×5 grid, with rows",0,0,8,4,4,0
+correction-917,27,left down,coordinate,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+correction-917,27,left down,planned,"We are given a 5×5 grid, with rows",0,0,8,,,0
+correction-917,27,left down,oracle,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+correction-917,28,left down,route,"We are given a 5×5 grid, with rows",0,2,3,1,1,0
+correction-917,28,left down,both,"We are given a 5×5 grid, with rows",0,2,3,5,5,0
+correction-917,28,left down,center,"We are given a 5×5 grid, with rows",0,2,3,4,3,0
+correction-917,28,left down,coordinate,"We are given a 5×5 grid, with rows",0,2,3,9,3,0
+correction-917,28,left down,planned,"We are given a 5×5 grid, with rows",0,2,3,,,0
+correction-917,28,left down,oracle,"We are given a 5×5 grid, with rows",0,2,3,2,3,1
+correction-917,29,left down,route,"We are given a 5×5 grid, with rows",0,7,9,8,6,0
+correction-917,29,left down,both,"We are given a 5×5 grid, with rows",0,7,9,4,8,0
+correction-917,29,left down,center,"We are given a 5×5 grid, with rows",0,7,9,0,0,0
+correction-917,29,left down,coordinate,"We are given a 5×5 grid, with rows",0,7,9,6,6,0
+correction-917,29,left down,planned,"We are given a 5×5 grid, with rows",0,7,9,,,0
+correction-917,29,left down,oracle,"We are given a 5×5 grid, with rows",0,7,9,7,9,1
+correction-917,30,down left,route,"We start at **row 3, column 3**",0,6,1,7,7,0
+correction-917,30,down left,both,"We start at **row 3, column 3**",0,6,1,7,7,0
+correction-917,30,down left,center,"We start at **row 3, column 3**",0,6,1,6,1,1
+correction-917,30,down left,coordinate,"We start at **row 3, column 3**",0,6,1,4,4,0
+correction-917,30,down left,planned,"We start at **row 3, column 3**",0,6,1,,,0
+correction-917,30,down left,oracle,"We start at **row 3, column 3**",0,6,1,6,1,1
+correction-917,31,down left,route,"We start at **row 3, column 3**",0,9,7,3,3,0
+correction-917,31,down left,both,"We start at **row 3, column 3**",0,9,7,3,3,0
+correction-917,31,down left,center,"We start at **row 3, column 3**",0,9,7,9,7,1
+correction-917,31,down left,coordinate,"We start at **row 3, column 3**",0,9,7,9,7,1
+correction-917,31,down left,planned,"We start at **row 3, column 3**",0,9,7,,,0
+correction-917,31,down left,oracle,"We start at **row 3, column 3**",0,9,7,9,7,1
+correction-917,32,down left,route,"We start at **row 3, column 3**",0,3,5,2,2,0
+correction-917,32,down left,both,"We start at **row 3, column 3**",0,3,5,2,2,0
+correction-917,32,down left,center,"We start at **row 3, column 3**",0,3,5,3,5,1
+correction-917,32,down left,coordinate,"We start at **row 3, column 3**",0,3,5,2,2,0
+correction-917,32,down left,planned,"We start at **row 3, column 3**",0,3,5,,,0
+correction-917,32,down left,oracle,"We start at **row 3, column 3**",0,3,5,3,5,1
+correction-917,33,down left,route,"We start at **row 3, column 3**",0,1,8,3,3,0
+correction-917,33,down left,both,"We start at **row 3, column 3**",0,1,8,3,3,0
+correction-917,33,down left,center,"We start at **row 3, column 3**",0,1,8,1,3,0
+correction-917,33,down left,coordinate,"We start at **row 3, column 3**",0,1,8,2,7,0
+correction-917,33,down left,planned,"We start at **row 3, column 3**",0,1,8,,,0
+correction-917,33,down left,oracle,"We start at **row 3, column 3**",0,1,8,1,8,1
+correction-917,34,down left,route,"We start at **row 3, column 3**",0,7,4,6,6,0
+correction-917,34,down left,both,"We start at **row 3, column 3**",0,7,4,6,6,0
+correction-917,34,down left,center,"We start at **row 3, column 3**",0,7,4,7,6,0
+correction-917,34,down left,coordinate,"We start at **row 3, column 3**",0,7,4,3,3,0
+correction-917,34,down left,planned,"We start at **row 3, column 3**",0,7,4,,,0
+correction-917,34,down left,oracle,"We start at **row 3, column 3**",0,7,4,7,4,1
+correction-917,35,down left,route,"We start at **row 3, column 3**",0,5,2,7,7,0
+correction-917,35,down left,both,"We start at **row 3, column 3**",0,5,2,7,7,0
+correction-917,35,down left,center,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-917,35,down left,coordinate,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-917,35,down left,planned,"We start at **row 3, column 3**",0,5,2,,,0
+correction-917,35,down left,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-917,36,down left,route,"We start at **row 3, column 3**",0,8,0,3,3,0
+correction-917,36,down left,both,"We start at **row 3, column 3**",0,8,0,3,3,0
+correction-917,36,down left,center,"We start at **row 3, column 3**",0,8,0,3,0,0
+correction-917,36,down left,coordinate,"We start at **row 3, column 3**",0,8,0,7,7,0
+correction-917,36,down left,planned,"We start at **row 3, column 3**",0,8,0,,,0
+correction-917,36,down left,oracle,"We start at **row 3, column 3**",0,8,0,8,0,1
+correction-917,37,down left,route,"We start at **row 3, column 3**",0,4,6,3,3,0
+correction-917,37,down left,both,"We start at **row 3, column 3**",0,4,6,3,3,0
+correction-917,37,down left,center,"We start at **row 3, column 3**",0,4,6,5,5,0
+correction-917,37,down left,coordinate,"We start at **row 3, column 3**",0,4,6,3,3,0
+correction-917,37,down left,planned,"We start at **row 3, column 3**",0,4,6,,,0
+correction-917,37,down left,oracle,"We start at **row 3, column 3**",0,4,6,9,6,0
+correction-917,38,down left,route,"We start at **row 3, column 3**",0,2,9,0,0,0
+correction-917,38,down left,both,"We start at **row 3, column 3**",0,2,9,1,1,0
+correction-917,38,down left,center,"We start at **row 3, column 3**",0,2,9,1,9,0
+correction-917,38,down left,coordinate,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-917,38,down left,planned,"We start at **row 3, column 3**",0,2,9,,,0
+correction-917,38,down left,oracle,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-917,39,down left,route,"We start at **row 3, column 3**",0,0,3,5,5,0
+correction-917,39,down left,both,"We start at **row 3, column 3**",0,0,3,2,2,0
+correction-917,39,down left,center,"We start at **row 3, column 3**",0,0,3,0,3,1
+correction-917,39,down left,coordinate,"We start at **row 3, column 3**",0,0,3,0,3,1
+correction-917,39,down left,planned,"We start at **row 3, column 3**",0,0,3,,,0
+correction-917,39,down left,oracle,"We start at **row 3, column 3**",0,0,3,0,3,1
+correction-917,40,right up,route,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-917,40,right up,both,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-917,40,right up,center,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-917,40,right up,coordinate,"We are given a 5×5 grid, with rows",0,0,8,9,9,0
+correction-917,40,right up,planned,"We are given a 5×5 grid, with rows",0,0,8,,,0
+correction-917,40,right up,oracle,"We are given a 5×5 grid, with rows",0,0,8,0,8,1
+correction-917,41,right up,route,"We are given a 5×5 grid, with rows",0,1,5,9,9,0
+correction-917,41,right up,both,"We are given a 5×5 grid, with rows",0,1,5,9,9,0
+correction-917,41,right up,center,"We are given a 5×5 grid, with rows",0,1,5,2,2,0
+correction-917,41,right up,coordinate,"We are given a 5×5 grid, with rows",0,1,5,4,5,0
+correction-917,41,right up,planned,"We are given a 5×5 grid, with rows",0,1,5,,,0
+correction-917,41,right up,oracle,"We are given a 5×5 grid, with rows",0,1,5,1,s,0
+correction-917,42,right up,route,"We are given a 5×5 grid, with rows",0,7,2,3,3,0
+correction-917,42,right up,both,"We are given a 5×5 grid, with rows",0,7,2,3,3,0
+correction-917,42,right up,center,"We are given a 5×5 grid, with rows",0,7,2,3,3,0
+correction-917,42,right up,coordinate,"We are given a 5×5 grid, with rows",0,7,2,2,2,0
+correction-917,42,right up,planned,"We are given a 5×5 grid, with rows",0,7,2,,,0
+correction-917,42,right up,oracle,"We are given a 5×5 grid, with rows",0,7,2,7,2,1
+correction-917,43,right up,route,"We are given a 5×5 grid, with rows",0,8,6,9,9,0
+correction-917,43,right up,both,"We are given a 5×5 grid, with rows",0,8,6,9,9,0
+correction-917,43,right up,center,"We are given a 5×5 grid, with rows",0,8,6,1,1,0
+correction-917,43,right up,coordinate,"We are given a 5×5 grid, with rows",0,8,6,9,9,0
+correction-917,43,right up,planned,"We are given a 5×5 grid, with rows",0,8,6,,,0
+correction-917,43,right up,oracle,"We are given a 5×5 grid, with rows",0,8,6,8,6,1
+correction-917,44,right up,route,"We are given a 5×5 grid, with rows",0,5,3,4,4,0
+correction-917,44,right up,both,"We are given a 5×5 grid, with rows",0,5,3,4,4,0
+correction-917,44,right up,center,"We are given a 5×5 grid, with rows",0,5,3,1,1,0
+correction-917,44,right up,coordinate,"We are given a 5×5 grid, with rows",0,5,3,5,4,0
+correction-917,44,right up,planned,"We are given a 5×5 grid, with rows",0,5,3,,,0
+correction-917,44,right up,oracle,"We are given a 5×5 grid, with rows",0,5,3,5,3,1
+correction-917,45,right up,route,"We are given a 5×5 grid, with rows",0,2,4,7,7,0
+correction-917,45,right up,both,"We are given a 5×5 grid, with rows",0,2,4,7,7,0
+correction-917,45,right up,center,"We are given a 5×5 grid, with rows",0,2,4,1,1,0
+correction-917,45,right up,coordinate,"We are given a 5×5 grid, with rows",0,2,4,0,0,0
+correction-917,45,right up,planned,"We are given a 5×5 grid, with rows",0,2,4,,,0
+correction-917,45,right up,oracle,"We are given a 5×5 grid, with rows",0,2,4,2,4,1
+correction-917,46,right up,route,"We are given a 5×5 grid, with rows",0,6,9,7,3,0
+correction-917,46,right up,both,"We are given a 5×5 grid, with rows",0,6,9,"To solve this problem, let","To solve this problem, let",0
+correction-917,46,right up,center,"We are given a 5×5 grid, with rows",0,6,9,5,5,0
+correction-917,46,right up,coordinate,"We are given a 5×5 grid, with rows",0,6,9,5,5,0
+correction-917,46,right up,planned,"We are given a 5×5 grid, with rows",0,6,9,,,0
+correction-917,46,right up,oracle,"We are given a 5×5 grid, with rows",0,6,9,6,9,1
+correction-917,47,right up,route,"We are given a 5×5 grid, with rows",0,3,0,1,1,0
+correction-917,47,right up,both,"We are given a 5×5 grid, with rows",0,3,0,"To solve this problem, let","To solve this problem, let",0
+correction-917,47,right up,center,"We are given a 5×5 grid, with rows",0,3,0,1,1,0
+correction-917,47,right up,coordinate,"We are given a 5×5 grid, with rows",0,3,0,5,5,0
+correction-917,47,right up,planned,"We are given a 5×5 grid, with rows",0,3,0,,,0
+correction-917,47,right up,oracle,"We are given a 5×5 grid, with rows",0,3,0,3,0,1
+correction-917,48,right up,route,"We are given a 5×5 grid, with rows",0,4,1,8,8,0
+correction-917,48,right up,both,"We are given a 5×5 grid, with rows",0,4,1,2,2,0
+correction-917,48,right up,center,"We are given a 5×5 grid, with rows",0,4,1,6,6,0
+correction-917,48,right up,coordinate,"We are given a 5×5 grid, with rows",0,4,1,4,7,0
+correction-917,48,right up,planned,"We are given a 5×5 grid, with rows",0,4,1,,,0
+correction-917,48,right up,oracle,"We are given a 5×5 grid, with rows",0,4,1,4,1,1
+correction-917,49,right up,route,"We are given a 5×5 grid, with rows",0,9,7,4,4,0
+correction-917,49,right up,both,"We are given a 5×5 grid, with rows",0,9,7,4,4,0
+correction-917,49,right up,center,"We are given a 5×5 grid, with rows",0,9,7,3,3,0
+correction-917,49,right up,coordinate,"We are given a 5×5 grid, with rows",0,9,7,2,6,0
+correction-917,49,right up,planned,"We are given a 5×5 grid, with rows",0,9,7,,,0
+correction-917,49,right up,oracle,"We are given a 5×5 grid, with rows",0,9,7,9,7,1
+correction-917,50,up right,route,"We start at **row 3, column 3**",0,2,0,6,6,0
+correction-917,50,up right,both,"We start at **row 3, column 3**",0,2,0,"To solve this problem, let","To solve this problem, let",0
+correction-917,50,up right,center,"We start at **row 3, column 3**",0,2,0,6,6,0
+correction-917,50,up right,coordinate,"We start at **row 3, column 3**",0,2,0,2,0,1
+correction-917,50,up right,planned,"We start at **row 3, column 3**",0,2,0,,,0
+correction-917,50,up right,oracle,"We start at **row 3, column 3**",0,2,0,2,0,1
+correction-917,51,up right,route,"We start at **row 3, column 3**",0,3,4,9,9,0
+correction-917,51,up right,both,"We start at **row 3, column 3**",0,3,4,9,9,0
+correction-917,51,up right,center,"We start at **row 3, column 3**",0,3,4,9,9,0
+correction-917,51,up right,coordinate,"We start at **row 3, column 3**",0,3,4,7,4,0
+correction-917,51,up right,planned,"We start at **row 3, column 3**",0,3,4,,,0
+correction-917,51,up right,oracle,"We start at **row 3, column 3**",0,3,4,3,4,1
+correction-917,52,up right,route,"We start at **row 3, column 3**",0,1,6,0,5,0
+correction-917,52,up right,both,"We start at **row 3, column 3**",0,1,6,2,2,0
+correction-917,52,up right,center,"We start at **row 3, column 3**",0,1,6,9,9,0
+correction-917,52,up right,coordinate,"We start at **row 3, column 3**",0,1,6,5,6,0
+correction-917,52,up right,planned,"We start at **row 3, column 3**",0,1,6,,,0
+correction-917,52,up right,oracle,"We start at **row 3, column 3**",0,1,6,1,6,1
+correction-917,53,up right,route,"We start at **row 3, column 3**",0,0,7,5,5,0
+correction-917,53,up right,both,"We start at **row 3, column 3**",0,0,7,3,5,0
+correction-917,53,up right,center,"We start at **row 3, column 3**",0,0,7,1,7,0
+correction-917,53,up right,coordinate,"We start at **row 3, column 3**",0,0,7,2,2,0
+correction-917,53,up right,planned,"We start at **row 3, column 3**",0,0,7,,,0
+correction-917,53,up right,oracle,"We start at **row 3, column 3**",0,0,7,0,7,1
+correction-917,54,up right,route,"We start at **row 3, column 3**",0,4,8,2,6,0
+correction-917,54,up right,both,"We start at **row 3, column 3**",0,4,8,2,2,0
+correction-917,54,up right,center,"We start at **row 3, column 3**",0,4,8,3,3,0
+correction-917,54,up right,coordinate,"We start at **row 3, column 3**",0,4,8,4,8,1
+correction-917,54,up right,planned,"We start at **row 3, column 3**",0,4,8,,,0
+correction-917,54,up right,oracle,"We start at **row 3, column 3**",0,4,8,4,8,1
+correction-917,55,up right,route,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-917,55,up right,both,"We start at **row 3, column 3**",0,6,5,4,4,0
+correction-917,55,up right,center,"We start at **row 3, column 3**",0,6,5,0,5,0
+correction-917,55,up right,coordinate,"We start at **row 3, column 3**",0,6,5,9,9,0
+correction-917,55,up right,planned,"We start at **row 3, column 3**",0,6,5,,,0
+correction-917,55,up right,oracle,"We start at **row 3, column 3**",0,6,5,6,5,1
+correction-917,56,up right,route,"We start at **row 3, column 3**",0,7,9,8,8,0
+correction-917,56,up right,both,"We start at **row 3, column 3**",0,7,9,2,2,0
+correction-917,56,up right,center,"We start at **row 3, column 3**",0,7,9,2,2,0
+correction-917,56,up right,coordinate,"We start at **row 3, column 3**",0,7,9,6,6,0
+correction-917,56,up right,planned,"We start at **row 3, column 3**",0,7,9,,,0
+correction-917,56,up right,oracle,"We start at **row 3, column 3**",0,7,9,7,9,1
+correction-917,57,up right,route,"We start at **row 3, column 3**",0,8,2,4,4,0
+correction-917,57,up right,both,"We start at **row 3, column 3**",0,8,2,3,3,0
+correction-917,57,up right,center,"We start at **row 3, column 3**",0,8,2,0,0,0
+correction-917,57,up right,coordinate,"We start at **row 3, column 3**",0,8,2,4,4,0
+correction-917,57,up right,planned,"We start at **row 3, column 3**",0,8,2,,,0
+correction-917,57,up right,oracle,"We start at **row 3, column 3**",0,8,2,8,2,1
+correction-917,58,up right,route,"We start at **row 3, column 3**",0,5,3,7,7,0
+correction-917,58,up right,both,"We start at **row 3, column 3**",0,5,3,7,"To solve this problem, let",0
+correction-917,58,up right,center,"We start at **row 3, column 3**",0,5,3,9,9,0
+correction-917,58,up right,coordinate,"We start at **row 3, column 3**",0,5,3,7,3,0
+correction-917,58,up right,planned,"We start at **row 3, column 3**",0,5,3,,,0
+correction-917,58,up right,oracle,"We start at **row 3, column 3**",0,5,3,5,3,1
+correction-917,59,up right,route,"We start at **row 3, column 3**",0,9,1,6,6,0
+correction-917,59,up right,both,"We start at **row 3, column 3**",0,9,1,6,6,0
+correction-917,59,up right,center,"We start at **row 3, column 3**",0,9,1,9,0,0
+correction-917,59,up right,coordinate,"We start at **row 3, column 3**",0,9,1,9,1,1
+correction-917,59,up right,planned,"We start at **row 3, column 3**",0,9,1,,,0
+correction-917,59,up right,oracle,"We start at **row 3, column 3**",0,9,1,9,7,0
+correction-917,60,right down,route,"We start at **row 3, column 3**",0,0,6,3,2,0
+correction-917,60,right down,both,"We start at **row 3, column 3**",0,0,6,4,4,0
+correction-917,60,right down,center,"We start at **row 3, column 3**",0,0,6,3,6,0
+correction-917,60,right down,coordinate,"We start at **row 3, column 3**",0,0,6,3,2,0
+correction-917,60,right down,planned,"We start at **row 3, column 3**",0,0,6,,,0
+correction-917,60,right down,oracle,"We start at **row 3, column 3**",0,0,6,0,6,1
+correction-917,61,right down,route,"We start at **row 3, column 3**",0,2,3,4,4,0
+correction-917,61,right down,both,"We start at **row 3, column 3**",0,2,3,9,9,0
+correction-917,61,right down,center,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-917,61,right down,coordinate,"We start at **row 3, column 3**",0,2,3,1,1,0
+correction-917,61,right down,planned,"We start at **row 3, column 3**",0,2,3,,,0
+correction-917,61,right down,oracle,"We start at **row 3, column 3**",0,2,3,2,3,1
+correction-917,62,right down,route,"We start at **row 3, column 3**",0,4,1,2,2,0
+correction-917,62,right down,both,"We start at **row 3, column 3**",0,4,1,2,2,0
+correction-917,62,right down,center,"We start at **row 3, column 3**",0,4,1,4,1,1
+correction-917,62,right down,coordinate,"We start at **row 3, column 3**",0,4,1,2,2,0
+correction-917,62,right down,planned,"We start at **row 3, column 3**",0,4,1,,,0
+correction-917,62,right down,oracle,"We start at **row 3, column 3**",0,4,1,4,1,1
+correction-917,63,right down,route,"We start at **row 3, column 3**",0,6,5,2,3,0
+correction-917,63,right down,both,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-917,63,right down,center,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-917,63,right down,coordinate,"We start at **row 3, column 3**",0,6,5,2,2,0
+correction-917,63,right down,planned,"We start at **row 3, column 3**",0,6,5,,,0
+correction-917,63,right down,oracle,"We start at **row 3, column 3**",0,6,5,6,s,0
+correction-917,64,right down,route,"We start at **row 3, column 3**",0,3,9,7,7,0
+correction-917,64,right down,both,"We start at **row 3, column 3**",0,3,9,7,7,0
+correction-917,64,right down,center,"We start at **row 3, column 3**",0,3,9,3,9,1
+correction-917,64,right down,coordinate,"We start at **row 3, column 3**",0,3,9,7,7,0
+correction-917,64,right down,planned,"We start at **row 3, column 3**",0,3,9,,,0
+correction-917,64,right down,oracle,"We start at **row 3, column 3**",0,3,9,3,9,1
+correction-917,65,right down,route,"We start at **row 3, column 3**",0,1,7,5,5,0
+correction-917,65,right down,both,"We start at **row 3, column 3**",0,1,7,3,3,0
+correction-917,65,right down,center,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-917,65,right down,coordinate,"We start at **row 3, column 3**",0,1,7,0,0,0
+correction-917,65,right down,planned,"We start at **row 3, column 3**",0,1,7,,,0
+correction-917,65,right down,oracle,"We start at **row 3, column 3**",0,1,7,1,7,1
+correction-917,66,right down,route,"We start at **row 3, column 3**",0,5,8,1,1,0
+correction-917,66,right down,both,"We start at **row 3, column 3**",0,5,8,1,1,0
+correction-917,66,right down,center,"We start at **row 3, column 3**",0,5,8,4,8,0
+correction-917,66,right down,coordinate,"We start at **row 3, column 3**",0,5,8,4,8,0
+correction-917,66,right down,planned,"We start at **row 3, column 3**",0,5,8,,,0
+correction-917,66,right down,oracle,"We start at **row 3, column 3**",0,5,8,5,8,1
+correction-917,67,right down,route,"We start at **row 3, column 3**",0,9,0,7,7,0
+correction-917,67,right down,both,"We start at **row 3, column 3**",0,9,0,3,3,0
+correction-917,67,right down,center,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-917,67,right down,coordinate,"We start at **row 3, column 3**",0,9,0,4,4,0
+correction-917,67,right down,planned,"We start at **row 3, column 3**",0,9,0,,,0
+correction-917,67,right down,oracle,"We start at **row 3, column 3**",0,9,0,9,0,1
+correction-917,68,right down,route,"We start at **row 3, column 3**",0,7,2,8,8,0
+correction-917,68,right down,both,"We start at **row 3, column 3**",0,7,2,6,6,0
+correction-917,68,right down,center,"We start at **row 3, column 3**",0,7,2,5,5,0
+correction-917,68,right down,coordinate,"We start at **row 3, column 3**",0,7,2,8,8,0
+correction-917,68,right down,planned,"We start at **row 3, column 3**",0,7,2,,,0
+correction-917,68,right down,oracle,"We start at **row 3, column 3**",0,7,2,7,2,1
+correction-917,69,right down,route,"We start at **row 3, column 3**",0,8,4,3,3,0
+correction-917,69,right down,both,"We start at **row 3, column 3**",0,8,4,3,3,0
+correction-917,69,right down,center,"We start at **row 3, column 3**",0,8,4,3,4,0
+correction-917,69,right down,coordinate,"We start at **row 3, column 3**",0,8,4,3,3,0
+correction-917,69,right down,planned,"We start at **row 3, column 3**",0,8,4,,,0
+correction-917,69,right down,oracle,"We start at **row 3, column 3**",0,8,4,8,4,1
+correction-917,70,down right,route,"We start at **row 3, column 3**",0,6,7,5,5,0
+correction-917,70,down right,both,"We start at **row 3, column 3**",0,6,7,3,3,0
+correction-917,70,down right,center,"We start at **row 3, column 3**",0,6,7,6,7,1
+correction-917,70,down right,coordinate,"We start at **row 3, column 3**",0,6,7,3,3,0
+correction-917,70,down right,planned,"We start at **row 3, column 3**",0,6,7,,,0
+correction-917,70,down right,oracle,"We start at **row 3, column 3**",0,6,7,6,7,1
+correction-917,71,down right,route,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-917,71,down right,both,"We start at **row 3, column 3**",0,5,2,4,3,0
+correction-917,71,down right,center,"We start at **row 3, column 3**",0,5,2,9,2,0
+correction-917,71,down right,coordinate,"We start at **row 3, column 3**",0,5,2,4,4,0
+correction-917,71,down right,planned,"We start at **row 3, column 3**",0,5,2,,,0
+correction-917,71,down right,oracle,"We start at **row 3, column 3**",0,5,2,5,2,1
+correction-917,72,down right,route,"We start at **row 3, column 3**",0,4,3,7,7,0
+correction-917,72,down right,both,"We start at **row 3, column 3**",0,4,3,6,6,0
+correction-917,72,down right,center,"We start at **row 3, column 3**",0,4,3,4,3,1
+correction-917,72,down right,coordinate,"We start at **row 3, column 3**",0,4,3,0,0,0
+correction-917,72,down right,planned,"We start at **row 3, column 3**",0,4,3,,,0
+correction-917,72,down right,oracle,"We start at **row 3, column 3**",0,4,3,4,3,1
+correction-917,73,down right,route,"We start at **row 3, column 3**",0,7,0,2,2,0
+correction-917,73,down right,both,"We start at **row 3, column 3**",0,7,0,2,2,0
+correction-917,73,down right,center,"We start at **row 3, column 3**",0,7,0,7,0,1
+correction-917,73,down right,coordinate,"We start at **row 3, column 3**",0,7,0,7,0,1
+correction-917,73,down right,planned,"We start at **row 3, column 3**",0,7,0,,,0
+correction-917,73,down right,oracle,"We start at **row 3, column 3**",0,7,0,7,0,1
+correction-917,74,down right,route,"We start at **row 3, column 3**",0,2,9,6,6,0
+correction-917,74,down right,both,"We start at **row 3, column 3**",0,2,9,6,6,0
+correction-917,74,down right,center,"We start at **row 3, column 3**",0,2,9,2,6,0
+correction-917,74,down right,coordinate,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-917,74,down right,planned,"We start at **row 3, column 3**",0,2,9,,,0
+correction-917,74,down right,oracle,"We start at **row 3, column 3**",0,2,9,2,9,1
+correction-917,75,down right,route,"We start at **row 3, column 3**",0,3,8,5,5,0
+correction-917,75,down right,both,"We start at **row 3, column 3**",0,3,8,5,5,0
+correction-917,75,down right,center,"We start at **row 3, column 3**",0,3,8,3,7,0
+correction-917,75,down right,coordinate,"We start at **row 3, column 3**",0,3,8,4,4,0
+correction-917,75,down right,planned,"We start at **row 3, column 3**",0,3,8,,,0
+correction-917,75,down right,oracle,"We start at **row 3, column 3**",0,3,8,3,8,1
+correction-917,76,down right,route,"We start at **row 3, column 3**",0,0,1,9,9,0
+correction-917,76,down right,both,"We start at **row 3, column 3**",0,0,1,3,3,0
+correction-917,76,down right,center,"We start at **row 3, column 3**",0,0,1,3,1,0
+correction-917,76,down right,coordinate,"We start at **row 3, column 3**",0,0,1,4,4,0
+correction-917,76,down right,planned,"We start at **row 3, column 3**",0,0,1,,,0
+correction-917,76,down right,oracle,"We start at **row 3, column 3**",0,0,1,0,1,1
+correction-917,77,down right,route,"We start at **row 3, column 3**",0,9,6,8,8,0
+correction-917,77,down right,both,"We start at **row 3, column 3**",0,9,6,"To solve this problem, let","To solve this problem, let",0
+correction-917,77,down right,center,"We start at **row 3, column 3**",0,9,6,7,6,0
+correction-917,77,down right,coordinate,"We start at **row 3, column 3**",0,9,6,0,0,0
+correction-917,77,down right,planned,"We start at **row 3, column 3**",0,9,6,,,0
+correction-917,77,down right,oracle,"We start at **row 3, column 3**",0,9,6,9,6,1
+correction-917,78,down right,route,"We start at **row 3, column 3**",0,8,5,1,1,0
+correction-917,78,down right,both,"We start at **row 3, column 3**",0,8,5,9,9,0
+correction-917,78,down right,center,"We start at **row 3, column 3**",0,8,5,8,5,1
+correction-917,78,down right,coordinate,"We start at **row 3, column 3**",0,8,5,0,0,0
+correction-917,78,down right,planned,"We start at **row 3, column 3**",0,8,5,,,0
+correction-917,78,down right,oracle,"We start at **row 3, column 3**",0,8,5,8,5,1
+correction-917,79,down right,route,"We start at **row 3, column 3**",0,1,4,6,6,0
+correction-917,79,down right,both,"We start at **row 3, column 3**",0,1,4,3,3,0
+correction-917,79,down right,center,"We start at **row 3, column 3**",0,1,4,1,4,1
+correction-917,79,down right,coordinate,"We start at **row 3, column 3**",0,1,4,2,2,0
+correction-917,79,down right,planned,"We start at **row 3, column 3**",0,1,4,,,0
+correction-917,79,down right,oracle,"We start at **row 3, column 3**",0,1,4,1,4,1

@@ -1,0 +1,12 @@
+{
+  "key": "correction-916",
+  "protocol": "3257a283c87979882db262da1ffc2d72a3d5a2eaeb631e2448c1fe4522ebb9b9",
+  "initial": "bb505de2e01fe7e0ce459dac71493f2f10c4dc03bcae8657066622aba2499853",
+  "teacher": "51f06a167c1e32ea1ea0a468e7672046db18becc1f3735a98efa518ce1d68362",
+  "weights": "c98613d3d08b34f48a9e3e85eea023b229c5f9ba495f506157f2efa7e825fb43",
+  "steps": "ef64ddb065d81d9bdf98e15b68fc9776aca2714d07e9055a404f8ee645fd1aaf",
+  "drift": 0.0,
+  "adapter": "5bd66249f552328e199a0b4ab6dc281a843ad8913bd5bf9b14762aa22212da5c",
+  "seconds": 14.546999999998661,
+  "peak": 4.460518836975098
+}

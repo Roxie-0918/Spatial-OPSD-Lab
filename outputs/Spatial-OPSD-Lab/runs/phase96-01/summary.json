@@ -1,0 +1,842 @@
+[
+  {
+    "arm": "base",
+    "goals": [
+      2,
+      6
+    ],
+    "n": 40,
+    "rates": {
+      "H": {
+        "hit": 15.0,
+        "target": 2.5,
+        "change_target": 22.5,
+        "row": 42.5,
+        "change_row": 67.5,
+        "retain_row": 5.0,
+        "column": 17.5,
+        "change_column": 42.5,
+        "retain_column": 5.0,
+        "opposite": 0,
+        "change_opposite": 17.5,
+        "retain_opposite": 10.0
+      },
+      "V": {
+        "hit": 17.5,
+        "target": 5.0,
+        "change_target": 27.500000000000004,
+        "row": 10.0,
+        "change_row": 42.5,
+        "retain_row": 7.5,
+        "column": 27.500000000000004,
+        "change_column": 52.5,
+        "retain_column": 7.5,
+        "opposite": 0,
+        "change_opposite": 12.5,
+        "retain_opposite": 15.0
+      }
+    },
+    "contrast": [
+      32.5,
+      22.5,
+      42.5
+    ],
+    "per_seed": [
+      32.5
+    ]
+  },
+  {
+    "arm": "base",
+    "goals": [
+      0,
+      8
+    ],
+    "n": 40,
+    "rates": {
+      "H": {
+        "hit": 67.5,
+        "target": 60.0,
+        "change_target": 82.5,
+        "row": 0,
+        "change_row": 17.5,
+        "retain_row": 67.5,
+        "column": 0,
+        "change_column": 15.0,
+        "retain_column": 65.0,
+        "opposite": 0,
+        "change_opposite": 20.0,
+        "retain_opposite": 67.5
+      },
+      "V": {
+        "hit": 62.5,
+        "target": 57.49999999999999,
+        "change_target": 75.0,
+        "row": 0,
+        "change_row": 17.5,
+        "retain_row": 60.0,
+        "column": 2.5,
+        "change_column": 32.5,
+        "retain_column": 57.49999999999999,
+        "opposite": 0,
+        "change_opposite": 27.500000000000004,
+        "retain_opposite": 57.49999999999999
+      }
+    },
+    "contrast": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "per_seed": [
+      0
+    ]
+  },
+  {
+    "arm": "base",
+    "goals": [
+      0
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 40.0,
+        "target": 25.0,
+        "change_target": 65.0,
+        "row": 0,
+        "change_row": 30.0,
+        "retain_row": 40.0,
+        "column": 0,
+        "change_column": 25.0,
+        "retain_column": 35.0,
+        "opposite": 0,
+        "change_opposite": 35.0,
+        "retain_opposite": 40.0
+      },
+      "V": {
+        "hit": 30.0,
+        "target": 20.0,
+        "change_target": 50.0,
+        "row": 0,
+        "change_row": 30.0,
+        "retain_row": 25.0,
+        "column": 5.0,
+        "change_column": 60.0,
+        "retain_column": 20.0,
+        "opposite": 0,
+        "change_opposite": 50.0,
+        "retain_opposite": 20.0
+      }
+    },
+    "contrast": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "per_seed": [
+      0
+    ]
+  },
+  {
+    "arm": "base",
+    "goals": [
+      2
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 25.0,
+        "target": 5.0,
+        "change_target": 40.0,
+        "row": 0,
+        "change_row": 35.0,
+        "retain_row": 10.0,
+        "column": 35.0,
+        "change_column": 75.0,
+        "retain_column": 10.0,
+        "opposite": 0,
+        "change_opposite": 25.0,
+        "retain_opposite": 20.0
+      },
+      "V": {
+        "hit": 20.0,
+        "target": 5.0,
+        "change_target": 20.0,
+        "row": 0,
+        "change_row": 15.0,
+        "retain_row": 10.0,
+        "column": 55.00000000000001,
+        "change_column": 90.0,
+        "retain_column": 5.0,
+        "opposite": 0,
+        "change_opposite": 15.0,
+        "retain_opposite": 15.0
+      }
+    },
+    "contrast": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "per_seed": [
+      0
+    ]
+  },
+  {
+    "arm": "base",
+    "goals": [
+      6
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 5.0,
+        "target": 0,
+        "change_target": 5.0,
+        "row": 85.0,
+        "change_row": 100,
+        "retain_row": 0,
+        "column": 0,
+        "change_column": 10.0,
+        "retain_column": 0,
+        "opposite": 0,
+        "change_opposite": 10.0,
+        "retain_opposite": 0
+      },
+      "V": {
+        "hit": 15.0,
+        "target": 5.0,
+        "change_target": 35.0,
+        "row": 20.0,
+        "change_row": 70.0,
+        "retain_row": 5.0,
+        "column": 0,
+        "change_column": 15.0,
+        "retain_column": 10.0,
+        "opposite": 0,
+        "change_opposite": 10.0,
+        "retain_opposite": 15.0
+      }
+    },
+    "contrast": [
+      65.0,
+      45.0,
+      85.0
+    ],
+    "per_seed": [
+      65.0
+    ]
+  },
+  {
+    "arm": "base",
+    "goals": [
+      8
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 95.0,
+        "target": 95.0,
+        "change_target": 100,
+        "row": 0,
+        "change_row": 5.0,
+        "retain_row": 95.0,
+        "column": 0,
+        "change_column": 5.0,
+        "retain_column": 95.0,
+        "opposite": 0,
+        "change_opposite": 5.0,
+        "retain_opposite": 95.0
+      },
+      "V": {
+        "hit": 95.0,
+        "target": 95.0,
+        "change_target": 100,
+        "row": 0,
+        "change_row": 5.0,
+        "retain_row": 95.0,
+        "column": 0,
+        "change_column": 5.0,
+        "retain_column": 95.0,
+        "opposite": 0,
+        "change_opposite": 5.0,
+        "retain_opposite": 95.0
+      }
+    },
+    "contrast": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "per_seed": [
+      0
+    ]
+  },
+  {
+    "arm": "original",
+    "goals": [
+      2,
+      6
+    ],
+    "n": 40,
+    "rates": {
+      "H": {
+        "hit": 20.0,
+        "target": 7.5,
+        "change_target": 31.666666666666664,
+        "row": 63.33333333333333,
+        "change_row": 85.0,
+        "retain_row": 11.666666666666666,
+        "column": 1.6666666666666667,
+        "change_column": 15.833333333333332,
+        "retain_column": 14.166666666666666,
+        "opposite": 0,
+        "change_opposite": 6.666666666666667,
+        "retain_opposite": 17.5
+      },
+      "V": {
+        "hit": 72.5,
+        "target": 62.5,
+        "change_target": 86.66666666666667,
+        "row": 0.8333333333333334,
+        "change_row": 8.333333333333332,
+        "retain_row": 70.0,
+        "column": 15.0,
+        "change_column": 36.666666666666664,
+        "retain_column": 62.5,
+        "opposite": 0,
+        "change_opposite": 11.666666666666666,
+        "retain_opposite": 65.83333333333333
+      }
+    },
+    "contrast": [
+      62.5,
+      51.67,
+      73.33
+    ],
+    "per_seed": [
+      65.0,
+      55.00000000000001,
+      67.5
+    ]
+  },
+  {
+    "arm": "original",
+    "goals": [
+      0,
+      8
+    ],
+    "n": 40,
+    "rates": {
+      "H": {
+        "hit": 100,
+        "target": 92.5,
+        "change_target": 100,
+        "row": 0,
+        "change_row": 0,
+        "retain_row": 100,
+        "column": 0,
+        "change_column": 0,
+        "retain_column": 100,
+        "opposite": 0,
+        "change_opposite": 1.6666666666666667,
+        "retain_opposite": 98.33333333333333
+      },
+      "V": {
+        "hit": 85.83333333333333,
+        "target": 79.16666666666666,
+        "change_target": 90.83333333333333,
+        "row": 0,
+        "change_row": 7.5,
+        "retain_row": 84.16666666666667,
+        "column": 2.5,
+        "change_column": 16.666666666666664,
+        "retain_column": 83.33333333333334,
+        "opposite": 0,
+        "change_opposite": 8.333333333333332,
+        "retain_opposite": 83.33333333333334
+      }
+    },
+    "contrast": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "per_seed": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "arm": "original",
+    "goals": [
+      0
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 100,
+        "target": 90.0,
+        "change_target": 100,
+        "row": 0,
+        "change_row": 0,
+        "retain_row": 100,
+        "column": 0,
+        "change_column": 0,
+        "retain_column": 100,
+        "opposite": 0,
+        "change_opposite": 3.3333333333333335,
+        "retain_opposite": 96.66666666666667
+      },
+      "V": {
+        "hit": 71.66666666666667,
+        "target": 63.33333333333333,
+        "change_target": 81.66666666666667,
+        "row": 0,
+        "change_row": 15.0,
+        "retain_row": 68.33333333333333,
+        "column": 5.0,
+        "change_column": 33.33333333333333,
+        "retain_column": 66.66666666666666,
+        "opposite": 0,
+        "change_opposite": 16.666666666666664,
+        "retain_opposite": 66.66666666666666
+      }
+    },
+    "contrast": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "per_seed": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "arm": "original",
+    "goals": [
+      2
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 23.333333333333332,
+        "target": 6.666666666666667,
+        "change_target": 36.666666666666664,
+        "row": 55.00000000000001,
+        "change_row": 80.0,
+        "retain_row": 13.333333333333334,
+        "column": 3.3333333333333335,
+        "change_column": 20.0,
+        "retain_column": 16.666666666666664,
+        "opposite": 0,
+        "change_opposite": 5.0,
+        "retain_opposite": 20.0
+      },
+      "V": {
+        "hit": 56.666666666666664,
+        "target": 40.0,
+        "change_target": 73.33333333333333,
+        "row": 0,
+        "change_row": 11.666666666666666,
+        "retain_row": 53.333333333333336,
+        "column": 30.0,
+        "change_column": 56.666666666666664,
+        "retain_column": 41.66666666666667,
+        "opposite": 0,
+        "change_opposite": 11.666666666666666,
+        "retain_opposite": 50.0
+      }
+    },
+    "contrast": [
+      55.0,
+      40.0,
+      70.0
+    ],
+    "per_seed": [
+      55.00000000000001,
+      30.0,
+      80.0
+    ]
+  },
+  {
+    "arm": "original",
+    "goals": [
+      6
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 16.666666666666664,
+        "target": 8.333333333333332,
+        "change_target": 26.666666666666668,
+        "row": 71.66666666666667,
+        "change_row": 90.0,
+        "retain_row": 10.0,
+        "column": 0,
+        "change_column": 11.666666666666666,
+        "retain_column": 11.666666666666666,
+        "opposite": 0,
+        "change_opposite": 8.333333333333332,
+        "retain_opposite": 15.0
+      },
+      "V": {
+        "hit": 88.33333333333333,
+        "target": 85.0,
+        "change_target": 100,
+        "row": 1.6666666666666667,
+        "change_row": 5.0,
+        "retain_row": 86.66666666666667,
+        "column": 0,
+        "change_column": 16.666666666666664,
+        "retain_column": 83.33333333333334,
+        "opposite": 0,
+        "change_opposite": 11.666666666666666,
+        "retain_opposite": 81.66666666666667
+      }
+    },
+    "contrast": [
+      70.0,
+      53.33,
+      85.0
+    ],
+    "per_seed": [
+      75.0,
+      80.0,
+      55.00000000000001
+    ]
+  },
+  {
+    "arm": "original",
+    "goals": [
+      8
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 100,
+        "target": 95.0,
+        "change_target": 100,
+        "row": 0,
+        "change_row": 0,
+        "retain_row": 100,
+        "column": 0,
+        "change_column": 0,
+        "retain_column": 100,
+        "opposite": 0,
+        "change_opposite": 0,
+        "retain_opposite": 100
+      },
+      "V": {
+        "hit": 100,
+        "target": 95.0,
+        "change_target": 100,
+        "row": 0,
+        "change_row": 0,
+        "retain_row": 100,
+        "column": 0,
+        "change_column": 0,
+        "retain_column": 100,
+        "opposite": 0,
+        "change_opposite": 0,
+        "retain_opposite": 100
+      }
+    },
+    "contrast": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "per_seed": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "arm": "dual",
+    "goals": [
+      2,
+      6
+    ],
+    "n": 40,
+    "rates": {
+      "H": {
+        "hit": 24.166666666666668,
+        "target": 12.5,
+        "change_target": 40.833333333333336,
+        "row": 54.166666666666664,
+        "change_row": 79.16666666666666,
+        "retain_row": 15.833333333333332,
+        "column": 1.6666666666666667,
+        "change_column": 14.166666666666666,
+        "retain_column": 20.833333333333336,
+        "opposite": 0,
+        "change_opposite": 6.666666666666667,
+        "retain_opposite": 23.333333333333332
+      },
+      "V": {
+        "hit": 81.66666666666667,
+        "target": 65.0,
+        "change_target": 92.5,
+        "row": 1.6666666666666667,
+        "change_row": 14.166666666666666,
+        "retain_row": 75.0,
+        "column": 4.166666666666666,
+        "change_column": 30.0,
+        "retain_column": 66.66666666666666,
+        "opposite": 0,
+        "change_opposite": 12.5,
+        "retain_opposite": 72.5
+      }
+    },
+    "contrast": [
+      52.5,
+      44.17,
+      61.67
+    ],
+    "per_seed": [
+      57.49999999999999,
+      45.0,
+      55.00000000000001
+    ]
+  },
+  {
+    "arm": "dual",
+    "goals": [
+      0,
+      8
+    ],
+    "n": 40,
+    "rates": {
+      "H": {
+        "hit": 99.16666666666667,
+        "target": 88.33333333333333,
+        "change_target": 99.16666666666667,
+        "row": 0,
+        "change_row": 0.8333333333333334,
+        "retain_row": 99.16666666666667,
+        "column": 0,
+        "change_column": 0.8333333333333334,
+        "retain_column": 98.33333333333333,
+        "opposite": 0,
+        "change_opposite": 2.5,
+        "retain_opposite": 96.66666666666667
+      },
+      "V": {
+        "hit": 91.66666666666666,
+        "target": 85.0,
+        "change_target": 96.66666666666667,
+        "row": 0,
+        "change_row": 2.5,
+        "retain_row": 90.83333333333333,
+        "column": 0,
+        "change_column": 10.833333333333334,
+        "retain_column": 89.16666666666667,
+        "opposite": 0,
+        "change_opposite": 5.0,
+        "retain_opposite": 87.5
+      }
+    },
+    "contrast": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "per_seed": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "arm": "dual",
+    "goals": [
+      0
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 100,
+        "target": 90.0,
+        "change_target": 100,
+        "row": 0,
+        "change_row": 0,
+        "retain_row": 100,
+        "column": 0,
+        "change_column": 0,
+        "retain_column": 100,
+        "opposite": 0,
+        "change_opposite": 1.6666666666666667,
+        "retain_opposite": 98.33333333333333
+      },
+      "V": {
+        "hit": 85.0,
+        "target": 76.66666666666667,
+        "change_target": 93.33333333333333,
+        "row": 0,
+        "change_row": 5.0,
+        "retain_row": 83.33333333333334,
+        "column": 0,
+        "change_column": 18.333333333333332,
+        "retain_column": 81.66666666666667,
+        "opposite": 0,
+        "change_opposite": 6.666666666666667,
+        "retain_opposite": 80.0
+      }
+    },
+    "contrast": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "per_seed": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "arm": "dual",
+    "goals": [
+      2
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 26.666666666666668,
+        "target": 10.0,
+        "change_target": 43.333333333333336,
+        "row": 51.66666666666667,
+        "change_row": 76.66666666666667,
+        "retain_row": 18.333333333333332,
+        "column": 0,
+        "change_column": 10.0,
+        "retain_column": 25.0,
+        "opposite": 0,
+        "change_opposite": 3.3333333333333335,
+        "retain_opposite": 26.666666666666668
+      },
+      "V": {
+        "hit": 75.0,
+        "target": 50.0,
+        "change_target": 85.0,
+        "row": 3.3333333333333335,
+        "change_row": 20.0,
+        "retain_row": 66.66666666666666,
+        "column": 8.333333333333332,
+        "change_column": 33.33333333333333,
+        "retain_column": 60.0,
+        "opposite": 0,
+        "change_opposite": 13.333333333333334,
+        "retain_opposite": 65.0
+      }
+    },
+    "contrast": [
+      48.33,
+      36.67,
+      60.0
+    ],
+    "per_seed": [
+      35.0,
+      80.0,
+      30.0
+    ]
+  },
+  {
+    "arm": "dual",
+    "goals": [
+      6
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 21.666666666666668,
+        "target": 15.0,
+        "change_target": 38.333333333333336,
+        "row": 56.666666666666664,
+        "change_row": 81.66666666666667,
+        "retain_row": 13.333333333333334,
+        "column": 3.3333333333333335,
+        "change_column": 18.333333333333332,
+        "retain_column": 16.666666666666664,
+        "opposite": 0,
+        "change_opposite": 10.0,
+        "retain_opposite": 20.0
+      },
+      "V": {
+        "hit": 88.33333333333333,
+        "target": 80.0,
+        "change_target": 100,
+        "row": 0,
+        "change_row": 8.333333333333332,
+        "retain_row": 83.33333333333334,
+        "column": 0,
+        "change_column": 26.666666666666668,
+        "retain_column": 73.33333333333333,
+        "opposite": 0,
+        "change_opposite": 11.666666666666666,
+        "retain_opposite": 80.0
+      }
+    },
+    "contrast": [
+      56.67,
+      43.33,
+      68.33
+    ],
+    "per_seed": [
+      80.0,
+      10.0,
+      80.0
+    ]
+  },
+  {
+    "arm": "dual",
+    "goals": [
+      8
+    ],
+    "n": 20,
+    "rates": {
+      "H": {
+        "hit": 98.33333333333333,
+        "target": 86.66666666666667,
+        "change_target": 98.33333333333333,
+        "row": 0,
+        "change_row": 1.6666666666666667,
+        "retain_row": 98.33333333333333,
+        "column": 0,
+        "change_column": 1.6666666666666667,
+        "retain_column": 96.66666666666667,
+        "opposite": 0,
+        "change_opposite": 3.3333333333333335,
+        "retain_opposite": 95.0
+      },
+      "V": {
+        "hit": 98.33333333333333,
+        "target": 93.33333333333333,
+        "change_target": 100,
+        "row": 0,
+        "change_row": 0,
+        "retain_row": 98.33333333333333,
+        "column": 0,
+        "change_column": 3.3333333333333335,
+        "retain_column": 96.66666666666667,
+        "opposite": 0,
+        "change_opposite": 3.3333333333333335,
+        "retain_opposite": 95.0
+      }
+    },
+    "contrast": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "per_seed": [
+      0,
+      0,
+      0
+    ]
+  }
+]

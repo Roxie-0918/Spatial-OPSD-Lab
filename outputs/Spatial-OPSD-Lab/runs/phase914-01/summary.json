@@ -1,0 +1,179 @@
+{
+  "arms": {
+    "correction": {
+      "valid": 87.5,
+      "plan_ok": 83.33333333333334,
+      "strict": 3.125,
+      "format": 100,
+      "direct": 3.125,
+      "planned": 77.08333333333334,
+      "opposite": 1.0416666666666665,
+      "direct_single": 4.6875,
+      "planned_single": 78.64583333333334
+    },
+    "base": {
+      "valid": 84.375,
+      "plan_ok": 75.0,
+      "strict": 0,
+      "format": 100,
+      "direct": 0,
+      "planned": 68.75,
+      "opposite": 0,
+      "direct_single": 6.25,
+      "planned_single": 70.3125
+    }
+  },
+  "per_model": {
+    "base": {
+      "valid": 84.375,
+      "plan_ok": 75.0,
+      "strict": 0,
+      "format": 100,
+      "direct": 0,
+      "planned": 68.75,
+      "opposite": 0,
+      "direct_single": 6.25,
+      "planned_single": 70.3125
+    },
+    "correction-913": {
+      "valid": 90.625,
+      "plan_ok": 87.5,
+      "strict": 3.125,
+      "format": 100,
+      "direct": 3.125,
+      "planned": 81.25,
+      "opposite": 0,
+      "direct_single": 4.6875,
+      "planned_single": 82.8125
+    },
+    "correction-916": {
+      "valid": 84.375,
+      "plan_ok": 81.25,
+      "strict": 3.125,
+      "format": 100,
+      "direct": 3.125,
+      "planned": 75.0,
+      "opposite": 0,
+      "direct_single": 4.6875,
+      "planned_single": 76.5625
+    },
+    "correction-917": {
+      "valid": 87.5,
+      "plan_ok": 81.25,
+      "strict": 3.125,
+      "format": 100,
+      "direct": 3.125,
+      "planned": 75.0,
+      "opposite": 3.125,
+      "direct_single": 4.6875,
+      "planned_single": 76.5625
+    }
+  },
+  "lengths": {
+    "correction": {
+      "5": {
+        "valid": 85.41666666666666,
+        "plan_ok": 79.16666666666666,
+        "strict": 0,
+        "format": 100,
+        "direct": 0,
+        "planned": 79.16666666666666,
+        "opposite": 0,
+        "direct_single": 0,
+        "planned_single": 79.16666666666666
+      },
+      "6": {
+        "valid": 89.58333333333334,
+        "plan_ok": 87.5,
+        "strict": 6.25,
+        "format": 100,
+        "direct": 6.25,
+        "planned": 75.0,
+        "opposite": 2.083333333333333,
+        "direct_single": 9.375,
+        "planned_single": 78.125
+      }
+    },
+    "base": {
+      "5": {
+        "valid": 87.5,
+        "plan_ok": 75.0,
+        "strict": 0,
+        "format": 100,
+        "direct": 0,
+        "planned": 75.0,
+        "opposite": 0,
+        "direct_single": 6.25,
+        "planned_single": 75.0
+      },
+      "6": {
+        "valid": 81.25,
+        "plan_ok": 75.0,
+        "strict": 0,
+        "format": 100,
+        "direct": 0,
+        "planned": 62.5,
+        "opposite": 0,
+        "direct_single": 6.25,
+        "planned_single": 65.625
+      }
+    }
+  },
+  "paired": {
+    "correction": [
+      73.96,
+      59.38,
+      87.5
+    ],
+    "base": [
+      68.75,
+      53.12,
+      84.38
+    ]
+  },
+  "versus_base": {
+    "plan_ok": [
+      8.33,
+      -3.12,
+      21.88
+    ],
+    "direct": [
+      3.12,
+      0.0,
+      9.38
+    ],
+    "planned": [
+      8.33,
+      -3.12,
+      21.88
+    ]
+  },
+  "errors": {
+    "base": {
+      "invalid": 5,
+      "wrong_pos": 3,
+      "read_error": 2,
+      "passed": 22
+    },
+    "correction-913": {
+      "invalid": 3,
+      "wrong_pos": 1,
+      "read_error": 2,
+      "passed": 26
+    },
+    "correction-916": {
+      "invalid": 5,
+      "wrong_pos": 1,
+      "read_error": 2,
+      "passed": 24
+    },
+    "correction-917": {
+      "invalid": 4,
+      "wrong_pos": 2,
+      "read_error": 2,
+      "passed": 24
+    }
+  },
+  "calls": 828,
+  "peak": 4.618531227111816
+}

@@ -1,0 +1,22 @@
+{
+  "models": [
+    "base",
+    "original-913",
+    "dual-913",
+    "original-916",
+    "dual-916",
+    "original-917",
+    "dual-917"
+  ],
+  "source": "d0b756f4a7d049c79cc5c6dc27e96d96b0ef3a81225bfdab3d1849f7cb27804f",
+  "script": "fd91d63c2f2184efc7ab59a7f5d4763a45cb7b7c90b4a58afad06e260bdf1a1d",
+  "endpoint": "AUC for target following vs following any wrong corner, first free token, other outcomes excluded",
+  "diagnostics": "AUC for target vs all others; gray max full-vocabulary confidence >=0.8 per template",
+  "scores": [
+    "entropy",
+    "vis",
+    "teacher",
+    "spatial"
+  ],
+  "spatial": "TV(blank target)-mean TV(blank wrong corners)"
+}

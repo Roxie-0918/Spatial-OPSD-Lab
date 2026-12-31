@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>空间自蒸馏实验室 · 逐格核对</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f4f2;color:#1c3036;font:16px/1.6 system-ui,"Microsoft Yahei",sans-serif}
+main{max-width:1090px;margin:auto;padding:26px 18px 60px}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{color:#40636a;font-size:.9rem}h1{font-size:clamp(25px,4vw,37px);letter-spacing:-.025em;margin:16px 0 4px}
+h2{font-size:19px;margin:0 0 8px}a{color:#146658}p{margin:5px 0 12px}button,select{font:inherit;max-width:100%;border-radius:7px;background:white;border:1px solid #adbfbe;color:#1c3036;padding:7px 10px;cursor:pointer}
+button:hover,button:focus-visible{background:#dff1ee}section,article{border:1px solid #dce2df;background:#fff;padding:21px;border-radius:14px}
+nav{margin:19px 0}.grid{display:grid;grid-template-columns:minmax(300px, .85fr) minmax(400px,1.25fr);gap:16px;margin-bottom:16px}
+#board{margin:14px auto;display:grid;grid-template-columns:repeat(5,1fr);max-width:338px;border:1px solid #cad7d3}
+#board div{display:grid;place-items:center;line-height:1;background:#f6f8f7;border:1px solid #cad7d3;aspect-ratio:1;font:bold 22px/1.1 ui-monospace,monospace;position:relative}
+#board small{font:12px/1.05 system-ui;position:absolute;bottom:4px}
+#board .start{background:#e3eef7;color:#254b73}#board .target{background:#c8f2de;color:#085540}
+#board .outer{background:#ffe3c7;color:#884000}#board .other{background:#eae6f8;color:#4e3c75}
+#board .changed{outline:3px solid #202f3e;outline-offset:-3px}
+table{border-collapse:collapse;font-size:15px;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:center;border-bottom:1px solid #dce2df;padding:10px 4px}
+th{font-size:14px;font-weight:600;background:#f5f7f7}th:first-child,td:first-child{text-align:left}
+td.good{color:#006548;background:#f0faf4;font-weight:600}td.bad{color:#a14517}
+small,.sub{font-size:14px;color:#536870}.note{background:#eef4f3;padding:12px;border-radius:7px;margin-top:12px}
+#path{font-size:20px;font-weight:bold}#tip{margin-top:15px}article{min-width:0;overflow-x:auto}
+@media(max-width:800px){.grid{grid-template-columns:1fr}article,section{padding:14px}td,th{font-size:13px}nav{gap:7px}}
+</style></head><body><main>
+<header><span>SPATIAL-OPSD-LAB　 /　9.11 + 9.12</span><span><a href="../phase911-01/report.md">单格干预报告</a>　<a href="report.md">规划与裁图报告</a></span></header>
+<h1>从中心走两步，模型读的是哪一格？</h1>
+<p>先看原图，再单独换一个数字。跟随错误外角的样本可用筛选菜单找到。</p>
+<nav><select aria-label="查看模型" id="model"></select><select id="filter" aria-label="筛选图组"><option value="all">全部图组</option><option value="far">原指令跟随错误外角</option><option value="crop">完整图失败，中心九格成功</option><option value="miss">文字规划错误或无效</option></select>
+<div class="row"><button id="prev">上一组</button><span id="index" aria-live="polite"></span><button id="next">下一组</button></div></nav>
+<p id="empty" hidden>当前模型没有符合条件的图组。请选择其他筛选条件。</p>
+<div id="panel"><div class="grid">
+<section><div class="row"><span id="path"></span><select id="view" aria-label="选择替换位置"><option value="original">原图</option><option value="target">换目标</option><option value="outer">换外角</option><option value="control">换对面</option></select></div>
+<div id="board" role="group" aria-label="网格示意"></div>
+<div id="answer"></div><div class="sub">按记录重绘的数字示意图。颜色、位置标签和替换框没有输入模型。行列从 1 开始。</div></section>
+<article><h2>固定图片，改变提问方式</h2>
+<table><thead><tr><th>提示</th><th>原图</th><th>换目标</th><th>换外角</th><th>换对面</th></tr></thead><tbody id="prompts"></tbody></table>
+<p id="tip" class="note"></p><div class="sub">绿色为答对，棕色为答错。每次只换一格，换入同一个原图里没有的数字。空输出显示为 ∅。</div></article></div>
+<article><h2>把规划和读数拆开</h2><p id="plan"></p>
+<p class="note">本页保留 9.12 的原始失败记录。文字规划只允许生成 12 个 token，未能解析出坐标，模型裁图分支未执行。下表中 ∅ 表示没有可用回答。另见<a href="../phase913-01/report.md">延长输出复查</a>和<a href="../phase914-01/report.md">新路径验证</a>。</p>
+<table><thead><tr><th>输入与执行方式</th><th>原图回答</th><th>换目标后回答</th><th>两图都对</th></tr></thead><tbody id="tools"></tbody></table>
+<p class="sub">裁图和行列提示会额外提供空间信息。所有结果来自已保存的回答，切换菜单不调用模型。筛选后的单个例子不能代表总体效果。</p></article></div>
+</main>
+<script type="application/json" id="data">__PAYLOAD__</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id),d=JSON.parse(el("data").textContent);
+const directions={up:"上",down:"下",left:"左",right:"右"}, options=Object.keys(d.models);
+for(const k of options)el("model").add(new Option(k==="base"?"基座":"教师纠错 · "+k.split("-")[1],k));
+el("model").value=options[1];
+let ids=[],at=0;
+const current=()=>d.models[el("model").value];
+function reset(){
+ const filter=el("filter").value;
+ ids=current().map((_,i)=>i).filter(i=>{
+ const r=current()[i];
+ return filter==="all"||filter==="far"&&r.far||filter==="crop"&&r.gain||filter==="miss"&&!r.ok;
+ });
+ at=0; render();
+}
+function addRow(id,name,answers,gold,last){
+ const row=el(id).insertRow();row.insertCell().textContent=name;
+ answers.forEach((s,j)=>{const td=row.insertCell();td.textContent=s||"∅";td.className=s===gold[j]?"good":"bad";});
+ if(last!==undefined)row.insertCell().textContent=last?"是":"否";
+}
+function render(){
+ el("empty").hidden=!!ids.length;el("panel").hidden=!ids.length;
+ el("prev").disabled=el("next").disabled=ids.length<2;
+ el("index").textContent=ids.length?(at+1)+" / "+ids.length:"0 / 0";if(!ids.length)return;
+ const i=ids[at],r=current()[i],b=d.boards[i],v=el("view").value;
+ el("path").textContent="#"+String(i).padStart(2,"0")+"　"+b.moves.map(x=>directions[x]).join(" → ");
+ const board=el("board");board.replaceChildren();
+ const tags={12:["起点","start"],[b.target]:["目标","target"],[b.outer]:["外角","outer"],[b.control]:["对面","other"]};
+ [...b.digits].forEach((s,j)=>{
+ const cell=document.createElement("div");cell.textContent=j===b[v]?b.new:s;
+ if(tags[j]){cell.className=tags[j][1];const tag=document.createElement("small");tag.textContent=tags[j][0];cell.append(tag);}
+ if(j===b[v])cell.classList.add("changed");board.append(cell);
+ });
+ const a=b.digits[b.target],gold=[a,b.new,a,a];
+ el("answer").textContent="正确终点　"+b.coord+"　当前答案　"+(v==="target"?b.new:a);
+ el("prompts").replaceChildren();el("tools").replaceChildren();
+ Object.entries(r.q).forEach(([name,ans])=>addRow("prompts",name,ans,gold));
+ el("tip").textContent="原始指令下，"+(r.far?"模型跟随了同方向外角。原图回答 "+b.digits[b.outer]+"，只换外角后改答 "+b.new+"。":r.hit?"模型在原图和目标替换图都答对。":"未观察到同时跟随目标或同方向外角的两次回答。");
+ el("plan").textContent="文字规划输出　"+(r.action||"∅")+"　·　正确行列　"+b.coord+"　·　"+(r.ok?"规划正确":"规划错误或无效");
+ Object.entries(r.tools).forEach(([name,x])=>addRow("tools",name,x.slice(0,2),gold,x[2]));
+}
+el("prev").onclick=()=>{at=(at+ids.length-1)%ids.length;render()};
+el("next").onclick=()=>{at=(at+1)%ids.length;render()};
+el("filter").onchange=el("model").onchange=reset;el("view").onchange=render;reset();
+</script></body></html>

@@ -1,0 +1,992 @@
+{
+  "script": "d132be84aed252e0a46e27eb70633569162e3aebd0209e5d87506a2be2ea1c88",
+  "fits": {
+    "uniform-913": "575ab86e68456772ea41aaf91d4215970def3746263ba2a8cc53532b1a74c854",
+    "spatial-913": "455c562bf117f842796ca7d0f784b5b3dabb60dea13b131e9f6b6e00d8d44363",
+    "inverse-913": "d763dd8025b63ea92c2a7124a3545c8181327ccbf961a229a4ab8dc42c63e936",
+    "correction-913": "568823fb7dc0c038b9a396002c1b44f8af2fd7e8004455a3e295825f2e7190f3",
+    "uniform-916": "0fd25d425ed7efbe37ff67bd58a0a3c4d2223a60b428bc46b5a7870e65b8f04e",
+    "spatial-916": "396b8c9e1e9fd9b1fb42335319be52c43e74d1d55dc3ab5e7cb71f9d1245c96e",
+    "inverse-916": "730c722d626021eae3c592e072e71b5cc417846f986efaadbd70c11992192457",
+    "correction-916": "60851bdffa062b6757ffe19928c5e48caf9705c8e39800914fe00469d79607f6",
+    "uniform-917": "f699e6d4a79c5f02580e1a34902de8b79f0f5a56bcdaa6d2565bf1b9efc642b0",
+    "spatial-917": "ae6512d9231546e2744a43192cfe68d88ddc118c57431f3b3f2daee94903b277",
+    "inverse-917": "936c1312aac17402c79665db7ed46fd903d3334b6c3253ba5d8b3e618e5c55cc",
+    "correction-917": "71babf511587e201f4a1551deb2fd461cb93cde6cf46c09676a7ef4796e77e59"
+  },
+  "teacher": "51f06a167c1e32ea1ea0a468e7672046db18becc1f3735a98efa518ce1d68362",
+  "counts": [
+    5923,
+    6742,
+    5958,
+    6131,
+    5842,
+    5421,
+    5918,
+    6265,
+    5851,
+    5949
+  ],
+  "labels": [
+    {
+      "id": "train-grid-00-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-00-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-01-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-01-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-02-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-02-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-03-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-03-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-04-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-04-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-05-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-05-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-06-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-06-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-07-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-07-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-08-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-08-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-09-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-09-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-10-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-10-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-11-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-11-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-12-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-12-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-13-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-13-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-14-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-14-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-15-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-15-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-16-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-16-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-17-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-17-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-18-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-18-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-19-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-19-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-20-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-20-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-21-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-21-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-22-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-22-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-23-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-23-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-24-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-24-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-25-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-25-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-26-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-26-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-27-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-27-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-28-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-28-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-29-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-29-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-30-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-30-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-31-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-31-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-32-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-32-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-33-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-33-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-34-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-34-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-35-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-35-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-36-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-36-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-37-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-37-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-38-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-38-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-39-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-39-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-40-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-40-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-41-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-41-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-42-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-42-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-43-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-43-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-44-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-44-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-45-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-45-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-46-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-46-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-47-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-47-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-48-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-48-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-49-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-49-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-50-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-50-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-51-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-51-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-52-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-52-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-53-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-53-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-54-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-54-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-55-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-55-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-56-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-56-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-57-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-57-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-58-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-58-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-59-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-59-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-60-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-60-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-61-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-61-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-62-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-62-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-63-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-63-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-64-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-64-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-65-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-65-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-66-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-66-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-67-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-67-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-68-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-68-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-69-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-69-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-70-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-70-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-71-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-71-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-72-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-72-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-73-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-73-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-74-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-74-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-75-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-75-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-76-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-76-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-77-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-77-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-78-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-78-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-79-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-79-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-80-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-80-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-81-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-81-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-82-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-82-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-83-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-83-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-84-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-84-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-85-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-85-1-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-86-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-86-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-87-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-87-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-88-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-88-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-89-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-89-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-90-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-90-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-91-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-91-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-92-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-92-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-93-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-93-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-94-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-94-1-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-95-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-95-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-96-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-96-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-97-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-97-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-98-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-98-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-99-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-99-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-100-0-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-100-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-101-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-101-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-102-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-102-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-103-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-103-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-104-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-104-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-105-0-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-105-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-106-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-106-1-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-107-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-107-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-108-0-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-108-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-109-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-109-1-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-110-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-110-1-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-111-0-route",
+      "gold": "9"
+    },
+    {
+      "id": "train-grid-111-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-112-0-route",
+      "gold": "2"
+    },
+    {
+      "id": "train-grid-112-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-113-0-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-113-1-route",
+      "gold": "4"
+    },
+    {
+      "id": "train-grid-114-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-114-1-route",
+      "gold": "1"
+    },
+    {
+      "id": "train-grid-115-0-route",
+      "gold": "3"
+    },
+    {
+      "id": "train-grid-115-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-116-0-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-116-1-route",
+      "gold": "8"
+    },
+    {
+      "id": "train-grid-117-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-117-1-route",
+      "gold": "7"
+    },
+    {
+      "id": "train-grid-118-0-route",
+      "gold": "0"
+    },
+    {
+      "id": "train-grid-118-1-route",
+      "gold": "6"
+    },
+    {
+      "id": "train-grid-119-0-route",
+      "gold": "5"
+    },
+    {
+      "id": "train-grid-119-1-route",
+      "gold": "1"
+    }
+  ]
+}

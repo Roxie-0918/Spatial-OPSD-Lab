@@ -1,0 +1,9 @@
+{
+  "script": "1d7c6fb2ee00f0d26b885cc4b854feb4f41630c234ca1dc85a260d387331e995",
+  "exploratory": true,
+  "protocol": "4f1baed3edc9aec1cdf8e8040822f227129659dc227ed5f7e244b0817b88a249",
+  "test": "47c65eabca178dc70adadc48e32c3f70fdfbc780161e95d388369ec941e98033",
+  "diagnostic": "c7a2235b678fa3119c9467f0f0025c4fa4da798d25ee462a5b99d253c637b0ba",
+  "change": "C with teacher-only center 3 by 3 and remapped coordinates on 30 inner pairs",
+  "primary": "F minus C; inner and outer following rates; same evaluation after diagnosis"
+}

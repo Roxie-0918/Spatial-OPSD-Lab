@@ -1,0 +1,3618 @@
+[
+  {
+    "step": 1,
+    "id": "nyu-0514",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0575372539460659,
+    "mean_token_kl": 0.0575372539460659,
+    "mean_reverse": 0.11263289302587509,
+    "mean_forward": 0.0575372539460659
+  },
+  {
+    "step": 1,
+    "id": "nyu-0514",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.02526256814599037,
+    "mean_token_kl": 0.02526256814599037,
+    "mean_reverse": 0.020139317959547043,
+    "mean_forward": 0.02526256814599037
+  },
+  {
+    "step": 1,
+    "id": "nyu-0378",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.5730249285697937,
+    "mean_token_kl": 0.5730249285697937,
+    "mean_reverse": 0.7122207880020142,
+    "mean_forward": 0.5730249285697937
+  },
+  {
+    "step": 1,
+    "id": "nyu-0378",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.15520234405994415,
+    "mean_token_kl": 0.15520234405994415,
+    "mean_reverse": 0.20275850594043732,
+    "mean_forward": 0.15520234405994415
+  },
+  {
+    "step": 1,
+    "id": "nyu-1064",
+    "order": "orig",
+    "response_ids": [
+      32,
+      13,
+      4845
+    ],
+    "eos": true,
+    "text": "A. bed",
+    "first_kl": 0.13197927176952362,
+    "mean_token_kl": 0.38766002655029297,
+    "mean_reverse": 0.2076658308506012,
+    "mean_forward": 0.38766002655029297
+  },
+  {
+    "step": 1,
+    "id": "nyu-1064",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.032964952290058136,
+    "mean_token_kl": 0.032964952290058136,
+    "mean_reverse": 0.038853969424963,
+    "mean_forward": 0.032964952290058136
+  },
+  {
+    "step": 1,
+    "id": "nyu-0581",
+    "order": "orig",
+    "response_ids": [
+      33,
+      13,
+      21921
+    ],
+    "eos": true,
+    "text": "B. cabinet",
+    "first_kl": 0.06258614361286163,
+    "mean_token_kl": 0.07979200780391693,
+    "mean_reverse": 0.07221029698848724,
+    "mean_forward": 0.07979200780391693
+  },
+  {
+    "step": 1,
+    "id": "nyu-0581",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0675644651055336,
+    "mean_token_kl": 0.0675644651055336,
+    "mean_reverse": 0.12185841798782349,
+    "mean_forward": 0.0675644651055336
+  },
+  {
+    "step": 2,
+    "id": "nyu-0355",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.19893407821655273,
+    "mean_token_kl": 0.19893407821655273,
+    "mean_reverse": 0.22091169655323029,
+    "mean_forward": 0.19893407821655273
+  },
+  {
+    "step": 2,
+    "id": "nyu-0355",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.024248570203781128,
+    "mean_token_kl": 0.024248570203781128,
+    "mean_reverse": 0.02775825932621956,
+    "mean_forward": 0.024248570203781128
+  },
+  {
+    "step": 2,
+    "id": "nyu-1162",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.4625633656978607,
+    "mean_token_kl": 0.4625633656978607,
+    "mean_reverse": 0.4621906578540802,
+    "mean_forward": 0.4625633656978607
+  },
+  {
+    "step": 2,
+    "id": "nyu-1162",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.0870242789387703,
+    "mean_token_kl": 0.0870242789387703,
+    "mean_reverse": 0.10018578171730042,
+    "mean_forward": 0.0870242789387703
+  },
+  {
+    "step": 2,
+    "id": "nyu-1123",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.005144207272678614,
+    "mean_token_kl": 0.005144207272678614,
+    "mean_reverse": 0.009744367562234402,
+    "mean_forward": 0.005144207272678614
+  },
+  {
+    "step": 2,
+    "id": "nyu-1123",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.007439889945089817,
+    "mean_token_kl": 0.007439889945089817,
+    "mean_reverse": 0.006672198884189129,
+    "mean_forward": 0.007439889945089817
+  },
+  {
+    "step": 2,
+    "id": "nyu-0184",
+    "order": "orig",
+    "response_ids": [
+      33,
+      13,
+      18010
+    ],
+    "eos": true,
+    "text": "B. desk",
+    "first_kl": 0.029102271422743797,
+    "mean_token_kl": 0.05520501732826233,
+    "mean_reverse": 0.061229124665260315,
+    "mean_forward": 0.05520501732826233
+  },
+  {
+    "step": 2,
+    "id": "nyu-0184",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.002919275313615799,
+    "mean_token_kl": 0.002919275313615799,
+    "mean_reverse": 0.0025515996385365725,
+    "mean_forward": 0.002919275313615799
+  },
+  {
+    "step": 3,
+    "id": "nyu-0922",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09455186873674393,
+    "mean_token_kl": 0.09455186873674393,
+    "mean_reverse": 0.09473899006843567,
+    "mean_forward": 0.09455186873674393
+  },
+  {
+    "step": 3,
+    "id": "nyu-0922",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09599201381206512,
+    "mean_token_kl": 0.09599201381206512,
+    "mean_reverse": 0.10969508439302444,
+    "mean_forward": 0.09599201381206512
+  },
+  {
+    "step": 3,
+    "id": "nyu-1426",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.03866688162088394,
+    "mean_token_kl": 0.03866688162088394,
+    "mean_reverse": 0.09314518421888351,
+    "mean_forward": 0.03866688162088394
+  },
+  {
+    "step": 3,
+    "id": "nyu-1426",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.16380856931209564,
+    "mean_token_kl": 0.16380856931209564,
+    "mean_reverse": 0.37879541516304016,
+    "mean_forward": 0.16380856931209564
+  },
+  {
+    "step": 3,
+    "id": "nyu-1122",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.008827335201203823,
+    "mean_token_kl": 0.008827335201203823,
+    "mean_reverse": 0.007893353700637817,
+    "mean_forward": 0.008827335201203823
+  },
+  {
+    "step": 3,
+    "id": "nyu-1122",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.043815117329359055,
+    "mean_token_kl": 0.043815117329359055,
+    "mean_reverse": 0.09368087351322174,
+    "mean_forward": 0.043815117329359055
+  },
+  {
+    "step": 3,
+    "id": "nyu-1290",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.003964857663959265,
+    "mean_token_kl": 0.003964857663959265,
+    "mean_reverse": 0.003868080908432603,
+    "mean_forward": 0.003964857663959265
+  },
+  {
+    "step": 3,
+    "id": "nyu-1290",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.8462902307510376,
+    "mean_token_kl": 0.8462902307510376,
+    "mean_reverse": 0.6220934391021729,
+    "mean_forward": 0.8462902307510376
+  },
+  {
+    "step": 4,
+    "id": "nyu-0877",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.14182184636592865,
+    "mean_token_kl": 0.14182184636592865,
+    "mean_reverse": 0.4020440876483917,
+    "mean_forward": 0.14182184636592865
+  },
+  {
+    "step": 4,
+    "id": "nyu-0877",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.2797103524208069,
+    "mean_token_kl": 0.2797103524208069,
+    "mean_reverse": 0.5249545574188232,
+    "mean_forward": 0.2797103524208069
+  },
+  {
+    "step": 4,
+    "id": "nyu-0548",
+    "order": "orig",
+    "response_ids": [
+      32,
+      13,
+      6006
+    ],
+    "eos": true,
+    "text": "A. door",
+    "first_kl": 0.045753367245197296,
+    "mean_token_kl": 0.03243907913565636,
+    "mean_reverse": 0.04186102747917175,
+    "mean_forward": 0.03243907913565636
+  },
+  {
+    "step": 4,
+    "id": "nyu-0548",
+    "order": "swap",
+    "response_ids": [
+      33,
+      13,
+      6006
+    ],
+    "eos": true,
+    "text": "B. door",
+    "first_kl": 0.11867253482341766,
+    "mean_token_kl": 0.19768719375133514,
+    "mean_reverse": 0.24522066116333008,
+    "mean_forward": 0.19768719375133514
+  },
+  {
+    "step": 4,
+    "id": "nyu-0282",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.11899466067552567,
+    "mean_token_kl": 0.11899466067552567,
+    "mean_reverse": 0.1566566526889801,
+    "mean_forward": 0.11899466067552567
+  },
+  {
+    "step": 4,
+    "id": "nyu-0282",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09344131499528885,
+    "mean_token_kl": 0.09344131499528885,
+    "mean_reverse": 0.23902590572834015,
+    "mean_forward": 0.09344131499528885
+  },
+  {
+    "step": 4,
+    "id": "nyu-0475",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.0745910257101059,
+    "mean_token_kl": 0.0745910257101059,
+    "mean_reverse": 0.09752221405506134,
+    "mean_forward": 0.0745910257101059
+  },
+  {
+    "step": 4,
+    "id": "nyu-0475",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.004115204326808453,
+    "mean_token_kl": 0.004115204326808453,
+    "mean_reverse": 0.006289706565439701,
+    "mean_forward": 0.004115204326808453
+  },
+  {
+    "step": 5,
+    "id": "nyu-1328",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.009477411396801472,
+    "mean_token_kl": 0.009477411396801472,
+    "mean_reverse": 0.021758517250418663,
+    "mean_forward": 0.009477411396801472
+  },
+  {
+    "step": 5,
+    "id": "nyu-1328",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.10126084089279175,
+    "mean_token_kl": 0.10126084089279175,
+    "mean_reverse": 0.22382554411888123,
+    "mean_forward": 0.10126084089279175
+  },
+  {
+    "step": 5,
+    "id": "nyu-0005",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.038806598633527756,
+    "mean_token_kl": 0.038806598633527756,
+    "mean_reverse": 0.09635830670595169,
+    "mean_forward": 0.038806598633527756
+  },
+  {
+    "step": 5,
+    "id": "nyu-0005",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.005231729708611965,
+    "mean_token_kl": 0.005231729708611965,
+    "mean_reverse": 0.007155758794397116,
+    "mean_forward": 0.005231729708611965
+  },
+  {
+    "step": 5,
+    "id": "nyu-0036",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.12327397614717484,
+    "mean_token_kl": 0.12327397614717484,
+    "mean_reverse": 0.12502777576446533,
+    "mean_forward": 0.12327397614717484
+  },
+  {
+    "step": 5,
+    "id": "nyu-0036",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.15095549821853638,
+    "mean_token_kl": 0.15095549821853638,
+    "mean_reverse": 0.15631332993507385,
+    "mean_forward": 0.15095549821853638
+  },
+  {
+    "step": 5,
+    "id": "nyu-1364",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.8986901044845581,
+    "mean_token_kl": 0.8986901044845581,
+    "mean_reverse": 0.8561665415763855,
+    "mean_forward": 0.8986901044845581
+  },
+  {
+    "step": 5,
+    "id": "nyu-1364",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.05163068696856499,
+    "mean_token_kl": 0.05163068696856499,
+    "mean_reverse": 0.07025505602359772,
+    "mean_forward": 0.05163068696856499
+  },
+  {
+    "step": 6,
+    "id": "nyu-1009",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0007466322858817875,
+    "mean_token_kl": 0.0007466322858817875,
+    "mean_reverse": 0.0008386453846469522,
+    "mean_forward": 0.0007466322858817875
+  },
+  {
+    "step": 6,
+    "id": "nyu-1009",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.05849388614296913,
+    "mean_token_kl": 0.05849388614296913,
+    "mean_reverse": 0.10876340419054031,
+    "mean_forward": 0.05849388614296913
+  },
+  {
+    "step": 6,
+    "id": "nyu-0077",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09802970290184021,
+    "mean_token_kl": 0.09802970290184021,
+    "mean_reverse": 0.13477273285388947,
+    "mean_forward": 0.09802970290184021
+  },
+  {
+    "step": 6,
+    "id": "nyu-0077",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.03880174085497856,
+    "mean_token_kl": 0.03880174085497856,
+    "mean_reverse": 0.04993752762675285,
+    "mean_forward": 0.03880174085497856
+  },
+  {
+    "step": 6,
+    "id": "nyu-0670",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.021567152813076973,
+    "mean_token_kl": 0.021567152813076973,
+    "mean_reverse": 0.031522613018751144,
+    "mean_forward": 0.021567152813076973
+  },
+  {
+    "step": 6,
+    "id": "nyu-0670",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.017034370452165604,
+    "mean_token_kl": 0.017034370452165604,
+    "mean_reverse": 0.020103085786104202,
+    "mean_forward": 0.017034370452165604
+  },
+  {
+    "step": 6,
+    "id": "nyu-1180",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.006579054053872824,
+    "mean_token_kl": 0.006579054053872824,
+    "mean_reverse": 0.008642624132335186,
+    "mean_forward": 0.006579054053872824
+  },
+  {
+    "step": 6,
+    "id": "nyu-1180",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.0318300686776638,
+    "mean_token_kl": 0.0318300686776638,
+    "mean_reverse": 0.08484809845685959,
+    "mean_forward": 0.0318300686776638
+  },
+  {
+    "step": 7,
+    "id": "nyu-0282",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.11899467557668686,
+    "mean_token_kl": 0.11899467557668686,
+    "mean_reverse": 0.15665645897388458,
+    "mean_forward": 0.11899467557668686
+  },
+  {
+    "step": 7,
+    "id": "nyu-0282",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0814051628112793,
+    "mean_token_kl": 0.0814051628112793,
+    "mean_reverse": 0.2028786838054657,
+    "mean_forward": 0.0814051628112793
+  },
+  {
+    "step": 7,
+    "id": "nyu-1180",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.006581015884876251,
+    "mean_token_kl": 0.006581015884876251,
+    "mean_reverse": 0.008642805740237236,
+    "mean_forward": 0.006581015884876251
+  },
+  {
+    "step": 7,
+    "id": "nyu-1180",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.03182750567793846,
+    "mean_token_kl": 0.03182750567793846,
+    "mean_reverse": 0.08484846353530884,
+    "mean_forward": 0.03182750567793846
+  },
+  {
+    "step": 7,
+    "id": "nyu-0475",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.05914371833205223,
+    "mean_token_kl": 0.05914371833205223,
+    "mean_reverse": 0.07450350373983383,
+    "mean_forward": 0.05914371833205223
+  },
+  {
+    "step": 7,
+    "id": "nyu-0475",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.004116471856832504,
+    "mean_token_kl": 0.004116471856832504,
+    "mean_reverse": 0.006292062345892191,
+    "mean_forward": 0.004116471856832504
+  },
+  {
+    "step": 7,
+    "id": "nyu-1290",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.004372039809823036,
+    "mean_token_kl": 0.004372039809823036,
+    "mean_reverse": 0.004555808380246162,
+    "mean_forward": 0.004372039809823036
+  },
+  {
+    "step": 7,
+    "id": "nyu-1290",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.8462952971458435,
+    "mean_token_kl": 0.8462952971458435,
+    "mean_reverse": 0.6220933794975281,
+    "mean_forward": 0.8462952971458435
+  },
+  {
+    "step": 8,
+    "id": "nyu-1328",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.009473995305597782,
+    "mean_token_kl": 0.009473995305597782,
+    "mean_reverse": 0.021747324615716934,
+    "mean_forward": 0.009473995305597782
+  },
+  {
+    "step": 8,
+    "id": "nyu-1328",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.08817120641469955,
+    "mean_token_kl": 0.08817120641469955,
+    "mean_reverse": 0.18862341344356537,
+    "mean_forward": 0.08817120641469955
+  },
+  {
+    "step": 8,
+    "id": "nyu-1009",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0011818072525784373,
+    "mean_token_kl": 0.0011818072525784373,
+    "mean_reverse": 0.001408396870829165,
+    "mean_forward": 0.0011818072525784373
+  },
+  {
+    "step": 8,
+    "id": "nyu-1009",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.058538373559713364,
+    "mean_token_kl": 0.058538373559713364,
+    "mean_reverse": 0.10876339673995972,
+    "mean_forward": 0.058538373559713364
+  },
+  {
+    "step": 8,
+    "id": "nyu-0005",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.03880678862333298,
+    "mean_token_kl": 0.03880678862333298,
+    "mean_reverse": 0.09635849297046661,
+    "mean_forward": 0.03880678862333298
+  },
+  {
+    "step": 8,
+    "id": "nyu-0005",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.00401724549010396,
+    "mean_token_kl": 0.00401724549010396,
+    "mean_reverse": 0.0051955231465399265,
+    "mean_forward": 0.00401724549010396
+  },
+  {
+    "step": 8,
+    "id": "nyu-0184",
+    "order": "orig",
+    "response_ids": [
+      33,
+      13,
+      18010
+    ],
+    "eos": true,
+    "text": "B. desk",
+    "first_kl": 0.029134899377822876,
+    "mean_token_kl": 0.05521461367607117,
+    "mean_reverse": 0.06123123690485954,
+    "mean_forward": 0.05521461367607117
+  },
+  {
+    "step": 8,
+    "id": "nyu-0184",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0058850497007369995,
+    "mean_token_kl": 0.0058850497007369995,
+    "mean_reverse": 0.0051410929299890995,
+    "mean_forward": 0.0058850497007369995
+  },
+  {
+    "step": 9,
+    "id": "nyu-0514",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.057536136358976364,
+    "mean_token_kl": 0.057536136358976364,
+    "mean_reverse": 0.11263306438922882,
+    "mean_forward": 0.057536136358976364
+  },
+  {
+    "step": 9,
+    "id": "nyu-0514",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.02530601993203163,
+    "mean_token_kl": 0.02530601993203163,
+    "mean_reverse": 0.02013617381453514,
+    "mean_forward": 0.02530601993203163
+  },
+  {
+    "step": 9,
+    "id": "nyu-1364",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.827052116394043,
+    "mean_token_kl": 0.827052116394043,
+    "mean_reverse": 0.7939151525497437,
+    "mean_forward": 0.827052116394043
+  },
+  {
+    "step": 9,
+    "id": "nyu-1364",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.06596414744853973,
+    "mean_token_kl": 0.06596414744853973,
+    "mean_reverse": 0.09198366105556488,
+    "mean_forward": 0.06596414744853973
+  },
+  {
+    "step": 9,
+    "id": "nyu-1426",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.03342973068356514,
+    "mean_token_kl": 0.03342973068356514,
+    "mean_reverse": 0.07814551889896393,
+    "mean_forward": 0.03342973068356514
+  },
+  {
+    "step": 9,
+    "id": "nyu-1426",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.16383619606494904,
+    "mean_token_kl": 0.16383619606494904,
+    "mean_reverse": 0.3787960112094879,
+    "mean_forward": 0.16383619606494904
+  },
+  {
+    "step": 9,
+    "id": "nyu-0877",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.1418214738368988,
+    "mean_token_kl": 0.1418214738368988,
+    "mean_reverse": 0.4020434319972992,
+    "mean_forward": 0.1418214738368988
+  },
+  {
+    "step": 9,
+    "id": "nyu-0877",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.2796541750431061,
+    "mean_token_kl": 0.2796541750431061,
+    "mean_reverse": 0.5249543786048889,
+    "mean_forward": 0.2796541750431061
+  },
+  {
+    "step": 10,
+    "id": "nyu-1162",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.4063842296600342,
+    "mean_token_kl": 0.4063842296600342,
+    "mean_reverse": 0.41324782371520996,
+    "mean_forward": 0.4063842296600342
+  },
+  {
+    "step": 10,
+    "id": "nyu-1162",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.11182811111211777,
+    "mean_token_kl": 0.11182811111211777,
+    "mean_reverse": 0.1308884471654892,
+    "mean_forward": 0.11182811111211777
+  },
+  {
+    "step": 10,
+    "id": "nyu-0378",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.5730274319648743,
+    "mean_token_kl": 0.5730274319648743,
+    "mean_reverse": 0.7122207880020142,
+    "mean_forward": 0.5730274319648743
+  },
+  {
+    "step": 10,
+    "id": "nyu-0378",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.18729859590530396,
+    "mean_token_kl": 0.18729859590530396,
+    "mean_reverse": 0.24428690969944,
+    "mean_forward": 0.18729859590530396
+  },
+  {
+    "step": 10,
+    "id": "nyu-0036",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.123273566365242,
+    "mean_token_kl": 0.123273566365242,
+    "mean_reverse": 0.12502774596214294,
+    "mean_forward": 0.123273566365242
+  },
+  {
+    "step": 10,
+    "id": "nyu-0036",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.15095598995685577,
+    "mean_token_kl": 0.15095598995685577,
+    "mean_reverse": 0.1563185453414917,
+    "mean_forward": 0.15095598995685577
+  },
+  {
+    "step": 10,
+    "id": "nyu-1064",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.10743402689695358,
+    "mean_token_kl": 0.10743402689695358,
+    "mean_reverse": 0.1455123871564865,
+    "mean_forward": 0.10743402689695358
+  },
+  {
+    "step": 10,
+    "id": "nyu-1064",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.03296448290348053,
+    "mean_token_kl": 0.03296448290348053,
+    "mean_reverse": 0.038853466510772705,
+    "mean_forward": 0.03296448290348053
+  },
+  {
+    "step": 11,
+    "id": "nyu-0581",
+    "order": "orig",
+    "response_ids": [
+      33,
+      13,
+      21921
+    ],
+    "eos": true,
+    "text": "B. cabinet",
+    "first_kl": 0.06471120566129684,
+    "mean_token_kl": 0.0805005356669426,
+    "mean_reverse": 0.0723685473203659,
+    "mean_forward": 0.0805005356669426
+  },
+  {
+    "step": 11,
+    "id": "nyu-0581",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.056982871145009995,
+    "mean_token_kl": 0.056982871145009995,
+    "mean_reverse": 0.10005021095275879,
+    "mean_forward": 0.056982871145009995
+  },
+  {
+    "step": 11,
+    "id": "nyu-0077",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.07828919589519501,
+    "mean_token_kl": 0.07828919589519501,
+    "mean_reverse": 0.10537374764680862,
+    "mean_forward": 0.07828919589519501
+  },
+  {
+    "step": 11,
+    "id": "nyu-0077",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.038801826536655426,
+    "mean_token_kl": 0.038801826536655426,
+    "mean_reverse": 0.049937453120946884,
+    "mean_forward": 0.038801826536655426
+  },
+  {
+    "step": 11,
+    "id": "nyu-1123",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.004279633518308401,
+    "mean_token_kl": 0.004279633518308401,
+    "mean_reverse": 0.007798920385539532,
+    "mean_forward": 0.004279633518308401
+  },
+  {
+    "step": 11,
+    "id": "nyu-1123",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.007346619386225939,
+    "mean_token_kl": 0.007346619386225939,
+    "mean_reverse": 0.006667007692158222,
+    "mean_forward": 0.007346619386225939
+  },
+  {
+    "step": 11,
+    "id": "nyu-0355",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.19882990419864655,
+    "mean_token_kl": 0.19882990419864655,
+    "mean_reverse": 0.22090822458267212,
+    "mean_forward": 0.19882990419864655
+  },
+  {
+    "step": 11,
+    "id": "nyu-0355",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.03586743399500847,
+    "mean_token_kl": 0.03586743399500847,
+    "mean_reverse": 0.042146433144807816,
+    "mean_forward": 0.03586743399500847
+  },
+  {
+    "step": 12,
+    "id": "nyu-0922",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09455118328332901,
+    "mean_token_kl": 0.09455118328332901,
+    "mean_reverse": 0.09473881870508194,
+    "mean_forward": 0.09455118328332901
+  },
+  {
+    "step": 12,
+    "id": "nyu-0922",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09600131213665009,
+    "mean_token_kl": 0.09600131213665009,
+    "mean_reverse": 0.10971017181873322,
+    "mean_forward": 0.09600131213665009
+  },
+  {
+    "step": 12,
+    "id": "nyu-1122",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.007195187732577324,
+    "mean_token_kl": 0.007195187732577324,
+    "mean_reverse": 0.005473047960549593,
+    "mean_forward": 0.007195187732577324
+  },
+  {
+    "step": 12,
+    "id": "nyu-1122",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.043814871460199356,
+    "mean_token_kl": 0.043814871460199356,
+    "mean_reverse": 0.09368064254522324,
+    "mean_forward": 0.043814871460199356
+  },
+  {
+    "step": 12,
+    "id": "nyu-0548",
+    "order": "orig",
+    "response_ids": [
+      32,
+      13,
+      6006
+    ],
+    "eos": true,
+    "text": "A. door",
+    "first_kl": 0.04575340822339058,
+    "mean_token_kl": 0.032233163714408875,
+    "mean_reverse": 0.041826874017715454,
+    "mean_forward": 0.032233163714408875
+  },
+  {
+    "step": 12,
+    "id": "nyu-0548",
+    "order": "swap",
+    "response_ids": [
+      33,
+      13,
+      6006
+    ],
+    "eos": true,
+    "text": "B. door",
+    "first_kl": 0.11866128444671631,
+    "mean_token_kl": 0.19768399000167847,
+    "mean_reverse": 0.2452208250761032,
+    "mean_forward": 0.19768399000167847
+  },
+  {
+    "step": 12,
+    "id": "nyu-0670",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.027284802868962288,
+    "mean_token_kl": 0.027284802868962288,
+    "mean_reverse": 0.04131840541958809,
+    "mean_forward": 0.027284802868962288
+  },
+  {
+    "step": 12,
+    "id": "nyu-0670",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.01702939160168171,
+    "mean_token_kl": 0.01702939160168171,
+    "mean_reverse": 0.020103037357330322,
+    "mean_forward": 0.01702939160168171
+  },
+  {
+    "step": 13,
+    "id": "nyu-0282",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.14549413323402405,
+    "mean_token_kl": 0.14549413323402405,
+    "mean_reverse": 0.19492202997207642,
+    "mean_forward": 0.14549413323402405
+  },
+  {
+    "step": 13,
+    "id": "nyu-0282",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09344132244586945,
+    "mean_token_kl": 0.09344132244586945,
+    "mean_reverse": 0.2390262484550476,
+    "mean_forward": 0.09344132244586945
+  },
+  {
+    "step": 13,
+    "id": "nyu-1162",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.40638700127601624,
+    "mean_token_kl": 0.40638700127601624,
+    "mean_reverse": 0.4132501482963562,
+    "mean_forward": 0.40638700127601624
+  },
+  {
+    "step": 13,
+    "id": "nyu-1162",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.11183303594589233,
+    "mean_token_kl": 0.11183303594589233,
+    "mean_reverse": 0.13088898360729218,
+    "mean_forward": 0.11183303594589233
+  },
+  {
+    "step": 13,
+    "id": "nyu-1064",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.10743396729230881,
+    "mean_token_kl": 0.10743396729230881,
+    "mean_reverse": 0.14551255106925964,
+    "mean_forward": 0.10743396729230881
+  },
+  {
+    "step": 13,
+    "id": "nyu-1064",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.02231232076883316,
+    "mean_token_kl": 0.02231232076883316,
+    "mean_reverse": 0.025509877130389214,
+    "mean_forward": 0.02231232076883316
+  },
+  {
+    "step": 13,
+    "id": "nyu-1426",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.03866686671972275,
+    "mean_token_kl": 0.03866686671972275,
+    "mean_reverse": 0.09314517676830292,
+    "mean_forward": 0.03866686671972275
+  },
+  {
+    "step": 13,
+    "id": "nyu-1426",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.16380782425403595,
+    "mean_token_kl": 0.16380782425403595,
+    "mean_reverse": 0.37879544496536255,
+    "mean_forward": 0.16380782425403595
+  },
+  {
+    "step": 14,
+    "id": "nyu-0514",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.057536154985427856,
+    "mean_token_kl": 0.057536154985427856,
+    "mean_reverse": 0.11263317614793777,
+    "mean_forward": 0.057536154985427856
+  },
+  {
+    "step": 14,
+    "id": "nyu-0514",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.025309160351753235,
+    "mean_token_kl": 0.025309160351753235,
+    "mean_reverse": 0.020140601322054863,
+    "mean_forward": 0.025309160351753235
+  },
+  {
+    "step": 14,
+    "id": "nyu-0670",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.027299093082547188,
+    "mean_token_kl": 0.027299093082547188,
+    "mean_reverse": 0.041354287415742874,
+    "mean_forward": 0.027299093082547188
+  },
+  {
+    "step": 14,
+    "id": "nyu-0670",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.017035435885190964,
+    "mean_token_kl": 0.017035435885190964,
+    "mean_reverse": 0.020103707909584045,
+    "mean_forward": 0.017035435885190964
+  },
+  {
+    "step": 14,
+    "id": "nyu-1122",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.007195392157882452,
+    "mean_token_kl": 0.007195392157882452,
+    "mean_reverse": 0.005473264027386904,
+    "mean_forward": 0.007195392157882452
+  },
+  {
+    "step": 14,
+    "id": "nyu-1122",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.043814826756715775,
+    "mean_token_kl": 0.043814826756715775,
+    "mean_reverse": 0.09368076920509338,
+    "mean_forward": 0.043814826756715775
+  },
+  {
+    "step": 14,
+    "id": "nyu-1009",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0011817922350019217,
+    "mean_token_kl": 0.0011817922350019217,
+    "mean_reverse": 0.0014083936112001538,
+    "mean_forward": 0.0011817922350019217
+  },
+  {
+    "step": 14,
+    "id": "nyu-1009",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.058494485914707184,
+    "mean_token_kl": 0.058494485914707184,
+    "mean_reverse": 0.1087634265422821,
+    "mean_forward": 0.058494485914707184
+  },
+  {
+    "step": 15,
+    "id": "nyu-0581",
+    "order": "orig",
+    "response_ids": [
+      33,
+      13,
+      21921
+    ],
+    "eos": true,
+    "text": "B. cabinet",
+    "first_kl": 0.061231695115566254,
+    "mean_token_kl": 0.07934021949768066,
+    "mean_reverse": 0.07082781940698624,
+    "mean_forward": 0.07934021949768066
+  },
+  {
+    "step": 15,
+    "id": "nyu-0581",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.05698332563042641,
+    "mean_token_kl": 0.05698332563042641,
+    "mean_reverse": 0.1000501736998558,
+    "mean_forward": 0.05698332563042641
+  },
+  {
+    "step": 15,
+    "id": "nyu-1328",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.009474075399339199,
+    "mean_token_kl": 0.009474075399339199,
+    "mean_reverse": 0.0217470470815897,
+    "mean_forward": 0.009474075399339199
+  },
+  {
+    "step": 15,
+    "id": "nyu-1328",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.0881711021065712,
+    "mean_token_kl": 0.0881711021065712,
+    "mean_reverse": 0.18862341344356537,
+    "mean_forward": 0.0881711021065712
+  },
+  {
+    "step": 15,
+    "id": "nyu-0548",
+    "order": "orig",
+    "response_ids": [
+      32,
+      13,
+      6006
+    ],
+    "eos": true,
+    "text": "A. door",
+    "first_kl": 0.045836467295885086,
+    "mean_token_kl": 0.026582200080156326,
+    "mean_reverse": 0.03818225860595703,
+    "mean_forward": 0.026582200080156326
+  },
+  {
+    "step": 15,
+    "id": "nyu-0548",
+    "order": "swap",
+    "response_ids": [
+      33,
+      13,
+      6006
+    ],
+    "eos": true,
+    "text": "B. door",
+    "first_kl": 0.11865530163049698,
+    "mean_token_kl": 0.19761204719543457,
+    "mean_reverse": 0.24519149959087372,
+    "mean_forward": 0.19761204719543457
+  },
+  {
+    "step": 15,
+    "id": "nyu-0036",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.12327159196138382,
+    "mean_token_kl": 0.12327159196138382,
+    "mean_reverse": 0.12502773106098175,
+    "mean_forward": 0.12327159196138382
+  },
+  {
+    "step": 15,
+    "id": "nyu-0036",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.15095315873622894,
+    "mean_token_kl": 0.15095315873622894,
+    "mean_reverse": 0.15631340444087982,
+    "mean_forward": 0.15095315873622894
+  },
+  {
+    "step": 16,
+    "id": "nyu-1290",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.004363379906862974,
+    "mean_token_kl": 0.004363379906862974,
+    "mean_reverse": 0.004541998263448477,
+    "mean_forward": 0.004363379906862974
+  },
+  {
+    "step": 16,
+    "id": "nyu-1290",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.8462954759597778,
+    "mean_token_kl": 0.8462954759597778,
+    "mean_reverse": 0.6220933794975281,
+    "mean_forward": 0.8462954759597778
+  },
+  {
+    "step": 16,
+    "id": "nyu-0378",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.5730199813842773,
+    "mean_token_kl": 0.5730199813842773,
+    "mean_reverse": 0.7122201323509216,
+    "mean_forward": 0.5730199813842773
+  },
+  {
+    "step": 16,
+    "id": "nyu-0378",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.1552020162343979,
+    "mean_token_kl": 0.1552020162343979,
+    "mean_reverse": 0.2027585655450821,
+    "mean_forward": 0.1552020162343979
+  },
+  {
+    "step": 16,
+    "id": "nyu-0077",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.07828916609287262,
+    "mean_token_kl": 0.07828916609287262,
+    "mean_reverse": 0.10537368804216385,
+    "mean_forward": 0.07828916609287262
+  },
+  {
+    "step": 16,
+    "id": "nyu-0077",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.03880034387111664,
+    "mean_token_kl": 0.03880034387111664,
+    "mean_reverse": 0.04993739724159241,
+    "mean_forward": 0.03880034387111664
+  },
+  {
+    "step": 16,
+    "id": "nyu-1364",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.827324628829956,
+    "mean_token_kl": 0.827324628829956,
+    "mean_reverse": 0.7939176559448242,
+    "mean_forward": 0.827324628829956
+  },
+  {
+    "step": 16,
+    "id": "nyu-1364",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.06596441566944122,
+    "mean_token_kl": 0.06596441566944122,
+    "mean_reverse": 0.09198451042175293,
+    "mean_forward": 0.06596441566944122
+  },
+  {
+    "step": 17,
+    "id": "nyu-0184",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.02910209447145462,
+    "mean_token_kl": 0.02910209447145462,
+    "mean_reverse": 0.0330328494310379,
+    "mean_forward": 0.02910209447145462
+  },
+  {
+    "step": 17,
+    "id": "nyu-0184",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.005881246645003557,
+    "mean_token_kl": 0.005881246645003557,
+    "mean_reverse": 0.005134720355272293,
+    "mean_forward": 0.005881246645003557
+  },
+  {
+    "step": 17,
+    "id": "nyu-1180",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.006578878499567509,
+    "mean_token_kl": 0.006578878499567509,
+    "mean_reverse": 0.008642712607979774,
+    "mean_forward": 0.006578878499567509
+  },
+  {
+    "step": 17,
+    "id": "nyu-1180",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.03182978928089142,
+    "mean_token_kl": 0.03182978928089142,
+    "mean_reverse": 0.08484814316034317,
+    "mean_forward": 0.03182978928089142
+  },
+  {
+    "step": 17,
+    "id": "nyu-0475",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.05922858044505119,
+    "mean_token_kl": 0.05922858044505119,
+    "mean_reverse": 0.0745188519358635,
+    "mean_forward": 0.05922858044505119
+  },
+  {
+    "step": 17,
+    "id": "nyu-0475",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.004116647411137819,
+    "mean_token_kl": 0.004116647411137819,
+    "mean_reverse": 0.0062922206707298756,
+    "mean_forward": 0.004116647411137819
+  },
+  {
+    "step": 17,
+    "id": "nyu-0005",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.04479122906923294,
+    "mean_token_kl": 0.04479122906923294,
+    "mean_reverse": 0.11466822028160095,
+    "mean_forward": 0.04479122906923294
+  },
+  {
+    "step": 17,
+    "id": "nyu-0005",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.004017394036054611,
+    "mean_token_kl": 0.004017394036054611,
+    "mean_reverse": 0.005195388104766607,
+    "mean_forward": 0.004017394036054611
+  },
+  {
+    "step": 18,
+    "id": "nyu-1123",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.004281708970665932,
+    "mean_token_kl": 0.004281708970665932,
+    "mean_reverse": 0.0078035383485257626,
+    "mean_forward": 0.004281708970665932
+  },
+  {
+    "step": 18,
+    "id": "nyu-1123",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.0066723572090268135,
+    "mean_token_kl": 0.0066723572090268135,
+    "mean_reverse": 0.005190850701183081,
+    "mean_forward": 0.0066723572090268135
+  },
+  {
+    "step": 18,
+    "id": "nyu-0877",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.1418149620294571,
+    "mean_token_kl": 0.1418149620294571,
+    "mean_reverse": 0.402018278837204,
+    "mean_forward": 0.1418149620294571
+  },
+  {
+    "step": 18,
+    "id": "nyu-0877",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.27971145510673523,
+    "mean_token_kl": 0.27971145510673523,
+    "mean_reverse": 0.5249457359313965,
+    "mean_forward": 0.27971145510673523
+  },
+  {
+    "step": 18,
+    "id": "nyu-0355",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.1989094614982605,
+    "mean_token_kl": 0.1989094614982605,
+    "mean_reverse": 0.22091153264045715,
+    "mean_forward": 0.1989094614982605
+  },
+  {
+    "step": 18,
+    "id": "nyu-0355",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.03586684539914131,
+    "mean_token_kl": 0.03586684539914131,
+    "mean_reverse": 0.04214624688029289,
+    "mean_forward": 0.03586684539914131
+  },
+  {
+    "step": 18,
+    "id": "nyu-0922",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09454146027565002,
+    "mean_token_kl": 0.09454146027565002,
+    "mean_reverse": 0.0947384312748909,
+    "mean_forward": 0.09454146027565002
+  },
+  {
+    "step": 18,
+    "id": "nyu-0922",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09600134938955307,
+    "mean_token_kl": 0.09600134938955307,
+    "mean_reverse": 0.10971035063266754,
+    "mean_forward": 0.09600134938955307
+  },
+  {
+    "step": 19,
+    "id": "nyu-1290",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.003965398762375116,
+    "mean_token_kl": 0.003965398762375116,
+    "mean_reverse": 0.0038680529687553644,
+    "mean_forward": 0.003965398762375116
+  },
+  {
+    "step": 19,
+    "id": "nyu-1290",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.7835954427719116,
+    "mean_token_kl": 0.7835954427719116,
+    "mean_reverse": 0.5920605063438416,
+    "mean_forward": 0.7835954427719116
+  },
+  {
+    "step": 19,
+    "id": "nyu-0036",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.12307438999414444,
+    "mean_token_kl": 0.12307438999414444,
+    "mean_reverse": 0.12464843690395355,
+    "mean_forward": 0.12307438999414444
+  },
+  {
+    "step": 19,
+    "id": "nyu-0036",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.15095311403274536,
+    "mean_token_kl": 0.15095311403274536,
+    "mean_reverse": 0.1563134342432022,
+    "mean_forward": 0.15095311403274536
+  },
+  {
+    "step": 19,
+    "id": "nyu-0378",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.5730344653129578,
+    "mean_token_kl": 0.5730344653129578,
+    "mean_reverse": 0.7122210264205933,
+    "mean_forward": 0.5730344653129578
+  },
+  {
+    "step": 19,
+    "id": "nyu-0378",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.18729883432388306,
+    "mean_token_kl": 0.18729883432388306,
+    "mean_reverse": 0.24428696930408478,
+    "mean_forward": 0.18729883432388306
+  },
+  {
+    "step": 19,
+    "id": "nyu-1328",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.00951034389436245,
+    "mean_token_kl": 0.00951034389436245,
+    "mean_reverse": 0.0218797717243433,
+    "mean_forward": 0.00951034389436245
+  },
+  {
+    "step": 19,
+    "id": "nyu-1328",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.08817010372877121,
+    "mean_token_kl": 0.08817010372877121,
+    "mean_reverse": 0.18862313032150269,
+    "mean_forward": 0.08817010372877121
+  },
+  {
+    "step": 20,
+    "id": "nyu-0922",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09454009681940079,
+    "mean_token_kl": 0.09454009681940079,
+    "mean_reverse": 0.09473838657140732,
+    "mean_forward": 0.09454009681940079
+  },
+  {
+    "step": 20,
+    "id": "nyu-0922",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.12358491122722626,
+    "mean_token_kl": 0.12358491122722626,
+    "mean_reverse": 0.14210285246372223,
+    "mean_forward": 0.12358491122722626
+  },
+  {
+    "step": 20,
+    "id": "nyu-0077",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.07828912138938904,
+    "mean_token_kl": 0.07828912138938904,
+    "mean_reverse": 0.10537350177764893,
+    "mean_forward": 0.07828912138938904
+  },
+  {
+    "step": 20,
+    "id": "nyu-0077",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.03880097344517708,
+    "mean_token_kl": 0.03880097344517708,
+    "mean_reverse": 0.049937326461076736,
+    "mean_forward": 0.03880097344517708
+  },
+  {
+    "step": 20,
+    "id": "nyu-1162",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.4063854515552521,
+    "mean_token_kl": 0.4063854515552521,
+    "mean_reverse": 0.4132498502731323,
+    "mean_forward": 0.4063854515552521
+  },
+  {
+    "step": 20,
+    "id": "nyu-1162",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.08707735687494278,
+    "mean_token_kl": 0.08707735687494278,
+    "mean_reverse": 0.10018642991781235,
+    "mean_forward": 0.08707735687494278
+  },
+  {
+    "step": 20,
+    "id": "nyu-0282",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.14549419283866882,
+    "mean_token_kl": 0.14549419283866882,
+    "mean_reverse": 0.19492211937904358,
+    "mean_forward": 0.14549419283866882
+  },
+  {
+    "step": 20,
+    "id": "nyu-0282",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09344044327735901,
+    "mean_token_kl": 0.09344044327735901,
+    "mean_reverse": 0.23903334140777588,
+    "mean_forward": 0.09344044327735901
+  },
+  {
+    "step": 21,
+    "id": "nyu-1364",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.8270551562309265,
+    "mean_token_kl": 0.8270551562309265,
+    "mean_reverse": 0.7939154505729675,
+    "mean_forward": 0.8270551562309265
+  },
+  {
+    "step": 21,
+    "id": "nyu-1364",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.06596420705318451,
+    "mean_token_kl": 0.06596420705318451,
+    "mean_reverse": 0.09198492020368576,
+    "mean_forward": 0.06596420705318451
+  },
+  {
+    "step": 21,
+    "id": "nyu-1426",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.03342951461672783,
+    "mean_token_kl": 0.03342951461672783,
+    "mean_reverse": 0.07814521342515945,
+    "mean_forward": 0.03342951461672783
+  },
+  {
+    "step": 21,
+    "id": "nyu-1426",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.16380837559700012,
+    "mean_token_kl": 0.16380837559700012,
+    "mean_reverse": 0.378795325756073,
+    "mean_forward": 0.16380837559700012
+  },
+  {
+    "step": 21,
+    "id": "nyu-0581",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.06299888342618942,
+    "mean_token_kl": 0.06299888342618942,
+    "mean_reverse": 0.026235193014144897,
+    "mean_forward": 0.06299888342618942
+  },
+  {
+    "step": 21,
+    "id": "nyu-0581",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.05698335915803909,
+    "mean_token_kl": 0.05698335915803909,
+    "mean_reverse": 0.10005014389753342,
+    "mean_forward": 0.05698335915803909
+  },
+  {
+    "step": 21,
+    "id": "nyu-0548",
+    "order": "orig",
+    "response_ids": [
+      32,
+      13,
+      6006
+    ],
+    "eos": true,
+    "text": "A. door",
+    "first_kl": 0.04583088681101799,
+    "mean_token_kl": 0.026377370581030846,
+    "mean_reverse": 0.03813643008470535,
+    "mean_forward": 0.026377370581030846
+  },
+  {
+    "step": 21,
+    "id": "nyu-0548",
+    "order": "swap",
+    "response_ids": [
+      33,
+      13,
+      6006
+    ],
+    "eos": true,
+    "text": "B. door",
+    "first_kl": 0.13546665012836456,
+    "mean_token_kl": 0.16702918708324432,
+    "mean_reverse": 0.23297172784805298,
+    "mean_forward": 0.16702918708324432
+  },
+  {
+    "step": 22,
+    "id": "nyu-0514",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.06761329621076584,
+    "mean_token_kl": 0.06761329621076584,
+    "mean_reverse": 0.13640756905078888,
+    "mean_forward": 0.06761329621076584
+  },
+  {
+    "step": 22,
+    "id": "nyu-0514",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.022253956645727158,
+    "mean_token_kl": 0.022253956645727158,
+    "mean_reverse": 0.015073906630277634,
+    "mean_forward": 0.022253956645727158
+  },
+  {
+    "step": 22,
+    "id": "nyu-1122",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.008827300742268562,
+    "mean_token_kl": 0.008827300742268562,
+    "mean_reverse": 0.00789327546954155,
+    "mean_forward": 0.008827300742268562
+  },
+  {
+    "step": 22,
+    "id": "nyu-1122",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.03738314285874367,
+    "mean_token_kl": 0.03738314285874367,
+    "mean_reverse": 0.07738731801509857,
+    "mean_forward": 0.03738314285874367
+  },
+  {
+    "step": 22,
+    "id": "nyu-0184",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.029123054817318916,
+    "mean_token_kl": 0.029123054817318916,
+    "mean_reverse": 0.033033598214387894,
+    "mean_forward": 0.029123054817318916
+  },
+  {
+    "step": 22,
+    "id": "nyu-0184",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0029172988142818213,
+    "mean_token_kl": 0.0029172988142818213,
+    "mean_reverse": 0.0025682791601866484,
+    "mean_forward": 0.0029172988142818213
+  },
+  {
+    "step": 22,
+    "id": "nyu-0475",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.05922117829322815,
+    "mean_token_kl": 0.05922117829322815,
+    "mean_reverse": 0.07451783120632172,
+    "mean_forward": 0.05922117829322815
+  },
+  {
+    "step": 22,
+    "id": "nyu-0475",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.004113971721380949,
+    "mean_token_kl": 0.004113971721380949,
+    "mean_reverse": 0.006289896089583635,
+    "mean_forward": 0.004113971721380949
+  },
+  {
+    "step": 23,
+    "id": "nyu-1009",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0007465482922270894,
+    "mean_token_kl": 0.0007465482922270894,
+    "mean_reverse": 0.0008386332192458212,
+    "mean_forward": 0.0007465482922270894
+  },
+  {
+    "step": 23,
+    "id": "nyu-1009",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.0584602989256382,
+    "mean_token_kl": 0.0584602989256382,
+    "mean_reverse": 0.1087578609585762,
+    "mean_forward": 0.0584602989256382
+  },
+  {
+    "step": 23,
+    "id": "nyu-1180",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.008918258361518383,
+    "mean_token_kl": 0.008918258361518383,
+    "mean_reverse": 0.012182464823126793,
+    "mean_forward": 0.008918258361518383
+  },
+  {
+    "step": 23,
+    "id": "nyu-1180",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.03182760998606682,
+    "mean_token_kl": 0.03182760998606682,
+    "mean_reverse": 0.08484809100627899,
+    "mean_forward": 0.03182760998606682
+  },
+  {
+    "step": 23,
+    "id": "nyu-0670",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.02729881927371025,
+    "mean_token_kl": 0.02729881927371025,
+    "mean_reverse": 0.04135383665561676,
+    "mean_forward": 0.02729881927371025
+  },
+  {
+    "step": 23,
+    "id": "nyu-0670",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.011699005030095577,
+    "mean_token_kl": 0.011699005030095577,
+    "mean_reverse": 0.013045749627053738,
+    "mean_forward": 0.011699005030095577
+  },
+  {
+    "step": 23,
+    "id": "nyu-0005",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.04479121044278145,
+    "mean_token_kl": 0.04479121044278145,
+    "mean_reverse": 0.11466905474662781,
+    "mean_forward": 0.04479121044278145
+  },
+  {
+    "step": 23,
+    "id": "nyu-0005",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.0040183053351938725,
+    "mean_token_kl": 0.0040183053351938725,
+    "mean_reverse": 0.005195487290620804,
+    "mean_forward": 0.0040183053351938725
+  },
+  {
+    "step": 24,
+    "id": "nyu-1064",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.10743431001901627,
+    "mean_token_kl": 0.10743431001901627,
+    "mean_reverse": 0.1455124169588089,
+    "mean_forward": 0.10743431001901627
+  },
+  {
+    "step": 24,
+    "id": "nyu-1064",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.022312456741929054,
+    "mean_token_kl": 0.022312456741929054,
+    "mean_reverse": 0.02550993487238884,
+    "mean_forward": 0.022312456741929054
+  },
+  {
+    "step": 24,
+    "id": "nyu-1123",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.005143581889569759,
+    "mean_token_kl": 0.005143581889569759,
+    "mean_reverse": 0.009742701426148415,
+    "mean_forward": 0.005143581889569759
+  },
+  {
+    "step": 24,
+    "id": "nyu-1123",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.006605781614780426,
+    "mean_token_kl": 0.006605781614780426,
+    "mean_reverse": 0.005186374299228191,
+    "mean_forward": 0.006605781614780426
+  },
+  {
+    "step": 24,
+    "id": "nyu-0877",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.1419428288936615,
+    "mean_token_kl": 0.1419428288936615,
+    "mean_reverse": 0.4025735855102539,
+    "mean_forward": 0.1419428288936615
+  },
+  {
+    "step": 24,
+    "id": "nyu-0877",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.2796552777290344,
+    "mean_token_kl": 0.2796552777290344,
+    "mean_reverse": 0.524954617023468,
+    "mean_forward": 0.2796552777290344
+  },
+  {
+    "step": 24,
+    "id": "nyu-0355",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.1990002691745758,
+    "mean_token_kl": 0.1990002691745758,
+    "mean_reverse": 0.2209116667509079,
+    "mean_forward": 0.1990002691745758
+  },
+  {
+    "step": 24,
+    "id": "nyu-0355",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.03586110100150108,
+    "mean_token_kl": 0.03586110100150108,
+    "mean_reverse": 0.042146701365709305,
+    "mean_forward": 0.03586110100150108
+  },
+  {
+    "step": 25,
+    "id": "nyu-1426",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.03866204246878624,
+    "mean_token_kl": 0.03866204246878624,
+    "mean_reverse": 0.09312976896762848,
+    "mean_forward": 0.03866204246878624
+  },
+  {
+    "step": 25,
+    "id": "nyu-1426",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.16381622850894928,
+    "mean_token_kl": 0.16381622850894928,
+    "mean_reverse": 0.378795862197876,
+    "mean_forward": 0.16381622850894928
+  },
+  {
+    "step": 25,
+    "id": "nyu-0282",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.11898710578680038,
+    "mean_token_kl": 0.11898710578680038,
+    "mean_reverse": 0.15667344629764557,
+    "mean_forward": 0.11898710578680038
+  },
+  {
+    "step": 25,
+    "id": "nyu-0282",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0934402272105217,
+    "mean_token_kl": 0.0934402272105217,
+    "mean_reverse": 0.23902627825737,
+    "mean_forward": 0.0934402272105217
+  },
+  {
+    "step": 25,
+    "id": "nyu-1290",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.00437207892537117,
+    "mean_token_kl": 0.00437207892537117,
+    "mean_reverse": 0.004555880092084408,
+    "mean_forward": 0.00437207892537117
+  },
+  {
+    "step": 25,
+    "id": "nyu-1290",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.7832468152046204,
+    "mean_token_kl": 0.7832468152046204,
+    "mean_reverse": 0.5920546650886536,
+    "mean_forward": 0.7832468152046204
+  },
+  {
+    "step": 25,
+    "id": "nyu-1122",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.00716114928945899,
+    "mean_token_kl": 0.00716114928945899,
+    "mean_reverse": 0.005468650721013546,
+    "mean_forward": 0.00716114928945899
+  },
+  {
+    "step": 25,
+    "id": "nyu-1122",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.043814968317747116,
+    "mean_token_kl": 0.043814968317747116,
+    "mean_reverse": 0.09368087351322174,
+    "mean_forward": 0.043814968317747116
+  },
+  {
+    "step": 26,
+    "id": "nyu-0077",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.07828746736049652,
+    "mean_token_kl": 0.07828746736049652,
+    "mean_reverse": 0.10537369549274445,
+    "mean_forward": 0.07828746736049652
+  },
+  {
+    "step": 26,
+    "id": "nyu-0077",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.028779713436961174,
+    "mean_token_kl": 0.028779713436961174,
+    "mean_reverse": 0.035785458981990814,
+    "mean_forward": 0.028779713436961174
+  },
+  {
+    "step": 26,
+    "id": "nyu-0036",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.15549899637699127,
+    "mean_token_kl": 0.15549899637699127,
+    "mean_reverse": 0.15636053681373596,
+    "mean_forward": 0.15549899637699127
+  },
+  {
+    "step": 26,
+    "id": "nyu-0036",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.15095607936382294,
+    "mean_token_kl": 0.15095607936382294,
+    "mean_reverse": 0.15631821751594543,
+    "mean_forward": 0.15095607936382294
+  },
+  {
+    "step": 26,
+    "id": "nyu-1180",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.006554832682013512,
+    "mean_token_kl": 0.006554832682013512,
+    "mean_reverse": 0.008592814207077026,
+    "mean_forward": 0.006554832682013512
+  },
+  {
+    "step": 26,
+    "id": "nyu-1180",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.03182758018374443,
+    "mean_token_kl": 0.03182758018374443,
+    "mean_reverse": 0.08484826982021332,
+    "mean_forward": 0.03182758018374443
+  },
+  {
+    "step": 26,
+    "id": "nyu-1123",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.005143903661519289,
+    "mean_token_kl": 0.005143903661519289,
+    "mean_reverse": 0.009742849506437778,
+    "mean_forward": 0.005143903661519289
+  },
+  {
+    "step": 26,
+    "id": "nyu-1123",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.006608317606151104,
+    "mean_token_kl": 0.006608317606151104,
+    "mean_reverse": 0.005186770111322403,
+    "mean_forward": 0.006608317606151104
+  },
+  {
+    "step": 27,
+    "id": "nyu-1064",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.1319771111011505,
+    "mean_token_kl": 0.1319771111011505,
+    "mean_reverse": 0.1818586140871048,
+    "mean_forward": 0.1319771111011505
+  },
+  {
+    "step": 27,
+    "id": "nyu-1064",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.02230757661163807,
+    "mean_token_kl": 0.02230757661163807,
+    "mean_reverse": 0.025509700179100037,
+    "mean_forward": 0.02230757661163807
+  },
+  {
+    "step": 27,
+    "id": "nyu-1009",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0011817612685263157,
+    "mean_token_kl": 0.0011817612685263157,
+    "mean_reverse": 0.0014084229478612542,
+    "mean_forward": 0.0011817612685263157
+  },
+  {
+    "step": 27,
+    "id": "nyu-1009",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.05196256935596466,
+    "mean_token_kl": 0.05196256935596466,
+    "mean_reverse": 0.09079603105783463,
+    "mean_forward": 0.05196256935596466
+  },
+  {
+    "step": 27,
+    "id": "nyu-0877",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.1609339714050293,
+    "mean_token_kl": 0.1609339714050293,
+    "mean_reverse": 0.465221643447876,
+    "mean_forward": 0.1609339714050293
+  },
+  {
+    "step": 27,
+    "id": "nyu-0877",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.2797103226184845,
+    "mean_token_kl": 0.2797103226184845,
+    "mean_reverse": 0.5249544978141785,
+    "mean_forward": 0.2797103226184845
+  },
+  {
+    "step": 27,
+    "id": "nyu-0005",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.044805850833654404,
+    "mean_token_kl": 0.044805850833654404,
+    "mean_reverse": 0.11470726132392883,
+    "mean_forward": 0.044805850833654404
+  },
+  {
+    "step": 27,
+    "id": "nyu-0005",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.004017396830022335,
+    "mean_token_kl": 0.004017396830022335,
+    "mean_reverse": 0.005195491015911102,
+    "mean_forward": 0.004017396830022335
+  },
+  {
+    "step": 28,
+    "id": "nyu-0548",
+    "order": "orig",
+    "response_ids": [
+      32,
+      13,
+      6006
+    ],
+    "eos": true,
+    "text": "A. door",
+    "first_kl": 0.053835730999708176,
+    "mean_token_kl": 0.021925179287791252,
+    "mean_reverse": 0.03887162730097771,
+    "mean_forward": 0.021925179287791252
+  },
+  {
+    "step": 28,
+    "id": "nyu-0548",
+    "order": "swap",
+    "response_ids": [
+      33,
+      13,
+      6006
+    ],
+    "eos": true,
+    "text": "B. door",
+    "first_kl": 0.11865728348493576,
+    "mean_token_kl": 0.1294320523738861,
+    "mean_reverse": 0.18828213214874268,
+    "mean_forward": 0.1294320523738861
+  },
+  {
+    "step": 28,
+    "id": "nyu-1328",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.009510358795523643,
+    "mean_token_kl": 0.009510358795523643,
+    "mean_reverse": 0.021879510954022408,
+    "mean_forward": 0.009510358795523643
+  },
+  {
+    "step": 28,
+    "id": "nyu-1328",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.08814731985330582,
+    "mean_token_kl": 0.08814731985330582,
+    "mean_reverse": 0.1886230707168579,
+    "mean_forward": 0.08814731985330582
+  },
+  {
+    "step": 28,
+    "id": "nyu-0378",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.5129387378692627,
+    "mean_token_kl": 0.5129387378692627,
+    "mean_reverse": 0.6415920257568359,
+    "mean_forward": 0.5129387378692627
+  },
+  {
+    "step": 28,
+    "id": "nyu-0378",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.18729887902736664,
+    "mean_token_kl": 0.18729887902736664,
+    "mean_reverse": 0.24428695440292358,
+    "mean_forward": 0.18729887902736664
+  },
+  {
+    "step": 28,
+    "id": "nyu-1364",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.8270513415336609,
+    "mean_token_kl": 0.8270513415336609,
+    "mean_reverse": 0.7939151525497437,
+    "mean_forward": 0.8270513415336609
+  },
+  {
+    "step": 28,
+    "id": "nyu-1364",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0659644603729248,
+    "mean_token_kl": 0.0659644603729248,
+    "mean_reverse": 0.09198488295078278,
+    "mean_forward": 0.0659644603729248
+  },
+  {
+    "step": 29,
+    "id": "nyu-0922",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.09453874826431274,
+    "mean_token_kl": 0.09453874826431274,
+    "mean_reverse": 0.09473820775747299,
+    "mean_forward": 0.09453874826431274
+  },
+  {
+    "step": 29,
+    "id": "nyu-0922",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.12358525395393372,
+    "mean_token_kl": 0.12358525395393372,
+    "mean_reverse": 0.14210304617881775,
+    "mean_forward": 0.12358525395393372
+  },
+  {
+    "step": 29,
+    "id": "nyu-0184",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.02172328531742096,
+    "mean_token_kl": 0.02172328531742096,
+    "mean_reverse": 0.022865086793899536,
+    "mean_forward": 0.02172328531742096
+  },
+  {
+    "step": 29,
+    "id": "nyu-0184",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.0029161700513213873,
+    "mean_token_kl": 0.0029161700513213873,
+    "mean_reverse": 0.002569182077422738,
+    "mean_forward": 0.0029161700513213873
+  },
+  {
+    "step": 29,
+    "id": "nyu-0514",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.06758765876293182,
+    "mean_token_kl": 0.06758765876293182,
+    "mean_reverse": 0.13633927702903748,
+    "mean_forward": 0.06758765876293182
+  },
+  {
+    "step": 29,
+    "id": "nyu-0514",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.02518354542553425,
+    "mean_token_kl": 0.02518354542553425,
+    "mean_reverse": 0.020139167085289955,
+    "mean_forward": 0.02518354542553425
+  },
+  {
+    "step": 29,
+    "id": "nyu-0475",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.05907588079571724,
+    "mean_token_kl": 0.05907588079571724,
+    "mean_reverse": 0.07449645549058914,
+    "mean_forward": 0.05907588079571724
+  },
+  {
+    "step": 29,
+    "id": "nyu-0475",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.004116643685847521,
+    "mean_token_kl": 0.004116643685847521,
+    "mean_reverse": 0.006292255129665136,
+    "mean_forward": 0.004116643685847521
+  },
+  {
+    "step": 30,
+    "id": "nyu-0355",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.198883518576622,
+    "mean_token_kl": 0.198883518576622,
+    "mean_reverse": 0.22090157866477966,
+    "mean_forward": 0.198883518576622
+  },
+  {
+    "step": 30,
+    "id": "nyu-0355",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.035867273807525635,
+    "mean_token_kl": 0.035867273807525635,
+    "mean_reverse": 0.04214642196893692,
+    "mean_forward": 0.035867273807525635
+  },
+  {
+    "step": 30,
+    "id": "nyu-0581",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.06277359277009964,
+    "mean_token_kl": 0.06277359277009964,
+    "mean_reverse": 0.026234611868858337,
+    "mean_forward": 0.06277359277009964
+  },
+  {
+    "step": 30,
+    "id": "nyu-0581",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.06756993383169174,
+    "mean_token_kl": 0.06756993383169174,
+    "mean_reverse": 0.12185841053724289,
+    "mean_forward": 0.06756993383169174
+  },
+  {
+    "step": 30,
+    "id": "nyu-0670",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.027285972610116005,
+    "mean_token_kl": 0.027285972610116005,
+    "mean_reverse": 0.041318103671073914,
+    "mean_forward": 0.027285972610116005
+  },
+  {
+    "step": 30,
+    "id": "nyu-0670",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.017030131071805954,
+    "mean_token_kl": 0.017030131071805954,
+    "mean_reverse": 0.020101647824048996,
+    "mean_forward": 0.017030131071805954
+  },
+  {
+    "step": 30,
+    "id": "nyu-1162",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.4625738561153412,
+    "mean_token_kl": 0.4625738561153412,
+    "mean_reverse": 0.4621961712837219,
+    "mean_forward": 0.4625738561153412
+  },
+  {
+    "step": 30,
+    "id": "nyu-1162",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.08701279014348984,
+    "mean_token_kl": 0.08701279014348984,
+    "mean_reverse": 0.10018009692430496,
+    "mean_forward": 0.08701279014348984
+  },
+  {
+    "step": 31,
+    "id": "nyu-1162",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.40638476610183716,
+    "mean_token_kl": 0.40638476610183716,
+    "mean_reverse": 0.4132498800754547,
+    "mean_forward": 0.40638476610183716
+  },
+  {
+    "step": 31,
+    "id": "nyu-1162",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.11182872951030731,
+    "mean_token_kl": 0.11182872951030731,
+    "mean_reverse": 0.13088838756084442,
+    "mean_forward": 0.11182872951030731
+  },
+  {
+    "step": 31,
+    "id": "nyu-1123",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.005146665498614311,
+    "mean_token_kl": 0.005146665498614311,
+    "mean_reverse": 0.0097501827403903,
+    "mean_forward": 0.005146665498614311
+  },
+  {
+    "step": 31,
+    "id": "nyu-1123",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.007346178404986858,
+    "mean_token_kl": 0.007346178404986858,
+    "mean_reverse": 0.006666993722319603,
+    "mean_forward": 0.007346178404986858
+  },
+  {
+    "step": 31,
+    "id": "nyu-1009",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.001181764411740005,
+    "mean_token_kl": 0.001181764411740005,
+    "mean_reverse": 0.00140844052657485,
+    "mean_forward": 0.001181764411740005
+  },
+  {
+    "step": 31,
+    "id": "nyu-1009",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.05191487818956375,
+    "mean_token_kl": 0.05191487818956375,
+    "mean_reverse": 0.09079473465681076,
+    "mean_forward": 0.05191487818956375
+  },
+  {
+    "step": 31,
+    "id": "nyu-0005",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.044791821390390396,
+    "mean_token_kl": 0.044791821390390396,
+    "mean_reverse": 0.11466856300830841,
+    "mean_forward": 0.044791821390390396
+  },
+  {
+    "step": 31,
+    "id": "nyu-0005",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.0052300565876066685,
+    "mean_token_kl": 0.0052300565876066685,
+    "mean_reverse": 0.00715636508539319,
+    "mean_forward": 0.0052300565876066685
+  },
+  {
+    "step": 32,
+    "id": "nyu-0514",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.07901336997747421,
+    "mean_token_kl": 0.07901336997747421,
+    "mean_reverse": 0.16405180096626282,
+    "mean_forward": 0.07901336997747421
+  },
+  {
+    "step": 32,
+    "id": "nyu-0514",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.022105228155851364,
+    "mean_token_kl": 0.022105228155851364,
+    "mean_reverse": 0.015073386020958424,
+    "mean_forward": 0.022105228155851364
+  },
+  {
+    "step": 32,
+    "id": "nyu-0581",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.05971004441380501,
+    "mean_token_kl": 0.05971004441380501,
+    "mean_reverse": 0.021613288670778275,
+    "mean_forward": 0.05971004441380501
+  },
+  {
+    "step": 32,
+    "id": "nyu-0581",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.06796613335609436,
+    "mean_token_kl": 0.06796613335609436,
+    "mean_reverse": 0.12296632677316666,
+    "mean_forward": 0.06796613335609436
+  },
+  {
+    "step": 32,
+    "id": "nyu-1180",
+    "order": "orig",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.00658032763749361,
+    "mean_token_kl": 0.00658032763749361,
+    "mean_reverse": 0.008642800152301788,
+    "mean_forward": 0.00658032763749361
+  },
+  {
+    "step": 32,
+    "id": "nyu-1180",
+    "order": "swap",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.027620339766144753,
+    "mean_token_kl": 0.027620339766144753,
+    "mean_reverse": 0.07132694870233536,
+    "mean_forward": 0.027620339766144753
+  },
+  {
+    "step": 32,
+    "id": "nyu-0475",
+    "order": "orig",
+    "response_ids": [
+      33
+    ],
+    "eos": true,
+    "text": "B",
+    "first_kl": 0.045939039438962936,
+    "mean_token_kl": 0.045939039438962936,
+    "mean_reverse": 0.055472079664468765,
+    "mean_forward": 0.045939039438962936
+  },
+  {
+    "step": 32,
+    "id": "nyu-0475",
+    "order": "swap",
+    "response_ids": [
+      32
+    ],
+    "eos": true,
+    "text": "A",
+    "first_kl": 0.00411571841686964,
+    "mean_token_kl": 0.00411571841686964,
+    "mean_reverse": 0.00629222160205245,
+    "mean_forward": 0.00411571841686964
+  }
+]

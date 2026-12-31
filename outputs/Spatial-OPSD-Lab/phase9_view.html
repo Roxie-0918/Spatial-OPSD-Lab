@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>两步之后 · 空间自蒸馏实验</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:#1c3442;background:#f5f5ef}
+main{max-width:1120px;margin:auto;padding:32px 4%}a,small{color:#246557}h1{font-size:clamp(27px,4vw,43px);letter-spacing:-1px;margin:18px 0 3px;line-height:1.24}
+h2{font-size:21px;margin-top:24px;margin-bottom:6px}p{margin:.6em 0}header,.flex{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #becbc8;border-radius:6px;padding:7px 10px;max-width:100%;cursor:pointer}
+.card,article{padding:18px 21px;background:white;border:1px solid #dce3dd;border-radius:12px}article{border-top:4px solid #216661}
+nav{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}strong{font-size:clamp(21px,3vw,32px);display:block;font-variant-numeric:tabular-nums}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:15px 0}
+figure{margin:0;text-align:center}.board{display:grid;grid-template-columns:repeat(3,1fr);max-width:270px;margin:14px auto;background:#c7d3d1;gap:2px;position:relative}
+.cell{aspect-ratio:1;background:white;display:grid;place-items:center;font-size:clamp(21px,3.5vw,38px);font-weight:600;position:relative}
+.cell:after{position:absolute;inset:2px;border-radius:4px;content:"";z-index:3;pointer-events:none}
+.goal:after{border:4px solid #158677}.miss:after{border:4px solid #ce561d}
+.board img{width:100%;height:100%;position:absolute;inset:0;z-index:2}
+.ok{color:#106b55}.bad{color:#a93a09}.scroll{overflow:auto}
+table{width:100%;font-size:15px;white-space:nowrap;text-align:center;border-collapse:collapse}
+td,th{padding:10px;border-bottom:1px solid #d6dcd8}th{background:#183d49;color:white}
+td:first-child,th:first-child{text-align:left}.hint{font-size:14px;color:#48616a}b{font-weight:650}
+@media(max-width:650px){main{padding:16px}.card,article{padding:9px}section,nav{gap:6px}nav{grid-template-columns:1fr}article{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap}.board{margin:10px auto}figure{font-size:13px}}
+</style>
+<main><header><small>SPATIAL-OPSD-LAB　 /　 09　·　自由回答</small><a href="report.md">完整报告</a></header>
+<h1>从中心走两步，模型读对了哪个格子？</h1>
+<p>没有候选项。学生按方向读数字，教师把方向换算成行列后再读图。测试用 80 对新网格，每对只交换两个数字的位置。</p>
+<div class="flex"><label>训练种子　<select id="seed"><option>913</option><option>916</option><option>917</option></select></label><small>数字依次为基座 → 新 LoRA</small></div>
+<nav id="stats"></nav>
+<div class="card">
+<div class="flex"><label>方向　<select id="path"><option value="右→上">右→上</option><option>上→右</option><option>左→上</option><option>上→左</option><option>左→下</option><option>下→左</option><option>右→下</option><option>下→右</option><option value="all">全部</option></select></label>
+<label>筛选　<select id="pick"><option value="all">全部图对</option><option value="gain">新增两图都对</option><option value="loss">失去两图都对</option><option value="order">换序后改答</option></select></label>
+<button id="switch">切换到逆序指令</button></div>
+<div class="flex"><h2 id="question"></h2><div><button id="prev" aria-label="上一对">←</button> <span id="counter"></span> <button id="next" aria-label="下一对">→</button></div></div>
+<section id="pair"></section>
+<p class="hint"><span class="ok">绿框为正确终点</span>，<span class="bad">橙框为新模型答错的数字所在格</span>。格子由答案匹配得到，无法显示模型内部注意力。逆序只交换两步先后，终点不变。</p>
+<div class="flex"><label><input type="checkbox" id="photo"> 显示本机手写原图</label><small id="status">当前按图像标签重绘数字。作品集不含原图。</small></div>
+</div>
+<h2>同样的终点，换个走法</h2><p class="hint">每条路径有 20 张图。最后两列使用同一组照片，便于检查指令顺序的影响。</p>
+<div class="scroll"><table><thead><tr><th>从中心出发</th><th>基座答对</th><th>新模型答对</th><th>新模型换序答对</th><th>两种说法都对</th></tr></thead><tbody id="paths"></tbody></table></div>
+<h2>三次训练能否重复？</h2><div class="scroll"><table><thead><tr><th>模型</th><th>答对 / 160</th><th>两图都对 / 80</th><th>改写指令 / 160</th><th>直接行列 / 160</th></tr></thead><tbody id="seeds"></tbody></table></div>
+<h2>训练后再做真实图片计数</h2>
+<p id="retention"></p>
+<h2>训练前的跨任务诊断</h2>
+<p class="hint">下表对比最初基座与上一阶段的 NYU 模型。这里的旧模型与上方新训练的三个模型分开计分。</p>
+<div class="scroll"><table><thead><tr><th>任务</th><th>题数</th><th>基座</th><th>旧 LoRA</th><th>基座灰图命中</th></tr></thead><tbody id="external"></tbody></table></div>
+<p class="hint">中心点只接受完整坐标对，命名按词面匹配。格式影响与别名对照见报告。　<a href="paired.csv">逐图复查</a> · <a href="predictions.csv">跨任务原始输出</a></p>
+</main>
+<script>
+const d=@@DATA@@;
+const el=id=>document.getElementById(id);
+const groups={};
+for(const r of d.rows){
+ groups[r.model]??={};groups[r.model][r.pair]??=[];groups[r.model][r.pair].push(r);
+}
+function add(id,vals){const tr=el(id).insertRow();for(const v of vals)tr.insertCell().textContent=v}
+const solve=(a,k)=>a.every(r=>r[k]===r.gold);
+let index=0,rev=false;
+function draw(){
+ const seed=el('seed').value,s=d.scores[seed],key=rev?'reversed':'original',path=el('path').value,filter=el('pick').value;
+ const cases=Object.values(groups[seed]).filter(a=>{
+ if(path!=='all'&&a[0].path!==path)return false;
+ const base=groups.base[a[0].pair],before=solve(base,'original'),after=solve(a,'original');
+ return filter==='all'||(filter==='gain'&&!before&&after)||(filter==='loss'&&before&&!after)||(filter==='order'&&a.some(x=>x.original!==x.reversed));
+ });
+ el('stats').innerHTML=[['两步指令答对','route','correct',160],['配对两图都对','route','both',80],['改写指令答对','wording','correct',160]].map(([title,t,m,n])=>'<article>'+title+' / '+n+'<strong>'+s[t].base[m]+' → '+s[t].new_lora[m]+'</strong></article>').join('');
+ el('paths').replaceChildren();
+ for(const [k,v] of Object.entries(d.order[seed].paths))add('paths',[k,d.order.base.paths[k].orig,v.orig,v.reverse,v.both]);
+ el('pair').replaceChildren();
+ el('switch').textContent=rev?'切换到原指令':'切换到逆序指令';
+ el('status').textContent=el('photo').checked?'正在使用本地图片，加载失败时保留重绘。':'当前按图像标签重绘数字。作品集不含原图。';
+ if(!cases.length){el('question').textContent='该方向没有匹配项，可选择全部方向';el('counter').textContent='0 / 0';return}
+ index=(index+cases.length)%cases.length;
+ const pair=cases[index],order=pair[0].path.split('→');if(rev)order.reverse();
+ el('counter').textContent=(index+1)+' / '+cases.length;
+ el('question').textContent='从中心向'+order[0]+'一格，再向'+order[1]+'一格';
+ for(const r of pair){
+  const b=groups.base[r.pair].find(x=>x.id===r.id),fig=document.createElement('figure'),board=document.createElement('div');
+  fig.textContent=r.id.replace('eval-grid-','图 ').replace('-route','');board.className='board';
+  [...r.grid].forEach((digit,i)=>{const cell=document.createElement('span');cell.textContent=digit;
+    cell.className='cell '+(r.destination===i?'goal':digit===r[key]?'miss':'');board.appendChild(cell)});
+  if(el('photo').checked){const img=document.createElement('img');img.alt='原始手写网格';img.onerror=()=>{img.remove();el('status').textContent='本地原图不可用，已显示重绘网格。'};img.src='grids/'+r.id+'.png';board.appendChild(img)}
+  const caption=document.createElement('figcaption');caption.textContent='正解 '+r.gold+'　基座 '+b[key]+'　新模型 '+r[key];caption.className=r.gold===r[key]?'ok':'bad';fig.append(board,caption);el('pair').appendChild(fig);
+ }
+}
+for(const seed of ['base','913','916','917']){
+ const s=d.scores[seed==='base'?'913':seed],m=seed==='base'?'base':'new_lora';
+ add('seeds',[seed,s.route[m].correct,s.route[m].both,s.wording[m].correct,s.locate[m].correct]);
+}
+for(const row of d.external)add('external',row);
+el('retention').textContent='CountBenchQA 共 491 题。基座答对 407 题。'+Object.entries(d.retention).map(([k,x])=>'种子 '+k+' 答对 '+x.correct+' 题').join('，')+'。';
+for(const id of ['seed','path','pick'])el(id).onchange=()=>{index=0;rev=false;draw()};
+el('prev').onclick=()=>{index--;draw()};el('next').onclick=()=>{index++;draw()};
+el('switch').onclick=()=>{rev=!rev;draw()};el('photo').onchange=draw;draw();
+</script></html>

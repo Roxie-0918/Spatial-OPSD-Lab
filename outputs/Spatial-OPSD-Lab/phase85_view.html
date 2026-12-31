@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spatial-OPSD · 七道错题与遗忘检查</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#173437;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1140px;margin:auto;padding:32px 22px 56px}header,.controls,.links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between;color:#426463;font-size:14px}
+h1{font-size:clamp(24px,4vw,36px);margin:24px 0 5px;line-height:1.35}h2{font-size:21px;margin:28px 0 8px}
+a{color:#066b62;text-underline-offset:4px}p{margin:6px 0 16px;color:#466360}button,select{background:white;border:1px solid #c9dbd7;border-radius:8px;padding:8px 14px;font:inherit;color:#173437;cursor:pointer}
+button[aria-pressed="true"]{background:#134b49;border-color:#134b49;color:#fff}button:hover,select:hover{border-color:#06736b}
+.controls{gap:8px;margin-bottom:14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;border-radius:14px;overflow:hidden;background:#40706c}
+.cards div{background:#123f40;color:#dfefeb;padding:18px 22px}.cards strong{display:block;font-size:33px;line-height:1.25;color:#a8ebce}.cards small{font-size:14px;display:block;margin-top:5px}
+.wrap{border-radius:12px;background:white;border:1px solid #d6e3de;overflow:auto;max-height:600px}table{width:100%;border-collapse:separate;border-spacing:0;white-space:nowrap}th,td{padding:11px 14px;text-align:right;border-bottom:1px solid #e6ede9}th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:white}th,th:first-child{color:#335551;background:#e6efeb;position:sticky;top:0;z-index:1;font-size:14px}th:first-child{z-index:2}
+td small{display:block;color:#466360}td.good{color:#075d4f;background:#eef9f2}td.bad{color:#93391e;background:#fff1e9}tr.active td{background:#cef0e3;font-weight:650}
+#details{margin:8px 0}footer{margin-top:22px;font-size:14px;color:#446061}#filters{margin-left:auto}button:focus-visible,select:focus-visible{outline:3px solid #edb14c}
+@media(max-width:740px){main{padding:20px 12px}.cards{grid-template-columns:1fr}.cards div{padding:11px 14px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.cards strong{font-size:23px}.cards small{margin:0}#filters{margin-left:0}td,th{padding:9px 10px}button{padding:6px 10px}}
+</style>
+</head>
+<body>
+<main>
+<header><b>SPATIAL-OPSD LAB　/　08.5</b><nav class="links"><a href="report.md">报告</a><a href="scores.csv">逐题预测</a><a href="trajectory.csv">训练轨迹</a></nav></header>
+<h1>练会了几道错题？原来会的题还会吗？</h1>
+<p>训练时只用 7 张图。每张图都交换选项再问一次，两次选对同一物体才算通过。第 0 步是训练前的基座。</p>
+<div class="controls" id="steps"></div>
+<section class="cards" id="cards" aria-live="polite"></section>
+<h2>四个检查点与基座</h2>
+<div class="wrap"><table><thead><tr><th>更新步数</th><th>7 题通过</th><th>7 题排除平局</th><th>其余训练题通过</th><th>开发集通过</th><th>开发集改对 / 改错¹</th></tr></thead><tbody id="timeline"></tbody></table></div>
+<p>¹ 这里按单个排列计数。上方卡片的新增和失去按双序都答对的场景计数，均相对训练前。</p>
+<h2 id="label"></h2>
+<div class="controls">
+<select id="group" aria-label="选择题集"></select>
+<select id="filters" aria-label="筛选题目"><option value="all">全部场景</option><option value="gained">新增双序都对</option><option value="lost">失去双序都对</option><option value="changed">任一排列改选</option><option value="miss">未双序都对</option></select>
+<span id="count"></span></div>
+<div class="wrap"><table><thead><tr><th>题号</th><th>正确物体</th><th>基座原题</th><th>本步原题</th><th>基座换序</th><th>本步换序</th><th>双序结果</th></tr></thead><tbody id="questions"></tbody></table></div>
+<p id="details">单元格依次显示回答对应的物体、原图正确选项在 A/B 中的首位置概率，以及换成灰图后同一选项的概率。灰图自身没有正确答案。选择“开发集”和“任一排列改选”可以检查两道改选题。</p>
+<footer>NYU Depth V2 · Qwen3-VL-2B-Instruct · LoRA · 单种子。挑选 7 张图时参考了答案，蒸馏损失只使用教师分布。原训练集其余场景本轮未参与更新。开发集用过多次。</footer>
+</main>
+<script>
+const data=__PAYLOAD__;
+const el=id=>document.getElementById(id);
+const db=new Map(data.rows.map(r=>[[r.step,r.id,r.order].join('/'),r]));
+const record=(i,k,o)=>db.get([i,k,o].join('/'));
+const groups=Object.keys(data.groups);
+let step=data.marks.at(-1);
+const buttons=[];
+for(const n of data.marks){
+  const b=document.createElement('button'); b.textContent=n?n+' 步':'训练前';b.onclick=()=>{step=n;render()};buttons.push(b);el('steps').append(b)
+}
+for(const key of groups){el('group').add(new Option(data.groups[key],key))}
+function cell(parent,value,cls=''){
+  const td=document.createElement('td');td.textContent=value;td.className=cls;parent.append(td);return td
+}
+function showAnswer(row,r){
+  const td=cell(row,r.prediction||'无法解析',r.correct?'good':'bad');
+  const hint=document.createElement('small');hint.textContent=(r.p_gold*100).toFixed(2)+'%'+(r.tie?' · 平局':'');
+  const gray=document.createElement('small');gray.textContent='灰图 '+(r.gray_p_gold*100).toFixed(2)+'%';
+  td.title='模型原文　'+r.answer;td.append(hint);td.append(gray);
+}
+function render(){
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(data.marks[i]===step)));
+  el('cards').replaceChildren();
+  for(const group of groups){
+    const s=data.scores[group][step],d=document.createElement('div');
+    d.innerHTML=data.groups[group]+'<strong>'+s.both+' / '+s.n+'</strong><small>新增 '+s.gained.length+'　失去 '+s.lost.length+'　排除平局 '+s.strict+'</small>';
+    el('cards').append(d)
+  }
+  el('timeline').replaceChildren();
+  for(const n of data.marks){
+    const r=document.createElement('tr'),a=data.scores.focus[n],b=data.scores.other[n],c=data.scores.dev[n];
+    if(step===n)r.className='active';
+    [n||'训练前',a.both+'/7',a.strict+'/7',b.both+'/121',c.both+'/32',c.fixed_orders+' / '+c.lost_orders].forEach(v=>cell(r,v));el('timeline').append(r)
+  }
+  const group=el('group').value,filter=el('filters').value;
+  el('label').textContent=(step?'第 '+step+' 步':'训练前')+' · 逐题对照';
+  const ids=data.rows.filter(r=>r.group===group&&r.order==='orig'&&r.step===0).map(r=>r.id);
+  const body=el('questions');body.replaceChildren();let count=0;
+  for(const id of ids){
+    const a=record(0,id,'orig'),b=record(0,id,'swap'),x=record(step,id,'orig'),y=record(step,id,'swap');
+    const before=a.correct&&b.correct,after=x.correct&&y.correct;
+    if(!({all:true,gained:!before&&after,lost:before&&!after,changed:a.prediction!==x.prediction||b.prediction!==y.prediction,miss:!after}[filter]))continue;
+    const r=document.createElement('tr');cell(r,id);cell(r,a.gold);
+    [a,x,b,y].forEach(q=>showAnswer(r,q));
+    cell(r,after?(before?'保持正确':'新增正确'):(before?'退步':'未通过'),after?'good':'bad');body.append(r);count++
+  }
+  if(!count){const tr=document.createElement('tr');cell(tr,'没有符合条件的场景').colSpan=7;body.append(tr)}
+  el('count').textContent=count+' / '+ids.length+' 题'
+}
+el('group').onchange=render;el('filters').onchange=render;render();
+</script>
+</body></html>

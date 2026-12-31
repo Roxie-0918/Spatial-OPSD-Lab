@@ -1,0 +1,33 @@
+{
+  "plan": {
+    "seed": 8812,
+    "n": 14,
+    "excluded": 248,
+    "arms": [
+      "base",
+      "step512"
+    ],
+    "primary": "step512 both correct at lambda 1 versus 0",
+    "secondary": "base both correct at lambda 1 versus 0; generated base vs trained",
+    "tie": "phase87 decision rule",
+    "test": "paired exact two-sided McNemar"
+  },
+  "manifest_sha256": "196ec1a3aa84c2c5f773aee1020b2562f426d6184fe3838f4363f66ac0d68f99",
+  "adapter": "6c139a1a85b245829ae9619c5015701f5aa022487896483e7ce5b2a2a2312e09",
+  "inputs": {
+    "nyu-1058": "f1b3fcae1747b14f895c89925e100f6dc67a9f244f6ba3dbb9592146d0c47a64",
+    "nyu-1040": "12c732403e45c554ce39bb67ff804eccee784c6e6c7c9b777d3b58d25d99d868",
+    "nyu-0026": "fc3c27bcf0fff40d9bdef40b4c456149116f7a02a476a7bf4dc5f6d38ab738bb",
+    "nyu-0696": "7e2fd035326a771ce368c85969562aeb5df23a6d54ad81985907e8800027e61b",
+    "nyu-0809": "94e5bfb8c6f45323a3b42bce86b86ac8be7518c0c50d8e694ea2c6ab90056586",
+    "nyu-0629": "33125aa8938cd0a88520eac3aee2319edf3fb9d54bc16557f4d4a34f8ac866c9",
+    "nyu-0049": "19aa99c116af29a5828d2f1ec68e7271230fc5c2bdacef512204c3c980eea16e",
+    "nyu-0222": "032b2c3ccadb043a5f1001d85733537997badf39657be21d8aa8f981d1d314b6",
+    "nyu-1237": "c5d6f6bf8d31d1c506780d68cbeaedf3c18fc4c04f00a3aa6c393be6d0b42952",
+    "nyu-0461": "299e6a42c34ec7c6e6864ed9b0fcc2390860cddd6edbab556a47c99ed48793b9",
+    "nyu-0613": "1096530a7dc91c77c129449fb117fa646af56fd5d8c678cf8aceb5ea45be81c1",
+    "nyu-0480": "5bceecd8da00610eaeba17a6fc857d4c22427e9075ea0b1580d1b66da5dcce0d",
+    "nyu-1119": "699a0e6a0d34be1a54a0dc757f8d3eeb5676efd1bee392ba5864a4db62beca0c",
+    "nyu-0262": "0f7cf31defbd1ddfc6e077283a79d87468805cbfaac1ef84f7a1280c5bb69a31"
+  }
+}

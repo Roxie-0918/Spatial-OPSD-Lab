@@ -1,0 +1,17 @@
+{
+  "model": "D:\\models\\Qwen3-VL-2B-Instruct",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.24.0",
+  "ids": [
+    32,
+    33
+  ],
+  "threshold": 0.1,
+  "temperature": 1,
+  "precision": "bf16",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "script_sha256": "1baf1deaea6f8db7fef623cfeeaf4005ab2e42d755c13df0cfe776b25caae3ba",
+  "train_sha256": "3e5162672ad04823ded8303598a56ececf2d99faca94b09b338d14fbf632e7fb",
+  "dev_sha256": "4008972d1d2cd7dc285bbbd889dbf584b47cd510b359fc70a68c8fbb5347de7c",
+  "peak_gib": 4.028582572937012
+}

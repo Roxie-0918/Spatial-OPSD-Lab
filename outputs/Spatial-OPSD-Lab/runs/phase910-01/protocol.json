@@ -1,0 +1,95 @@
+{
+  "spec": {
+    "models": [
+      "base",
+      "uniform-913",
+      "spatial-913",
+      "inverse-913",
+      "correction-913",
+      "uniform-916",
+      "spatial-916",
+      "inverse-916",
+      "correction-916",
+      "uniform-917",
+      "spatial-917",
+      "inverse-917",
+      "correction-917"
+    ],
+    "seed": 91001,
+    "n": 40,
+    "sizes": {
+      "small": [
+        240,
+        20,
+        6
+      ],
+      "large": [
+        440,
+        10,
+        6
+      ],
+      "nyu": [
+        128,
+        12,
+        8
+      ],
+      "coco": [
+        106,
+        12,
+        8
+      ],
+      "count": [
+        491,
+        12,
+        8
+      ]
+    },
+    "primary": "correction - uniform: 5x5 two-step inner, both target-swap images correct",
+    "secondary": "3/4 moves; inner vs outer; COCO mirrors; NYU name under both orders; CountBenchQA",
+    "checkpoints": "frozen final only",
+    "bootstrap": 5000,
+    "bootstrap_seed": 91002
+  },
+  "weights": {
+    "base": "base",
+    "uniform-913": "c5eab7c0dc21d3487ef46c332873d045e789de36fea858ff5309170148fe5deb",
+    "spatial-913": "d1fc46dc1e92d2fb972d0d5cac259f45a85e94a3fa8979ca870620ce73e41334",
+    "inverse-913": "2d549d9e89995f177863c8866d076ada8a80592479a9a7baf660ee68a98d7786",
+    "correction-913": "05e0de907b84fd2a5860aa2c55498b5d24eeac8d0872ac4706d4b7208eea07b1",
+    "uniform-916": "c5631ae905ed94d702cbdb1870c53a1bf65139abf9f997448ab935e4b0e03250",
+    "spatial-916": "9cbbffa451fb1b8a3c230fb09d2aeffeaeebc09c6630e9211f41290649ae1eaa",
+    "inverse-916": "e969aa9e9ea7240592e24c9c1fce81851cc9e794555f1f54a4dc46eb5eba822c",
+    "correction-916": "c98613d3d08b34f48a9e3e85eea023b229c5f9ba495f506157f2efa7e825fb43",
+    "uniform-917": "1bf568c9f8981410f18be92ff64481154f97102377ffef724a9f83ed4c273a15",
+    "spatial-917": "3df88e9afafebe5290e85958940fc195c2eb924b92237837c1bf87fcb92c6b67",
+    "inverse-917": "f3b46372eadd909c335558be91810fe9477a3aeb9222c3641c997b9741444466",
+    "correction-917": "1265965a9a91d12a3622d414f721a0d32c0b3e7ddb445d26557ee312b29f1962"
+  },
+  "refs": {
+    "uniform-913": "575ab86e68456772ea41aaf91d4215970def3746263ba2a8cc53532b1a74c854",
+    "spatial-913": "455c562bf117f842796ca7d0f784b5b3dabb60dea13b131e9f6b6e00d8d44363",
+    "inverse-913": "d763dd8025b63ea92c2a7124a3545c8181327ccbf961a229a4ab8dc42c63e936",
+    "correction-913": "568823fb7dc0c038b9a396002c1b44f8af2fd7e8004455a3e295825f2e7190f3",
+    "uniform-916": "0fd25d425ed7efbe37ff67bd58a0a3c4d2223a60b428bc46b5a7870e65b8f04e",
+    "spatial-916": "396b8c9e1e9fd9b1fb42335319be52c43e74d1d55dc3ab5e7cb71f9d1245c96e",
+    "inverse-916": "730c722d626021eae3c592e072e71b5cc417846f986efaadbd70c11992192457",
+    "correction-916": "60851bdffa062b6757ffe19928c5e48caf9705c8e39800914fe00469d79607f6",
+    "uniform-917": "f699e6d4a79c5f02580e1a34902de8b79f0f5a56bcdaa6d2565bf1b9efc642b0",
+    "spatial-917": "ae6512d9231546e2744a43192cfe68d88ddc118c57431f3b3f2daee94903b277",
+    "inverse-917": "936c1312aac17402c79665db7ed46fd903d3334b6c3253ba5d8b3e618e5c55cc",
+    "correction-917": "71babf511587e201f4a1551deb2fd461cb93cde6cf46c09676a7ef4796e77e59"
+  },
+  "previous": "3257a283c87979882db262da1ffc2d72a3d5a2eaeb631e2448c1fe4522ebb9b9",
+  "manifest": "10e3c2d36fec59d0380ebc7282629149e5dc3078283a9d331c8c4e30b65fc2f2",
+  "code": {
+    "phase910_design.py": "1a0d5f00c8e9c2cef6534e2a04cdbd4cf56a72c7f78cbca0733b0008cbef9373",
+    "phase910_data.py": "1e8e7bac9179856d90158c07ea797cee6fdf04068ab5f8e69cfa7661f97322af",
+    "phase910_run.py": "0a61d8da1f300d965cca68f857923e7f283e4288108c1542080cc24e28dbc0dc",
+    "phase96_eval.py": "14ecd859d2dabb699968ca0705c6a1fea3633fc8fb91027a1346ccd5ff95c4d0",
+    "phase9_infer.py": "7a7cb8f3967efa1bfbc05d6217fd58724f7e07e25a8d8478091fc6cdb6d0aa85",
+    "phase94_grids.py": "79f4f737001e1830db4392dd9e9d553bcdc5c1d50b0c63119c71747f30b9c20d",
+    "phase95_data.py": "52f5a01080e6c7f3d94a3c63bfdd07038f49c64827815c4487d4f5b20680475c",
+    "phase99_design.py": "3fc70d98569ed8913f33c240c4cae1bf4d32099dda7bdb3a6f96f9b4167b39e9",
+    "train_opsd_smoke.py": "b04962d2f9f94ebd86a6f2071ecbb57682b0aac5ff008c3e14c80a6446f855de"
+  }
+}

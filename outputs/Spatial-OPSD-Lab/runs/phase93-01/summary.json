@@ -1,0 +1,1061 @@
+{
+  "fresh": {
+    "scores": [
+      {
+        "arm": "base",
+        "seed": "913",
+        "n": 80,
+        "both": 20,
+        "changed": 36,
+        "horizontal": 26,
+        "vertical": 24,
+        "first": 26,
+        "reverse": 24,
+        "all4": 7,
+        "pairs": 40,
+        "wording": null,
+        "gray": null,
+        "paths": {
+          "上→右": {
+            "correct": 2,
+            "n": 20
+          },
+          "上→左": {
+            "correct": 3,
+            "n": 20
+          },
+          "下→右": {
+            "correct": 17,
+            "n": 20
+          },
+          "下→左": {
+            "correct": 2,
+            "n": 20
+          },
+          "右→上": {
+            "correct": 3,
+            "n": 20
+          },
+          "右→下": {
+            "correct": 17,
+            "n": 20
+          },
+          "左→上": {
+            "correct": 6,
+            "n": 20
+          },
+          "左→下": {
+            "correct": 0,
+            "n": 20
+          }
+        }
+      },
+      {
+        "arm": "original",
+        "seed": "913",
+        "n": 80,
+        "both": 36,
+        "changed": 39,
+        "horizontal": 42,
+        "vertical": 62,
+        "first": 51,
+        "reverse": 53,
+        "all4": 14,
+        "pairs": 40,
+        "wording": null,
+        "gray": null,
+        "paths": {
+          "上→右": {
+            "correct": 11,
+            "n": 20
+          },
+          "上→左": {
+            "correct": 15,
+            "n": 20
+          },
+          "下→右": {
+            "correct": 18,
+            "n": 20
+          },
+          "下→左": {
+            "correct": 18,
+            "n": 20
+          },
+          "右→上": {
+            "correct": 4,
+            "n": 20
+          },
+          "右→下": {
+            "correct": 17,
+            "n": 20
+          },
+          "左→上": {
+            "correct": 20,
+            "n": 20
+          },
+          "左→下": {
+            "correct": 1,
+            "n": 20
+          }
+        }
+      },
+      {
+        "arm": "mixed",
+        "seed": "913",
+        "n": 80,
+        "both": 40,
+        "changed": 33,
+        "horizontal": 46,
+        "vertical": 61,
+        "first": 54,
+        "reverse": 53,
+        "all4": 16,
+        "pairs": 40,
+        "wording": null,
+        "gray": null,
+        "paths": {
+          "上→右": {
+            "correct": 13,
+            "n": 20
+          },
+          "上→左": {
+            "correct": 16,
+            "n": 20
+          },
+          "下→右": {
+            "correct": 18,
+            "n": 20
+          },
+          "下→左": {
+            "correct": 14,
+            "n": 20
+          },
+          "右→上": {
+            "correct": 7,
+            "n": 20
+          },
+          "右→下": {
+            "correct": 18,
+            "n": 20
+          },
+          "左→上": {
+            "correct": 20,
+            "n": 20
+          },
+          "左→下": {
+            "correct": 1,
+            "n": 20
+          }
+        }
+      },
+      {
+        "arm": "original",
+        "seed": "916",
+        "n": 80,
+        "both": 35,
+        "changed": 38,
+        "horizontal": 45,
+        "vertical": 57,
+        "first": 50,
+        "reverse": 52,
+        "all4": 13,
+        "pairs": 40,
+        "wording": null,
+        "gray": null,
+        "paths": {
+          "上→右": {
+            "correct": 9,
+            "n": 20
+          },
+          "上→左": {
+            "correct": 13,
+            "n": 20
+          },
+          "下→右": {
+            "correct": 18,
+            "n": 20
+          },
+          "下→左": {
+            "correct": 17,
+            "n": 20
+          },
+          "右→上": {
+            "correct": 6,
+            "n": 20
+          },
+          "右→下": {
+            "correct": 18,
+            "n": 20
+          },
+          "左→上": {
+            "correct": 20,
+            "n": 20
+          },
+          "左→下": {
+            "correct": 1,
+            "n": 20
+          }
+        }
+      },
+      {
+        "arm": "mixed",
+        "seed": "916",
+        "n": 80,
+        "both": 39,
+        "changed": 30,
+        "horizontal": 44,
+        "vertical": 60,
+        "first": 51,
+        "reverse": 53,
+        "all4": 14,
+        "pairs": 40,
+        "wording": null,
+        "gray": null,
+        "paths": {
+          "上→右": {
+            "correct": 11,
+            "n": 20
+          },
+          "上→左": {
+            "correct": 15,
+            "n": 20
+          },
+          "下→右": {
+            "correct": 17,
+            "n": 20
+          },
+          "下→左": {
+            "correct": 17,
+            "n": 20
+          },
+          "右→上": {
+            "correct": 1,
+            "n": 20
+          },
+          "右→下": {
+            "correct": 14,
+            "n": 20
+          },
+          "左→上": {
+            "correct": 20,
+            "n": 20
+          },
+          "左→下": {
+            "correct": 9,
+            "n": 20
+          }
+        }
+      },
+      {
+        "arm": "original",
+        "seed": "917",
+        "n": 80,
+        "both": 37,
+        "changed": 37,
+        "horizontal": 44,
+        "vertical": 58,
+        "first": 51,
+        "reverse": 51,
+        "all4": 14,
+        "pairs": 40,
+        "wording": null,
+        "gray": null,
+        "paths": {
+          "上→右": {
+            "correct": 8,
+            "n": 20
+          },
+          "上→左": {
+            "correct": 14,
+            "n": 20
+          },
+          "下→右": {
+            "correct": 18,
+            "n": 20
+          },
+          "下→左": {
+            "correct": 18,
+            "n": 20
+          },
+          "右→上": {
+            "correct": 3,
+            "n": 20
+          },
+          "右→下": {
+            "correct": 18,
+            "n": 20
+          },
+          "左→上": {
+            "correct": 20,
+            "n": 20
+          },
+          "左→下": {
+            "correct": 3,
+            "n": 20
+          }
+        }
+      },
+      {
+        "arm": "mixed",
+        "seed": "917",
+        "n": 80,
+        "both": 38,
+        "changed": 37,
+        "horizontal": 43,
+        "vertical": 64,
+        "first": 54,
+        "reverse": 53,
+        "all4": 15,
+        "pairs": 40,
+        "wording": null,
+        "gray": null,
+        "paths": {
+          "上→右": {
+            "correct": 14,
+            "n": 20
+          },
+          "上→左": {
+            "correct": 15,
+            "n": 20
+          },
+          "下→右": {
+            "correct": 18,
+            "n": 20
+          },
+          "下→左": {
+            "correct": 17,
+            "n": 20
+          },
+          "右→上": {
+            "correct": 4,
+            "n": 20
+          },
+          "右→下": {
+            "correct": 18,
+            "n": 20
+          },
+          "左→上": {
+            "correct": 20,
+            "n": 20
+          },
+          "左→下": {
+            "correct": 1,
+            "n": 20
+          }
+        }
+      }
+    ],
+    "intervals": {
+      "mixed-original": {
+        "delta_pp": 3.75,
+        "low": -0.42,
+        "high": 7.92
+      }
+    }
+  },
+  "prior": {
+    "scores": [
+      {
+        "arm": "mixed",
+        "seed": "913",
+        "n": 160,
+        "both": 83,
+        "changed": 67,
+        "horizontal": 92,
+        "vertical": 126,
+        "first": 110,
+        "reverse": 108,
+        "all4": 35,
+        "pairs": 80,
+        "wording": null,
+        "gray": null,
+        "paths": {
+          "上→右": {
+            "correct": 26,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 36,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 37,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 27,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 10,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 39,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 5,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "mixed",
+        "seed": "916",
+        "n": 160,
+        "both": 82,
+        "changed": 58,
+        "horizontal": 89,
+        "vertical": 120,
+        "first": 108,
+        "reverse": 101,
+        "all4": 32,
+        "pairs": 80,
+        "wording": null,
+        "gray": null,
+        "paths": {
+          "上→右": {
+            "correct": 18,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 34,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 37,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 31,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 0,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 32,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 40,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 17,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "mixed",
+        "seed": "917",
+        "n": 160,
+        "both": 87,
+        "changed": 66,
+        "horizontal": 94,
+        "vertical": 130,
+        "first": 113,
+        "reverse": 111,
+        "all4": 37,
+        "pairs": 80,
+        "wording": null,
+        "gray": null,
+        "paths": {
+          "上→右": {
+            "correct": 27,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 35,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 37,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 31,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 6,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 39,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 11,
+            "n": 40
+          }
+        }
+      }
+    ],
+    "intervals": {}
+  },
+  "final": {
+    "scores": [
+      {
+        "arm": "base",
+        "seed": "913",
+        "n": 160,
+        "both": 50,
+        "changed": 57,
+        "horizontal": 60,
+        "vertical": 58,
+        "first": 56,
+        "reverse": 62,
+        "all4": 22,
+        "pairs": 80,
+        "wording": 23,
+        "gray": 16,
+        "paths": {
+          "上→右": {
+            "correct": 1,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 10,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 40,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 7,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 4,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 40,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 16,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 0,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "original",
+        "seed": "913",
+        "n": 160,
+        "both": 80,
+        "changed": 73,
+        "horizontal": 92,
+        "vertical": 123,
+        "first": 104,
+        "reverse": 111,
+        "all4": 33,
+        "pairs": 80,
+        "wording": 49,
+        "gray": 14,
+        "paths": {
+          "上→右": {
+            "correct": 18,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 28,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 40,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 37,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 7,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 39,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 8,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "mixed",
+        "seed": "913",
+        "n": 160,
+        "both": 81,
+        "changed": 69,
+        "horizontal": 95,
+        "vertical": 121,
+        "first": 106,
+        "reverse": 110,
+        "all4": 33,
+        "pairs": 80,
+        "wording": 50,
+        "gray": 16,
+        "paths": {
+          "上→右": {
+            "correct": 22,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 30,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 37,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 32,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 16,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 3,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "dual",
+        "seed": "913",
+        "n": 160,
+        "both": 83,
+        "changed": 69,
+        "horizontal": 94,
+        "vertical": 127,
+        "first": 106,
+        "reverse": 115,
+        "all4": 34,
+        "pairs": 80,
+        "wording": 50,
+        "gray": 18,
+        "paths": {
+          "上→右": {
+            "correct": 25,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 29,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 38,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 35,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 13,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 5,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "original",
+        "seed": "916",
+        "n": 160,
+        "both": 71,
+        "changed": 77,
+        "horizontal": 93,
+        "vertical": 112,
+        "first": 99,
+        "reverse": 106,
+        "all4": 30,
+        "pairs": 80,
+        "wording": 64,
+        "gray": 15,
+        "paths": {
+          "上→右": {
+            "correct": 16,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 19,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 40,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 37,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 8,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 39,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 37,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 9,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "mixed",
+        "seed": "916",
+        "n": 160,
+        "both": 83,
+        "changed": 61,
+        "horizontal": 95,
+        "vertical": 124,
+        "first": 111,
+        "reverse": 108,
+        "all4": 33,
+        "pairs": 80,
+        "wording": 41,
+        "gray": 16,
+        "paths": {
+          "上→右": {
+            "correct": 20,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 31,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 39,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 34,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 4,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 32,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 21,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "dual",
+        "seed": "916",
+        "n": 160,
+        "both": 85,
+        "changed": 57,
+        "horizontal": 95,
+        "vertical": 124,
+        "first": 108,
+        "reverse": 111,
+        "all4": 34,
+        "pairs": 80,
+        "wording": 40,
+        "gray": 14,
+        "paths": {
+          "上→右": {
+            "correct": 19,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 30,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 38,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 37,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 1,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 31,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 25,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "original",
+        "seed": "917",
+        "n": 160,
+        "both": 83,
+        "changed": 72,
+        "horizontal": 97,
+        "vertical": 126,
+        "first": 110,
+        "reverse": 113,
+        "all4": 37,
+        "pairs": 80,
+        "wording": 46,
+        "gray": 16,
+        "paths": {
+          "上→右": {
+            "correct": 20,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 28,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 39,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 39,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 5,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 39,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 15,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "mixed",
+        "seed": "917",
+        "n": 160,
+        "both": 81,
+        "changed": 69,
+        "horizontal": 92,
+        "vertical": 128,
+        "first": 110,
+        "reverse": 110,
+        "all4": 35,
+        "pairs": 80,
+        "wording": 53,
+        "gray": 19,
+        "paths": {
+          "上→右": {
+            "correct": 23,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 30,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 39,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 36,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 9,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 37,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 8,
+            "n": 40
+          }
+        }
+      },
+      {
+        "arm": "dual",
+        "seed": "917",
+        "n": 160,
+        "both": 86,
+        "changed": 65,
+        "horizontal": 100,
+        "vertical": 132,
+        "first": 116,
+        "reverse": 116,
+        "all4": 36,
+        "pairs": 80,
+        "wording": 60,
+        "gray": 16,
+        "paths": {
+          "上→右": {
+            "correct": 26,
+            "n": 40
+          },
+          "上→左": {
+            "correct": 30,
+            "n": 40
+          },
+          "下→右": {
+            "correct": 39,
+            "n": 40
+          },
+          "下→左": {
+            "correct": 37,
+            "n": 40
+          },
+          "右→上": {
+            "correct": 16,
+            "n": 40
+          },
+          "右→下": {
+            "correct": 38,
+            "n": 40
+          },
+          "左→上": {
+            "correct": 37,
+            "n": 40
+          },
+          "左→下": {
+            "correct": 9,
+            "n": 40
+          }
+        }
+      }
+    ],
+    "intervals": {
+      "mixed-original": {
+        "delta_pp": 2.29,
+        "low": -1.67,
+        "high": 6.25
+      },
+      "dual-original": {
+        "delta_pp": 4.17,
+        "low": 0.62,
+        "high": 7.71
+      },
+      "dual-mixed": {
+        "delta_pp": 1.87,
+        "low": -0.21,
+        "high": 3.96
+      }
+    }
+  },
+  "cost": {
+    "original": {
+      "913": 138.78100000000268,
+      "916": 137.60900000000402,
+      "917": 132.06199999999808
+    },
+    "mixed": {
+      "913": {
+        "seconds": 145.11,
+        "peak": 4.11161470413208,
+        "responses": 240
+      },
+      "916": {
+        "seconds": 122.0,
+        "peak": 4.11161470413208,
+        "responses": 240
+      },
+      "917": {
+        "seconds": 120.3130000000001,
+        "peak": 4.11161470413208,
+        "responses": 240
+      }
+    },
+    "dual": {
+      "913": {
+        "seconds": 254.90600000000018,
+        "peak": 4.122085094451904,
+        "responses": 480
+      },
+      "916": {
+        "seconds": 249.88999999999987,
+        "peak": 4.122085094451904,
+        "responses": 480
+      },
+      "917": {
+        "seconds": 264.0,
+        "peak": 4.122085094451904,
+        "responses": 480
+      }
+    }
+  },
+  "coordinate": 160
+}

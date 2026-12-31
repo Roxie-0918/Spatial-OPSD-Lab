@@ -1,0 +1,5282 @@
+[
+  {
+    "step": 1,
+    "loss": 3.3492377400398254,
+    "grad_norm": 18.070308685302734,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-15-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 2.963575601577759
+      },
+      {
+        "id": "train-grid-15-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 2.779754638671875
+      },
+      {
+        "id": "train-grid-15-1-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 4.55952262878418
+      },
+      {
+        "id": "train-grid-15-1-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 3.0940980911254883
+      }
+    ]
+  },
+  {
+    "step": 2,
+    "loss": 12.25965142250061,
+    "grad_norm": 5.791011810302734,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-17-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 13.1408109664917
+      },
+      {
+        "id": "train-grid-17-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 13.012927055358887
+      },
+      {
+        "id": "train-grid-17-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 11.35687255859375
+      },
+      {
+        "id": "train-grid-17-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 11.527995109558105
+      }
+    ]
+  },
+  {
+    "step": 3,
+    "loss": 6.883905291557312,
+    "grad_norm": 11.595958709716797,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-101-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 5.83112907409668
+      },
+      {
+        "id": "train-grid-101-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 3.0510191917419434
+      },
+      {
+        "id": "train-grid-101-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 10.922067642211914
+      },
+      {
+        "id": "train-grid-101-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 7.731405258178711
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "loss": 11.260775089263916,
+    "grad_norm": 11.064254760742188,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-90-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 11.128822326660156
+      },
+      {
+        "id": "train-grid-90-0-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 12.90755558013916
+      },
+      {
+        "id": "train-grid-90-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 10.29543685913086
+      },
+      {
+        "id": "train-grid-90-1-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 10.711285591125488
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "loss": 0.3197888284921646,
+    "grad_norm": 2.4806437492370605,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-07-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.477763295173645
+      },
+      {
+        "id": "train-grid-07-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.11000300943851471
+      },
+      {
+        "id": "train-grid-07-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.46235528588294983
+      },
+      {
+        "id": "train-grid-07-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.2290337234735489
+      }
+    ]
+  },
+  {
+    "step": 6,
+    "loss": 11.593669176101685,
+    "grad_norm": 8.996179580688477,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-53-0-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 11.892121315002441
+      },
+      {
+        "id": "train-grid-53-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 13.193327903747559
+      },
+      {
+        "id": "train-grid-53-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 9.244083404541016
+      },
+      {
+        "id": "train-grid-53-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 12.045144081115723
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "loss": 13.801854372024536,
+    "grad_norm": 12.268218994140625,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-105-0-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 15.163905143737793
+      },
+      {
+        "id": "train-grid-105-0-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 13.68061637878418
+      },
+      {
+        "id": "train-grid-105-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 13.497525215148926
+      },
+      {
+        "id": "train-grid-105-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 12.865370750427246
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "loss": 8.457943737506866,
+    "grad_norm": 19.92591667175293,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-112-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.825347900390625
+      },
+      {
+        "id": "train-grid-112-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 11.44053840637207
+      },
+      {
+        "id": "train-grid-112-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 5.646505832672119
+      },
+      {
+        "id": "train-grid-112-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 3.9193828105926514
+      }
+    ]
+  },
+  {
+    "step": 9,
+    "loss": 10.771178960800171,
+    "grad_norm": 11.964640617370605,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-110-0-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 11.886625289916992
+      },
+      {
+        "id": "train-grid-110-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 10.941144943237305
+      },
+      {
+        "id": "train-grid-110-1-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 10.53868293762207
+      },
+      {
+        "id": "train-grid-110-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 9.718262672424316
+      }
+    ]
+  },
+  {
+    "step": 10,
+    "loss": 13.888925313949585,
+    "grad_norm": 11.468233108520508,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-64-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 14.183073043823242
+      },
+      {
+        "id": "train-grid-64-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 14.102782249450684
+      },
+      {
+        "id": "train-grid-64-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 14.154203414916992
+      },
+      {
+        "id": "train-grid-64-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 13.115642547607422
+      }
+    ]
+  },
+  {
+    "step": 11,
+    "loss": 13.172724485397339,
+    "grad_norm": 13.470307350158691,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-50-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 11.697629928588867
+      },
+      {
+        "id": "train-grid-50-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 13.230836868286133
+      },
+      {
+        "id": "train-grid-50-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.835862159729004
+      },
+      {
+        "id": "train-grid-50-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 14.926568984985352
+      }
+    ]
+  },
+  {
+    "step": 12,
+    "loss": 13.295629978179932,
+    "grad_norm": 21.1476993560791,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-84-0-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 11.642382621765137
+      },
+      {
+        "id": "train-grid-84-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 14.756766319274902
+      },
+      {
+        "id": "train-grid-84-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.009779930114746
+      },
+      {
+        "id": "train-grid-84-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 14.773591041564941
+      }
+    ]
+  },
+  {
+    "step": 13,
+    "loss": 11.305716276168823,
+    "grad_norm": 21.16310691833496,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-52-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 12.926990509033203
+      },
+      {
+        "id": "train-grid-52-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 12.536294937133789
+      },
+      {
+        "id": "train-grid-52-1-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 9.229522705078125
+      },
+      {
+        "id": "train-grid-52-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 10.530056953430176
+      }
+    ]
+  },
+  {
+    "step": 14,
+    "loss": 14.340553283691406,
+    "grad_norm": 20.685632705688477,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-69-0-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 14.732107162475586
+      },
+      {
+        "id": "train-grid-69-0-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 15.020970344543457
+      },
+      {
+        "id": "train-grid-69-1-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 13.593186378479004
+      },
+      {
+        "id": "train-grid-69-1-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 14.015949249267578
+      }
+    ]
+  },
+  {
+    "step": 15,
+    "loss": 11.175579071044922,
+    "grad_norm": 17.565059661865234,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-117-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 11.431042671203613
+      },
+      {
+        "id": "train-grid-117-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.136258125305176
+      },
+      {
+        "id": "train-grid-117-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 9.539278984069824
+      },
+      {
+        "id": "train-grid-117-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 11.595736503601074
+      }
+    ]
+  },
+  {
+    "step": 16,
+    "loss": 10.403878211975098,
+    "grad_norm": 20.072174072265625,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-93-0-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 9.102607727050781
+      },
+      {
+        "id": "train-grid-93-0-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 9.082733154296875
+      },
+      {
+        "id": "train-grid-93-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 12.41867733001709
+      },
+      {
+        "id": "train-grid-93-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 11.011494636535645
+      }
+    ]
+  },
+  {
+    "step": 17,
+    "loss": 12.737712860107422,
+    "grad_norm": 20.58185386657715,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-05-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 12.930167198181152
+      },
+      {
+        "id": "train-grid-05-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 11.797435760498047
+      },
+      {
+        "id": "train-grid-05-1-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 12.161700248718262
+      },
+      {
+        "id": "train-grid-05-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 14.061548233032227
+      }
+    ]
+  },
+  {
+    "step": 18,
+    "loss": 13.991173267364502,
+    "grad_norm": 20.71244239807129,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-37-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 12.607115745544434
+      },
+      {
+        "id": "train-grid-37-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 14.20656681060791
+      },
+      {
+        "id": "train-grid-37-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 14.019119262695312
+      },
+      {
+        "id": "train-grid-37-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 15.131891250610352
+      }
+    ]
+  },
+  {
+    "step": 19,
+    "loss": 13.736207246780396,
+    "grad_norm": 18.749549865722656,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-38-0-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 13.877532958984375
+      },
+      {
+        "id": "train-grid-38-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 11.422296524047852
+      },
+      {
+        "id": "train-grid-38-1-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 16.450807571411133
+      },
+      {
+        "id": "train-grid-38-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 13.194191932678223
+      }
+    ]
+  },
+  {
+    "step": 20,
+    "loss": 8.582636713981628,
+    "grad_norm": 11.669220924377441,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-78-0-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 8.85708236694336
+      },
+      {
+        "id": "train-grid-78-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 7.488099575042725
+      },
+      {
+        "id": "train-grid-78-1-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 9.458598136901855
+      },
+      {
+        "id": "train-grid-78-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 8.526766777038574
+      }
+    ]
+  },
+  {
+    "step": 21,
+    "loss": 1.5303932316601276,
+    "grad_norm": 18.212936401367188,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-03-0-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 2.341811180114746
+      },
+      {
+        "id": "train-grid-03-0-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 2.9775497913360596
+      },
+      {
+        "id": "train-grid-03-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.20266665518283844
+      },
+      {
+        "id": "train-grid-03-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.5995453000068665
+      }
+    ]
+  },
+  {
+    "step": 22,
+    "loss": 1.4612654969096184,
+    "grad_norm": 15.147928237915039,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-59-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.2501424252986908
+      },
+      {
+        "id": "train-grid-59-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.3729804754257202
+      },
+      {
+        "id": "train-grid-59-1-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 2.3270585536956787
+      },
+      {
+        "id": "train-grid-59-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 2.894880533218384
+      }
+    ]
+  },
+  {
+    "step": 23,
+    "loss": 0.6148125380277634,
+    "grad_norm": 8.663044929504395,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-27-0-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 0.36819979548454285
+      },
+      {
+        "id": "train-grid-27-0-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 1.2684016227722168
+      },
+      {
+        "id": "train-grid-27-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.2876761853694916
+      },
+      {
+        "id": "train-grid-27-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.5349725484848022
+      }
+    ]
+  },
+  {
+    "step": 24,
+    "loss": 11.516770362854004,
+    "grad_norm": 41.818485260009766,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-04-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 13.82429027557373
+      },
+      {
+        "id": "train-grid-04-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 14.109143257141113
+      },
+      {
+        "id": "train-grid-04-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 9.055908203125
+      },
+      {
+        "id": "train-grid-04-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 9.077739715576172
+      }
+    ]
+  },
+  {
+    "step": 25,
+    "loss": 13.75333285331726,
+    "grad_norm": 35.30261993408203,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-58-0-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 13.176104545593262
+      },
+      {
+        "id": "train-grid-58-0-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 15.273369789123535
+      },
+      {
+        "id": "train-grid-58-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 11.715547561645508
+      },
+      {
+        "id": "train-grid-58-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 14.848309516906738
+      }
+    ]
+  },
+  {
+    "step": 26,
+    "loss": 1.8553177118301392,
+    "grad_norm": 26.395559310913086,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-103-0-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 2.5460081100463867
+      },
+      {
+        "id": "train-grid-103-0-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 1.031917929649353
+      },
+      {
+        "id": "train-grid-103-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 2.895660161972046
+      },
+      {
+        "id": "train-grid-103-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.947684645652771
+      }
+    ]
+  },
+  {
+    "step": 27,
+    "loss": 10.222590804100037,
+    "grad_norm": 17.6766357421875,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-92-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 12.64140796661377
+      },
+      {
+        "id": "train-grid-92-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 12.378461837768555
+      },
+      {
+        "id": "train-grid-92-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 7.470078945159912
+      },
+      {
+        "id": "train-grid-92-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 8.40041446685791
+      }
+    ]
+  },
+  {
+    "step": 28,
+    "loss": 6.370140969753265,
+    "grad_norm": 14.421789169311523,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-33-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 2.420485734939575
+      },
+      {
+        "id": "train-grid-33-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 4.5536370277404785
+      },
+      {
+        "id": "train-grid-33-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 10.375452995300293
+      },
+      {
+        "id": "train-grid-33-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 8.130988121032715
+      }
+    ]
+  },
+  {
+    "step": 29,
+    "loss": 10.029097557067871,
+    "grad_norm": 46.919742584228516,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-10-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 6.187227249145508
+      },
+      {
+        "id": "train-grid-10-0-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 13.890400886535645
+      },
+      {
+        "id": "train-grid-10-1-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 7.978772163391113
+      },
+      {
+        "id": "train-grid-10-1-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 12.059989929199219
+      }
+    ]
+  },
+  {
+    "step": 30,
+    "loss": 12.284274578094482,
+    "grad_norm": 38.35780715942383,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-41-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 14.779415130615234
+      },
+      {
+        "id": "train-grid-41-0-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 13.591861724853516
+      },
+      {
+        "id": "train-grid-41-1-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 10.371275901794434
+      },
+      {
+        "id": "train-grid-41-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 10.394545555114746
+      }
+    ]
+  },
+  {
+    "step": 31,
+    "loss": 8.467951655387878,
+    "grad_norm": 17.507360458374023,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-44-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 4.7386393547058105
+      },
+      {
+        "id": "train-grid-44-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 5.17603874206543
+      },
+      {
+        "id": "train-grid-44-1-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 11.882196426391602
+      },
+      {
+        "id": "train-grid-44-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 12.074932098388672
+      }
+    ]
+  },
+  {
+    "step": 32,
+    "loss": 10.429787158966064,
+    "grad_norm": 81.37312316894531,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-80-0-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 9.38720417022705
+      },
+      {
+        "id": "train-grid-80-0-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 5.820344924926758
+      },
+      {
+        "id": "train-grid-80-1-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 14.213240623474121
+      },
+      {
+        "id": "train-grid-80-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 12.298358917236328
+      }
+    ]
+  },
+  {
+    "step": 33,
+    "loss": 7.1317819356918335,
+    "grad_norm": 59.58778762817383,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-24-0-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 8.152521133422852
+      },
+      {
+        "id": "train-grid-24-0-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 4.739824295043945
+      },
+      {
+        "id": "train-grid-24-1-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 8.095297813415527
+      },
+      {
+        "id": "train-grid-24-1-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 7.53948450088501
+      }
+    ]
+  },
+  {
+    "step": 34,
+    "loss": 10.663289308547974,
+    "grad_norm": 49.973388671875,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-45-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 11.830533981323242
+      },
+      {
+        "id": "train-grid-45-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 14.79578685760498
+      },
+      {
+        "id": "train-grid-45-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 7.708518028259277
+      },
+      {
+        "id": "train-grid-45-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 8.318318367004395
+      }
+    ]
+  },
+  {
+    "step": 35,
+    "loss": 12.427685737609863,
+    "grad_norm": 35.1962890625,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-46-0-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 13.84384536743164
+      },
+      {
+        "id": "train-grid-46-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 11.117280006408691
+      },
+      {
+        "id": "train-grid-46-1-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 14.948538780212402
+      },
+      {
+        "id": "train-grid-46-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 9.801078796386719
+      }
+    ]
+  },
+  {
+    "step": 36,
+    "loss": 7.093165636062622,
+    "grad_norm": 74.80799865722656,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-16-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 6.949282169342041
+      },
+      {
+        "id": "train-grid-16-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 5.239348888397217
+      },
+      {
+        "id": "train-grid-16-1-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 9.671431541442871
+      },
+      {
+        "id": "train-grid-16-1-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 6.512599945068359
+      }
+    ]
+  },
+  {
+    "step": 37,
+    "loss": 7.868019461631775,
+    "grad_norm": 48.19389724731445,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-25-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 2.510042190551758
+      },
+      {
+        "id": "train-grid-25-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 6.026828289031982
+      },
+      {
+        "id": "train-grid-25-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 10.06480884552002
+      },
+      {
+        "id": "train-grid-25-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 12.87039852142334
+      }
+    ]
+  },
+  {
+    "step": 38,
+    "loss": 3.4987796545028687,
+    "grad_norm": 70.76470184326172,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-20-0-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 3.6656737327575684
+      },
+      {
+        "id": "train-grid-20-0-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 5.535623550415039
+      },
+      {
+        "id": "train-grid-20-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 2.0663247108459473
+      },
+      {
+        "id": "train-grid-20-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 2.72749662399292
+      }
+    ]
+  },
+  {
+    "step": 39,
+    "loss": 13.64863133430481,
+    "grad_norm": 35.367950439453125,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-42-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 12.961159706115723
+      },
+      {
+        "id": "train-grid-42-0-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 15.176312446594238
+      },
+      {
+        "id": "train-grid-42-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 11.637131690979004
+      },
+      {
+        "id": "train-grid-42-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 14.819921493530273
+      }
+    ]
+  },
+  {
+    "step": 40,
+    "loss": 4.640556573867798,
+    "grad_norm": 23.882606506347656,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-62-0-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 6.989768028259277
+      },
+      {
+        "id": "train-grid-62-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 3.7206287384033203
+      },
+      {
+        "id": "train-grid-62-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 3.9249014854431152
+      },
+      {
+        "id": "train-grid-62-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 3.9269280433654785
+      }
+    ]
+  },
+  {
+    "step": 41,
+    "loss": 9.1836998462677,
+    "grad_norm": 25.41192054748535,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-21-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 8.177071571350098
+      },
+      {
+        "id": "train-grid-21-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 9.186066627502441
+      },
+      {
+        "id": "train-grid-21-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 9.609606742858887
+      },
+      {
+        "id": "train-grid-21-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 9.762054443359375
+      }
+    ]
+  },
+  {
+    "step": 42,
+    "loss": 11.10087513923645,
+    "grad_norm": 10.501501083374023,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-74-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.666041374206543
+      },
+      {
+        "id": "train-grid-74-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.660257339477539
+      },
+      {
+        "id": "train-grid-74-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 9.318087577819824
+      },
+      {
+        "id": "train-grid-74-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 9.759114265441895
+      }
+    ]
+  },
+  {
+    "step": 43,
+    "loss": 13.351067781448364,
+    "grad_norm": 41.10874557495117,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-118-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.90832805633545
+      },
+      {
+        "id": "train-grid-118-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 13.670897483825684
+      },
+      {
+        "id": "train-grid-118-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 13.311652183532715
+      },
+      {
+        "id": "train-grid-118-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 13.51339340209961
+      }
+    ]
+  },
+  {
+    "step": 44,
+    "loss": 0.9393174946308136,
+    "grad_norm": 23.950023651123047,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-00-0-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 1.2109129428863525
+      },
+      {
+        "id": "train-grid-00-0-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 1.0401296615600586
+      },
+      {
+        "id": "train-grid-00-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.5866425037384033
+      },
+      {
+        "id": "train-grid-00-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.9195848703384399
+      }
+    ]
+  },
+  {
+    "step": 45,
+    "loss": 2.7001661360263824,
+    "grad_norm": 58.25824737548828,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-56-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 4.4052276611328125
+      },
+      {
+        "id": "train-grid-56-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 3.218345880508423
+      },
+      {
+        "id": "train-grid-56-1-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 1.7773425579071045
+      },
+      {
+        "id": "train-grid-56-1-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 1.39974844455719
+      }
+    ]
+  },
+  {
+    "step": 46,
+    "loss": 6.720079749822617,
+    "grad_norm": 111.08084106445312,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-75-0-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 8.362574577331543
+      },
+      {
+        "id": "train-grid-75-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 10.261951446533203
+      },
+      {
+        "id": "train-grid-75-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 1.741263747215271
+      },
+      {
+        "id": "train-grid-75-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 6.514529228210449
+      }
+    ]
+  },
+  {
+    "step": 47,
+    "loss": 1.9572080671787262,
+    "grad_norm": 36.37013626098633,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-100-0-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.9687447547912598
+      },
+      {
+        "id": "train-grid-100-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 1.1467450857162476
+      },
+      {
+        "id": "train-grid-100-1-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 2.2535669803619385
+      },
+      {
+        "id": "train-grid-100-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 3.459775447845459
+      }
+    ]
+  },
+  {
+    "step": 48,
+    "loss": 3.58839875459671,
+    "grad_norm": 91.66157531738281,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-19-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 3.6175620555877686
+      },
+      {
+        "id": "train-grid-19-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 4.3791608810424805
+      },
+      {
+        "id": "train-grid-19-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 2.4525864124298096
+      },
+      {
+        "id": "train-grid-19-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 3.9042856693267822
+      }
+    ]
+  },
+  {
+    "step": 49,
+    "loss": 6.122038006782532,
+    "grad_norm": 116.0425796508789,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-71-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 6.979217529296875
+      },
+      {
+        "id": "train-grid-71-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 3.1583666801452637
+      },
+      {
+        "id": "train-grid-71-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 8.223228454589844
+      },
+      {
+        "id": "train-grid-71-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 6.1273393630981445
+      }
+    ]
+  },
+  {
+    "step": 50,
+    "loss": 1.3914462625980377,
+    "grad_norm": 31.604108810424805,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-108-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 1.9668322801589966
+      },
+      {
+        "id": "train-grid-108-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 1.8362417221069336
+      },
+      {
+        "id": "train-grid-108-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 0.8993741869926453
+      },
+      {
+        "id": "train-grid-108-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 0.8633368611335754
+      }
+    ]
+  },
+  {
+    "step": 51,
+    "loss": 10.018288493156433,
+    "grad_norm": 84.35523986816406,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-102-0-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 12.961451530456543
+      },
+      {
+        "id": "train-grid-102-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 4.81897497177124
+      },
+      {
+        "id": "train-grid-102-1-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 11.434243202209473
+      },
+      {
+        "id": "train-grid-102-1-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 10.858484268188477
+      }
+    ]
+  },
+  {
+    "step": 52,
+    "loss": 0.25300344079732895,
+    "grad_norm": 7.43263053894043,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-104-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.14041364192962646
+      },
+      {
+        "id": "train-grid-104-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.13535958528518677
+      },
+      {
+        "id": "train-grid-104-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.42353808879852295
+      },
+      {
+        "id": "train-grid-104-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.3127024471759796
+      }
+    ]
+  },
+  {
+    "step": 53,
+    "loss": 6.419100403785706,
+    "grad_norm": 112.32830047607422,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-67-0-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 8.81174373626709
+      },
+      {
+        "id": "train-grid-67-0-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 6.372615814208984
+      },
+      {
+        "id": "train-grid-67-1-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 4.279716968536377
+      },
+      {
+        "id": "train-grid-67-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 6.212325096130371
+      }
+    ]
+  },
+  {
+    "step": 54,
+    "loss": 1.2500688880681992,
+    "grad_norm": 37.783687591552734,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-72-0-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 1.937341332435608
+      },
+      {
+        "id": "train-grid-72-0-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 0.6761140823364258
+      },
+      {
+        "id": "train-grid-72-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 1.7307803630828857
+      },
+      {
+        "id": "train-grid-72-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.6560397744178772
+      }
+    ]
+  },
+  {
+    "step": 55,
+    "loss": 14.561994552612305,
+    "grad_norm": 48.11025619506836,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-82-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 14.813488960266113
+      },
+      {
+        "id": "train-grid-82-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 15.228684425354004
+      },
+      {
+        "id": "train-grid-82-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 13.599394798278809
+      },
+      {
+        "id": "train-grid-82-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 14.606410026550293
+      }
+    ]
+  },
+  {
+    "step": 56,
+    "loss": 1.7954471409320831,
+    "grad_norm": 47.11506652832031,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-36-0-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 1.7586979866027832
+      },
+      {
+        "id": "train-grid-36-0-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 3.224038600921631
+      },
+      {
+        "id": "train-grid-36-1-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.7530341148376465
+      },
+      {
+        "id": "train-grid-36-1-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 1.446017861366272
+      }
+    ]
+  },
+  {
+    "step": 57,
+    "loss": 7.271774590015411,
+    "grad_norm": 24.808353424072266,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-70-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 13.987859725952148
+      },
+      {
+        "id": "train-grid-70-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 12.865522384643555
+      },
+      {
+        "id": "train-grid-70-1-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 1.2164171934127808
+      },
+      {
+        "id": "train-grid-70-1-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 1.0172990560531616
+      }
+    ]
+  },
+  {
+    "step": 58,
+    "loss": 3.4688139855861664,
+    "grad_norm": 114.10480499267578,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-99-0-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 1.8596404790878296
+      },
+      {
+        "id": "train-grid-99-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 3.9138801097869873
+      },
+      {
+        "id": "train-grid-99-1-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 3.4201533794403076
+      },
+      {
+        "id": "train-grid-99-1-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 4.681581974029541
+      }
+    ]
+  },
+  {
+    "step": 59,
+    "loss": 7.5396086275577545,
+    "grad_norm": 38.929931640625,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-57-0-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 1.7710314989089966
+      },
+      {
+        "id": "train-grid-57-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 2.9237618446350098
+      },
+      {
+        "id": "train-grid-57-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 11.740049362182617
+      },
+      {
+        "id": "train-grid-57-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 13.723591804504395
+      }
+    ]
+  },
+  {
+    "step": 60,
+    "loss": 12.157168626785278,
+    "grad_norm": 31.82483673095703,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-86-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 13.070980072021484
+      },
+      {
+        "id": "train-grid-86-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.906172752380371
+      },
+      {
+        "id": "train-grid-86-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.020058631896973
+      },
+      {
+        "id": "train-grid-86-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 10.631463050842285
+      }
+    ]
+  },
+  {
+    "step": 61,
+    "loss": 11.375298023223877,
+    "grad_norm": 64.36702728271484,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-18-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 12.45072078704834
+      },
+      {
+        "id": "train-grid-18-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 12.724940299987793
+      },
+      {
+        "id": "train-grid-18-1-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 8.94542407989502
+      },
+      {
+        "id": "train-grid-18-1-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 11.380106925964355
+      }
+    ]
+  },
+  {
+    "step": 62,
+    "loss": 1.1133144944906235,
+    "grad_norm": 27.674274444580078,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-119-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 1.2626755237579346
+      },
+      {
+        "id": "train-grid-119-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.2894365191459656
+      },
+      {
+        "id": "train-grid-119-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 1.301940679550171
+      },
+      {
+        "id": "train-grid-119-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 1.5992052555084229
+      }
+    ]
+  },
+  {
+    "step": 63,
+    "loss": 8.264641165733337,
+    "grad_norm": 58.484413146972656,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-81-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 7.148697376251221
+      },
+      {
+        "id": "train-grid-81-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 9.002442359924316
+      },
+      {
+        "id": "train-grid-81-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 7.2963151931762695
+      },
+      {
+        "id": "train-grid-81-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 9.611109733581543
+      }
+    ]
+  },
+  {
+    "step": 64,
+    "loss": 8.000087261199951,
+    "grad_norm": 87.49087524414062,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-61-0-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 10.33521556854248
+      },
+      {
+        "id": "train-grid-61-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 4.16829776763916
+      },
+      {
+        "id": "train-grid-61-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 11.896406173706055
+      },
+      {
+        "id": "train-grid-61-1-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 5.600429534912109
+      }
+    ]
+  },
+  {
+    "step": 65,
+    "loss": 3.1949471831321716,
+    "grad_norm": 74.9787826538086,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-111-0-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 4.917474746704102
+      },
+      {
+        "id": "train-grid-111-0-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 4.595774173736572
+      },
+      {
+        "id": "train-grid-111-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 1.3564746379852295
+      },
+      {
+        "id": "train-grid-111-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 1.9100651741027832
+      }
+    ]
+  },
+  {
+    "step": 66,
+    "loss": 13.683653593063354,
+    "grad_norm": 71.87667846679688,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-29-0-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 15.226530075073242
+      },
+      {
+        "id": "train-grid-29-0-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 9.635420799255371
+      },
+      {
+        "id": "train-grid-29-1-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 15.73957347869873
+      },
+      {
+        "id": "train-grid-29-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 14.133090019226074
+      }
+    ]
+  },
+  {
+    "step": 67,
+    "loss": 1.2606263011693954,
+    "grad_norm": 55.192317962646484,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-107-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 1.7131435871124268
+      },
+      {
+        "id": "train-grid-107-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 1.8028405904769897
+      },
+      {
+        "id": "train-grid-107-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.5827833414077759
+      },
+      {
+        "id": "train-grid-107-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.9437376856803894
+      }
+    ]
+  },
+  {
+    "step": 68,
+    "loss": 9.616268038749695,
+    "grad_norm": 54.945133209228516,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-02-0-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 2.572624683380127
+      },
+      {
+        "id": "train-grid-02-0-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 12.031076431274414
+      },
+      {
+        "id": "train-grid-02-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 10.548026084899902
+      },
+      {
+        "id": "train-grid-02-1-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 13.313344955444336
+      }
+    ]
+  },
+  {
+    "step": 69,
+    "loss": 1.3092211009934545,
+    "grad_norm": 35.789634704589844,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-91-0-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.023498769849538803
+      },
+      {
+        "id": "train-grid-91-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.042954735457897186
+      },
+      {
+        "id": "train-grid-91-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 2.881509304046631
+      },
+      {
+        "id": "train-grid-91-1-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 2.288921594619751
+      }
+    ]
+  },
+  {
+    "step": 70,
+    "loss": 0.8198332861065865,
+    "grad_norm": 28.955902099609375,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-116-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.19489863514900208
+      },
+      {
+        "id": "train-grid-116-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.3146936893463135
+      },
+      {
+        "id": "train-grid-116-1-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 1.0626790523529053
+      },
+      {
+        "id": "train-grid-116-1-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 1.707061767578125
+      }
+    ]
+  },
+  {
+    "step": 71,
+    "loss": 6.6030415296554565,
+    "grad_norm": 96.61579895019531,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-98-0-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 7.495684623718262
+      },
+      {
+        "id": "train-grid-98-0-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 7.473752498626709
+      },
+      {
+        "id": "train-grid-98-1-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 5.458292007446289
+      },
+      {
+        "id": "train-grid-98-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 5.984436988830566
+      }
+    ]
+  },
+  {
+    "step": 72,
+    "loss": 12.49456238746643,
+    "grad_norm": 70.84210205078125,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-30-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 17.176069259643555
+      },
+      {
+        "id": "train-grid-30-0-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 13.502918243408203
+      },
+      {
+        "id": "train-grid-30-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 15.042049407958984
+      },
+      {
+        "id": "train-grid-30-1-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 4.2572126388549805
+      }
+    ]
+  },
+  {
+    "step": 73,
+    "loss": 13.179403066635132,
+    "grad_norm": 49.02216339111328,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-85-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 14.268228530883789
+      },
+      {
+        "id": "train-grid-85-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 12.36331558227539
+      },
+      {
+        "id": "train-grid-85-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 13.270308494567871
+      },
+      {
+        "id": "train-grid-85-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 12.815759658813477
+      }
+    ]
+  },
+  {
+    "step": 74,
+    "loss": 2.6287756934762,
+    "grad_norm": 59.4371223449707,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-88-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 6.945644378662109
+      },
+      {
+        "id": "train-grid-88-0-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 2.064544439315796
+      },
+      {
+        "id": "train-grid-88-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 1.0131524801254272
+      },
+      {
+        "id": "train-grid-88-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.4917614758014679
+      }
+    ]
+  },
+  {
+    "step": 75,
+    "loss": 5.968188941478729,
+    "grad_norm": 87.51001739501953,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-54-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 9.92265510559082
+      },
+      {
+        "id": "train-grid-54-0-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 3.5311222076416016
+      },
+      {
+        "id": "train-grid-54-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 8.960829734802246
+      },
+      {
+        "id": "train-grid-54-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 1.458148717880249
+      }
+    ]
+  },
+  {
+    "step": 76,
+    "loss": 0.10521987685933709,
+    "grad_norm": 5.07448673248291,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-87-0-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 0.06857933104038239
+      },
+      {
+        "id": "train-grid-87-0-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 0.018296772614121437
+      },
+      {
+        "id": "train-grid-87-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.26883235573768616
+      },
+      {
+        "id": "train-grid-87-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.06517104804515839
+      }
+    ]
+  },
+  {
+    "step": 77,
+    "loss": 0.711781233549118,
+    "grad_norm": 28.109859466552734,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-60-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.44583091139793396
+      },
+      {
+        "id": "train-grid-60-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.9119204878807068
+      },
+      {
+        "id": "train-grid-60-1-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 0.4183574616909027
+      },
+      {
+        "id": "train-grid-60-1-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 1.0710160732269287
+      }
+    ]
+  },
+  {
+    "step": 78,
+    "loss": 1.8589633703231812,
+    "grad_norm": 65.55687713623047,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-32-0-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 5.429030418395996
+      },
+      {
+        "id": "train-grid-32-0-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 1.301092267036438
+      },
+      {
+        "id": "train-grid-32-1-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.4860210716724396
+      },
+      {
+        "id": "train-grid-32-1-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.21970972418785095
+      }
+    ]
+  },
+  {
+    "step": 79,
+    "loss": 7.189923912286758,
+    "grad_norm": 71.01041412353516,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-114-0-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 2.798201560974121
+      },
+      {
+        "id": "train-grid-114-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 13.0167236328125
+      },
+      {
+        "id": "train-grid-114-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 1.0274931192398071
+      },
+      {
+        "id": "train-grid-114-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 11.917277336120605
+      }
+    ]
+  },
+  {
+    "step": 80,
+    "loss": 0.10032346472144127,
+    "grad_norm": 8.970717430114746,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-39-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.1616281419992447
+      },
+      {
+        "id": "train-grid-39-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.032935820519924164
+      },
+      {
+        "id": "train-grid-39-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 0.10486530512571335
+      },
+      {
+        "id": "train-grid-39-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 0.10186459124088287
+      }
+    ]
+  },
+  {
+    "step": 81,
+    "loss": 1.4491496980190277,
+    "grad_norm": 62.192230224609375,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-28-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.7051345109939575
+      },
+      {
+        "id": "train-grid-28-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 1.3653817176818848
+      },
+      {
+        "id": "train-grid-28-1-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 1.5533154010772705
+      },
+      {
+        "id": "train-grid-28-1-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 2.172767162322998
+      }
+    ]
+  },
+  {
+    "step": 82,
+    "loss": 12.171101093292236,
+    "grad_norm": 69.59956359863281,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-113-0-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 12.18838119506836
+      },
+      {
+        "id": "train-grid-113-0-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 12.924056053161621
+      },
+      {
+        "id": "train-grid-113-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 10.994766235351562
+      },
+      {
+        "id": "train-grid-113-1-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 12.577200889587402
+      }
+    ]
+  },
+  {
+    "step": 83,
+    "loss": 9.259703755378723,
+    "grad_norm": 127.69080352783203,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-34-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 4.492633819580078
+      },
+      {
+        "id": "train-grid-34-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 15.870708465576172
+      },
+      {
+        "id": "train-grid-34-1-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 4.915368556976318
+      },
+      {
+        "id": "train-grid-34-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 11.760104179382324
+      }
+    ]
+  },
+  {
+    "step": 84,
+    "loss": 7.767293334007263,
+    "grad_norm": 77.31804656982422,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-26-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 6.280030727386475
+      },
+      {
+        "id": "train-grid-26-0-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 11.2517728805542
+      },
+      {
+        "id": "train-grid-26-1-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 3.128964424133301
+      },
+      {
+        "id": "train-grid-26-1-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 10.408405303955078
+      }
+    ]
+  },
+  {
+    "step": 85,
+    "loss": 3.057235151529312,
+    "grad_norm": 89.35653686523438,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-22-0-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 4.597031593322754
+      },
+      {
+        "id": "train-grid-22-0-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 1.6464369297027588
+      },
+      {
+        "id": "train-grid-22-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 4.690576553344727
+      },
+      {
+        "id": "train-grid-22-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 1.2948955297470093
+      }
+    ]
+  },
+  {
+    "step": 86,
+    "loss": 0.2934210076928139,
+    "grad_norm": 12.0256986618042,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-31-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.2799158990383148
+      },
+      {
+        "id": "train-grid-31-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.3768202066421509
+      },
+      {
+        "id": "train-grid-31-1-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 0.2563003599643707
+      },
+      {
+        "id": "train-grid-31-1-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 0.26064756512641907
+      }
+    ]
+  },
+  {
+    "step": 87,
+    "loss": 5.781805753707886,
+    "grad_norm": 107.36104583740234,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-68-0-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 1.9496723413467407
+      },
+      {
+        "id": "train-grid-68-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 14.162017822265625
+      },
+      {
+        "id": "train-grid-68-1-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.14042365550994873
+      },
+      {
+        "id": "train-grid-68-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 6.8751091957092285
+      }
+    ]
+  },
+  {
+    "step": 88,
+    "loss": 6.470782093703747,
+    "grad_norm": 140.46043395996094,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-14-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 8.490832328796387
+      },
+      {
+        "id": "train-grid-14-0-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 0.3058921992778778
+      },
+      {
+        "id": "train-grid-14-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.545649528503418
+      },
+      {
+        "id": "train-grid-14-1-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 4.540754318237305
+      }
+    ]
+  },
+  {
+    "step": 89,
+    "loss": 0.33263837825506926,
+    "grad_norm": 25.72495460510254,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-23-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.49995535612106323
+      },
+      {
+        "id": "train-grid-23-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.03235230967402458
+      },
+      {
+        "id": "train-grid-23-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.47842058539390564
+      },
+      {
+        "id": "train-grid-23-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.31982526183128357
+      }
+    ]
+  },
+  {
+    "step": 90,
+    "loss": 8.794758021831512,
+    "grad_norm": 115.18251037597656,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-09-0-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 3.4022433757781982
+      },
+      {
+        "id": "train-grid-09-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 15.69169807434082
+      },
+      {
+        "id": "train-grid-09-1-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 6.183128356933594
+      },
+      {
+        "id": "train-grid-09-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 9.901962280273438
+      }
+    ]
+  },
+  {
+    "step": 91,
+    "loss": 9.544134855270386,
+    "grad_norm": 83.43134307861328,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-01-0-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 6.997810363769531
+      },
+      {
+        "id": "train-grid-01-0-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 9.907768249511719
+      },
+      {
+        "id": "train-grid-01-1-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 9.912374496459961
+      },
+      {
+        "id": "train-grid-01-1-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 11.358586311340332
+      }
+    ]
+  },
+  {
+    "step": 92,
+    "loss": 0.25043320044642314,
+    "grad_norm": 26.155290603637695,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-95-0-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 0.001578257535584271
+      },
+      {
+        "id": "train-grid-95-0-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 0.0009530080715194345
+      },
+      {
+        "id": "train-grid-95-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.382548987865448
+      },
+      {
+        "id": "train-grid-95-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.6166525483131409
+      }
+    ]
+  },
+  {
+    "step": 93,
+    "loss": 0.3576737014227547,
+    "grad_norm": 25.569169998168945,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-79-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.08529611676931381
+      },
+      {
+        "id": "train-grid-79-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.002084369072690606
+      },
+      {
+        "id": "train-grid-79-1-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 1.0370863676071167
+      },
+      {
+        "id": "train-grid-79-1-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 0.3062279522418976
+      }
+    ]
+  },
+  {
+    "step": 94,
+    "loss": 9.524812459945679,
+    "grad_norm": 119.92537689208984,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-77-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 7.810129165649414
+      },
+      {
+        "id": "train-grid-77-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 8.865663528442383
+      },
+      {
+        "id": "train-grid-77-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 11.09745979309082
+      },
+      {
+        "id": "train-grid-77-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 10.325997352600098
+      }
+    ]
+  },
+  {
+    "step": 95,
+    "loss": 12.190548419952393,
+    "grad_norm": 52.83354187011719,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-89-0-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 17.119043350219727
+      },
+      {
+        "id": "train-grid-89-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 12.921721458435059
+      },
+      {
+        "id": "train-grid-89-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 7.667316436767578
+      },
+      {
+        "id": "train-grid-89-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 11.054112434387207
+      }
+    ]
+  },
+  {
+    "step": 96,
+    "loss": 0.05921392096206546,
+    "grad_norm": 5.0520172119140625,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-43-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.0108614731580019
+      },
+      {
+        "id": "train-grid-43-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.06698446720838547
+      },
+      {
+        "id": "train-grid-43-1-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 0.012659911066293716
+      },
+      {
+        "id": "train-grid-43-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 0.14634983241558075
+      }
+    ]
+  },
+  {
+    "step": 97,
+    "loss": 1.1339770015329123,
+    "grad_norm": 5.720377445220947,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-51-0-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 2.1386489868164062
+      },
+      {
+        "id": "train-grid-51-0-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 2.0939533710479736
+      },
+      {
+        "id": "train-grid-51-1-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 0.10892926901578903
+      },
+      {
+        "id": "train-grid-51-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 0.1943763792514801
+      }
+    ]
+  },
+  {
+    "step": 98,
+    "loss": 1.690405443776399,
+    "grad_norm": 122.52725219726562,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-12-0-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.4458514451980591
+      },
+      {
+        "id": "train-grid-12-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 5.16876220703125
+      },
+      {
+        "id": "train-grid-12-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 0.020300807431340218
+      },
+      {
+        "id": "train-grid-12-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 1.1267073154449463
+      }
+    ]
+  },
+  {
+    "step": 99,
+    "loss": 0.6077955141663551,
+    "grad_norm": 58.864349365234375,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-40-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 1.8256067037582397
+      },
+      {
+        "id": "train-grid-40-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.023026403039693832
+      },
+      {
+        "id": "train-grid-40-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.5316008925437927
+      },
+      {
+        "id": "train-grid-40-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.05094805732369423
+      }
+    ]
+  },
+  {
+    "step": 100,
+    "loss": 0.44113301881588995,
+    "grad_norm": 34.80042266845703,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-63-0-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 1.1489686965942383
+      },
+      {
+        "id": "train-grid-63-0-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 0.5685182809829712
+      },
+      {
+        "id": "train-grid-63-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.035600051283836365
+      },
+      {
+        "id": "train-grid-63-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.01144504640251398
+      }
+    ]
+  },
+  {
+    "step": 101,
+    "loss": 0.5802266845712438,
+    "grad_norm": 44.646427154541016,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-48-0-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 0.22038061916828156
+      },
+      {
+        "id": "train-grid-48-0-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 0.006834948901087046
+      },
+      {
+        "id": "train-grid-48-1-route",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 1.4695606231689453
+      },
+      {
+        "id": "train-grid-48-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 0.6241305470466614
+      }
+    ]
+  },
+  {
+    "step": 102,
+    "loss": 8.984882235527039,
+    "grad_norm": 94.18089294433594,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-13-0-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 10.923194885253906
+      },
+      {
+        "id": "train-grid-13-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 9.109641075134277
+      },
+      {
+        "id": "train-grid-13-1-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 9.389191627502441
+      },
+      {
+        "id": "train-grid-13-1-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 6.517501354217529
+      }
+    ]
+  },
+  {
+    "step": 103,
+    "loss": 7.144126385450363,
+    "grad_norm": 166.2541046142578,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-97-0-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 7.647019863128662
+      },
+      {
+        "id": "train-grid-97-0-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 16.049381256103516
+      },
+      {
+        "id": "train-grid-97-1-route",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 0.6396340131759644
+      },
+      {
+        "id": "train-grid-97-1-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 4.2404704093933105
+      }
+    ]
+  },
+  {
+    "step": 104,
+    "loss": 12.020046301186085,
+    "grad_norm": 19.030595779418945,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-94-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 16.371206283569336
+      },
+      {
+        "id": "train-grid-94-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 16.343996047973633
+      },
+      {
+        "id": "train-grid-94-1-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 14.937481880187988
+      },
+      {
+        "id": "train-grid-94-1-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 0.42750099301338196
+      }
+    ]
+  },
+  {
+    "step": 105,
+    "loss": 0.4849020913243294,
+    "grad_norm": 0.3521287143230438,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-47-0-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 0.456323504447937
+      },
+      {
+        "id": "train-grid-47-0-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 0.4667450487613678
+      },
+      {
+        "id": "train-grid-47-1-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 0.508629322052002
+      },
+      {
+        "id": "train-grid-47-1-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 0.5079104900360107
+      }
+    ]
+  },
+  {
+    "step": 106,
+    "loss": 0.27194752846844494,
+    "grad_norm": 26.422121047973633,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-35-0-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 0.0075404467061161995
+      },
+      {
+        "id": "train-grid-35-0-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 0.5092013478279114
+      },
+      {
+        "id": "train-grid-35-1-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 0.31562739610671997
+      },
+      {
+        "id": "train-grid-35-1-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 0.2554209232330322
+      }
+    ]
+  },
+  {
+    "step": 107,
+    "loss": 0.500223229668336,
+    "grad_norm": 27.90692710876465,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-76-0-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 0.08451788872480392
+      },
+      {
+        "id": "train-grid-76-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 1.8554552793502808
+      },
+      {
+        "id": "train-grid-76-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.0017695390852168202
+      },
+      {
+        "id": "train-grid-76-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.05915021151304245
+      }
+    ]
+  },
+  {
+    "step": 108,
+    "loss": 13.130538702011108,
+    "grad_norm": 33.425594329833984,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-49-0-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 14.899650573730469
+      },
+      {
+        "id": "train-grid-49-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 9.620821952819824
+      },
+      {
+        "id": "train-grid-49-1-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 16.519866943359375
+      },
+      {
+        "id": "train-grid-49-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 11.481815338134766
+      }
+    ]
+  },
+  {
+    "step": 109,
+    "loss": 0.2711454536765814,
+    "grad_norm": 17.941381454467773,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-55-0-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 0.33765435218811035
+      },
+      {
+        "id": "train-grid-55-0-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 0.34104448556900024
+      },
+      {
+        "id": "train-grid-55-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.283556193113327
+      },
+      {
+        "id": "train-grid-55-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.12232678383588791
+      }
+    ]
+  },
+  {
+    "step": 110,
+    "loss": 1.4010210237465799,
+    "grad_norm": 187.28831481933594,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-106-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.0021294206380844116
+      },
+      {
+        "id": "train-grid-106-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 3.6247596740722656
+      },
+      {
+        "id": "train-grid-106-1-route",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 0.008303618058562279
+      },
+      {
+        "id": "train-grid-106-1-route-rev",
+        "response_ids": [
+          24
+        ],
+        "eos": true,
+        "text": "9",
+        "mean_token_kl": 1.9688913822174072
+      }
+    ]
+  },
+  {
+    "step": 111,
+    "loss": 7.64881694316864,
+    "grad_norm": 197.50949096679688,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-73-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 2.1243085861206055
+      },
+      {
+        "id": "train-grid-73-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 13.444425582885742
+      },
+      {
+        "id": "train-grid-73-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 8.532624244689941
+      },
+      {
+        "id": "train-grid-73-1-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 6.4939093589782715
+      }
+    ]
+  },
+  {
+    "step": 112,
+    "loss": 0.00348698881788323,
+    "grad_norm": 0.573437511920929,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-83-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.00012283535033930093
+      },
+      {
+        "id": "train-grid-83-0-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.01350479107350111
+      },
+      {
+        "id": "train-grid-83-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 2.7291359856462805e-06
+      },
+      {
+        "id": "train-grid-83-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.00031759971170686185
+      }
+    ]
+  },
+  {
+    "step": 113,
+    "loss": 0.012063075802871026,
+    "grad_norm": 1.984637975692749,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-11-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.0010848453966900706
+      },
+      {
+        "id": "train-grid-11-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.019537679851055145
+      },
+      {
+        "id": "train-grid-11-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.00017761456547304988
+      },
+      {
+        "id": "train-grid-11-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 0.02745216339826584
+      }
+    ]
+  },
+  {
+    "step": 114,
+    "loss": 4.202132585218351,
+    "grad_norm": 108.93693542480469,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-06-0-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 14.079204559326172
+      },
+      {
+        "id": "train-grid-06-0-route-rev",
+        "response_ids": [
+          16
+        ],
+        "eos": true,
+        "text": "1",
+        "mean_token_kl": 0.00015402695862576365
+      },
+      {
+        "id": "train-grid-06-1-route",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 2.7288620471954346
+      },
+      {
+        "id": "train-grid-06-1-route-rev",
+        "response_ids": [
+          23
+        ],
+        "eos": true,
+        "text": "8",
+        "mean_token_kl": 0.0003097073931712657
+      }
+    ]
+  },
+  {
+    "step": 115,
+    "loss": 3.3853669315576553,
+    "grad_norm": 331.5010986328125,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-08-0-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 4.484340190887451
+      },
+      {
+        "id": "train-grid-08-0-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.9332273602485657
+      },
+      {
+        "id": "train-grid-08-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 3.5594160556793213
+      },
+      {
+        "id": "train-grid-08-1-route-rev",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 4.564484119415283
+      }
+    ]
+  },
+  {
+    "step": 116,
+    "loss": 0.0020054004207850085,
+    "grad_norm": 0.3308154046535492,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-115-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 4.0322007407667115e-05
+      },
+      {
+        "id": "train-grid-115-0-route-rev",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.0001713518431643024
+      },
+      {
+        "id": "train-grid-115-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 9.708214201964438e-05
+      },
+      {
+        "id": "train-grid-115-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.00771284569054842
+      }
+    ]
+  },
+  {
+    "step": 117,
+    "loss": 3.2342852319707163,
+    "grad_norm": 147.77410888671875,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-65-0-route",
+        "response_ids": [
+          18
+        ],
+        "eos": true,
+        "text": "3",
+        "mean_token_kl": 0.31894996762275696
+      },
+      {
+        "id": "train-grid-65-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 10.639857292175293
+      },
+      {
+        "id": "train-grid-65-1-route",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 0.0010765355546027422
+      },
+      {
+        "id": "train-grid-65-1-route-rev",
+        "response_ids": [
+          20
+        ],
+        "eos": true,
+        "text": "5",
+        "mean_token_kl": 1.9772571325302124
+      }
+    ]
+  },
+  {
+    "step": 118,
+    "loss": 8.637966914568096,
+    "grad_norm": 166.01255798339844,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-66-0-route",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 0.016013318672776222
+      },
+      {
+        "id": "train-grid-66-0-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 13.419222831726074
+      },
+      {
+        "id": "train-grid-66-1-route",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 5.343530654907227
+      },
+      {
+        "id": "train-grid-66-1-route-rev",
+        "response_ids": [
+          21
+        ],
+        "eos": true,
+        "text": "6",
+        "mean_token_kl": 15.773100852966309
+      }
+    ]
+  },
+  {
+    "step": 119,
+    "loss": 7.087255910038948,
+    "grad_norm": 213.48770141601562,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-96-0-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 16.854291915893555
+      },
+      {
+        "id": "train-grid-96-0-route-rev",
+        "response_ids": [
+          17
+        ],
+        "eos": true,
+        "text": "2",
+        "mean_token_kl": 1.9810019731521606
+      },
+      {
+        "id": "train-grid-96-1-route",
+        "response_ids": [
+          19
+        ],
+        "eos": true,
+        "text": "4",
+        "mean_token_kl": 9.062679290771484
+      },
+      {
+        "id": "train-grid-96-1-route-rev",
+        "response_ids": [
+          22
+        ],
+        "eos": true,
+        "text": "7",
+        "mean_token_kl": 0.45105046033859253
+      }
+    ]
+  },
+  {
+    "step": 120,
+    "loss": 14.442030906677246,
+    "grad_norm": 506.02374267578125,
+    "tokens": 4,
+    "rollouts": [
+      {
+        "id": "train-grid-109-0-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 17.86570930480957
+      },
+      {
+        "id": "train-grid-109-0-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 10.849197387695312
+      },
+      {
+        "id": "train-grid-109-1-route",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 13.478525161743164
+      },
+      {
+        "id": "train-grid-109-1-route-rev",
+        "response_ids": [
+          15
+        ],
+        "eos": true,
+        "text": "0",
+        "mean_token_kl": 15.574691772460938
+      }
+    ]
+  }
+]

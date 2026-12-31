@@ -1,0 +1,6 @@
+﻿arm,focus,both,unstable,orig_correct,orig_rgb_A,orig_gray_A,orig_format,swap_correct,swap_rgb_A,swap_gray_A,swap_format
+base,0,83,11,93,93,124,26,84,100,124,0
+step32,1,83,11,93,93,69,28,84,100,124,0
+step128,1,84,12,93,91,0,29,87,97,124,1
+step256,1,84,12,93,91,0,35,87,97,124,2
+step512,7,84,32,106,48,0,123,94,78,124,90

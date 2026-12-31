@@ -1,0 +1,9 @@
+{
+  "weights": {
+    "forward": "36ed8e2f1445b1a049a2d9e473bde8587a054ab99f3a79ee03be1e063aa911c9",
+    "mixed": "d8d160a446eeb01e50da38a89e8a39d189ccfd13273b541e025c5905f8ac47a2"
+  },
+  "dev_sha256": "4008972d1d2cd7dc285bbbd889dbf584b47cd510b359fc70a68c8fbb5347de7c",
+  "script_sha256": "7da5bea24f7355e1b359bbf62c5503c42bac2652e760f994320b1a44e6c8650d",
+  "seconds": 182.08994549999989
+}

@@ -1,0 +1,25 @@
+{
+  "task": "grid",
+  "n": 960,
+  "limit": 6,
+  "batch": 8,
+  "greedy": true,
+  "source": "1d9939711a9e3acaf5b98402557100c83ba01aeae31dfe44a814dbf89800aab7",
+  "script": "952b9e86f2a21ef5f24d463468ac22ea2cf08613f8c5ac42931c8f8409fde857",
+  "predict": "7a7cb8f3967efa1bfbc05d6217fd58724f7e07e25a8d8478091fc6cdb6d0aa85",
+  "model": "Qwen3-VL-2B-Instruct",
+  "weights": {
+    "base": "base",
+    "original-913": "1d5048b0f6b19c06fba7ffa73b302dfff37bf578aa8cd09377af874cefc49567",
+    "original-916": "08987f50111c6e9463db62c04461a05d2954970fca111e47279eaf1e2f7fc735",
+    "original-917": "2b724177a2419700d8708b2a000ec9eddcd6f53088b4c1d6ba010570f9eb14bc",
+    "mixed-913": "4f28c8e33ccd39091a57e69ababa9d101a539ba14af76bcef8d59166bfa7a6ad",
+    "mixed-916": "18a3e20b3e6ec19cf5b155318aa6dfa215a19d7ad60685ec3a1046145b998dfe",
+    "mixed-917": "89367b3f32c84aa3f25d4c61183905d789fd40f754268a873dfb5285f7d05432",
+    "dual-913": "9144f18ee7d4c14c8da13734d4391f3e2a8503422127b212ab2d9c0aadc5cc67",
+    "dual-916": "80754c5978d9dba637cead02497010f6eab1e248cee90e163c3f98caadc4ad34",
+    "dual-917": "7da50fd4eacdc9f330601c7f49d30e04b855abfdf0c30866afec7f30ae7d755f"
+  },
+  "torch": "2.14.1+cu126",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

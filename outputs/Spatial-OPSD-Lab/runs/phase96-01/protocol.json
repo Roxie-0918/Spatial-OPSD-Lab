@@ -1,0 +1,35 @@
+{
+  "models": [
+    "base",
+    "original-913",
+    "dual-913",
+    "original-916",
+    "dual-916",
+    "original-917",
+    "dual-917"
+  ],
+  "views": [
+    "original",
+    "target",
+    "row",
+    "column",
+    "opposite"
+  ],
+  "batch": 10,
+  "limit": 6,
+  "primary": "dual row-follow H minus V on upper-right and lower-left; average seeds within board, stratify by target",
+  "bootstrap": 5000,
+  "seed": 9612,
+  "panels": {
+    "confirm": "40898a8555b91462b5907821792c87fb16e3bc515309232e17dba7bb70a15a00",
+    "dev": "c3f7b6515a9cb29cf4b6f238117de9090df402d0afe1565c7726d603cbe3933a",
+    "test": "c39d4f8007c2c8e8e325d9707c850eda02a268703057d8d735d8cb15135ca348"
+  },
+  "code": {
+    "phase96_eval.py": "14ecd859d2dabb699968ca0705c6a1fea3633fc8fb91027a1346ccd5ff95c4d0",
+    "phase95_data.py": "52f5a01080e6c7f3d94a3c63bfdd07038f49c64827815c4487d4f5b20680475c",
+    "phase94_grids.py": "79f4f737001e1830db4392dd9e9d553bcdc5c1d50b0c63119c71747f30b9c20d",
+    "phase9_infer.py": "7a7cb8f3967efa1bfbc05d6217fd58724f7e07e25a8d8478091fc6cdb6d0aa85",
+    "train_opsd_smoke.py": "b04962d2f9f94ebd86a6f2071ecbb57682b0aac5ff008c3e14c80a6446f855de"
+  }
+}

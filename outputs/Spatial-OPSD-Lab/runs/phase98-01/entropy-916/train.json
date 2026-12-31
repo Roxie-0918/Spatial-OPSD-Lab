@@ -1,0 +1,11 @@
+{
+  "key": "entropy-916",
+  "protocol": "43676852e6f0aee68beb68ef831bf1f16f2f678604a27c675baaf98bcb6d301b",
+  "initial": "bb505de2e01fe7e0ce459dac71493f2f10c4dc03bcae8657066622aba2499853",
+  "weights": "e5d3d4ba25adc18d2467136a341208d365d305c715176e92e98edf84c0c8f24a",
+  "steps": "191d5af954f89d11fedbbeca519151519bf893d683a3cb8cf03cc60577ec4ebe",
+  "drift": 0.0,
+  "adapter": "f99d05533c6cfa779e5444e659f205a53fb318f44d6748b4f2603df8feaf1b31",
+  "seconds": 14.5470000000023,
+  "peak": 4.460518836975098
+}

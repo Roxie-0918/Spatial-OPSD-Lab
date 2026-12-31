@@ -1,0 +1,4036 @@
+[
+  {
+    "update": 1,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636083483695984
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15615877509117126
+      }
+    ]
+  },
+  {
+    "update": 2,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12502795457839966
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15631844103336334
+      }
+    ]
+  },
+  {
+    "update": 3,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.1563606858253479
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15631352365016937
+      }
+    ]
+  },
+  {
+    "update": 4,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636058151721954
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.1563134640455246
+      }
+    ]
+  },
+  {
+    "update": 5,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636049211025238
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15631334483623505
+      }
+    ]
+  },
+  {
+    "update": 6,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636058151721954
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15631358325481415
+      }
+    ]
+  },
+  {
+    "update": 7,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636053681373596
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15615789592266083
+      }
+    ]
+  },
+  {
+    "update": 8,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636061131954193
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15615880489349365
+      }
+    ]
+  },
+  {
+    "update": 9,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636046230793
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15631361305713654
+      }
+    ]
+  },
+  {
+    "update": 10,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464804947376251
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15631350874900818
+      }
+    ]
+  },
+  {
+    "update": 11,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15603534877300262
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.1561587154865265
+      }
+    ]
+  },
+  {
+    "update": 12,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636061131954193
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15631332993507385
+      }
+    ]
+  },
+  {
+    "update": 13,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636074542999268
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15615861117839813
+      }
+    ]
+  },
+  {
+    "update": 14,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.1563606560230255
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15615855157375336
+      }
+    ]
+  },
+  {
+    "update": 15,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12502752244472504
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.1561586558818817
+      }
+    ]
+  },
+  {
+    "update": 16,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636079013347626
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15615856647491455
+      }
+    ]
+  },
+  {
+    "update": 17,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464636564254761
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15615853667259216
+      }
+    ]
+  },
+  {
+    "update": 18,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636061131954193
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12388049811124802
+      }
+    ]
+  },
+  {
+    "update": 19,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636111795902252
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.1238807812333107
+      }
+    ]
+  },
+  {
+    "update": 20,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636111795902252
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15615849196910858
+      }
+    ]
+  },
+  {
+    "update": 21,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15603534877300262
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12388045340776443
+      }
+    ]
+  },
+  {
+    "update": 22,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15635894238948822
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12388201057910919
+      }
+    ]
+  },
+  {
+    "update": 23,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636074542999268
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.1563185304403305
+      }
+    ]
+  },
+  {
+    "update": 24,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464796006679535
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12388177961111069
+      }
+    ]
+  },
+  {
+    "update": 25,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636062622070312
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12388145178556442
+      }
+    ]
+  },
+  {
+    "update": 26,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15636087954044342
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15631839632987976
+      }
+    ]
+  },
+  {
+    "update": 27,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.1563609540462494
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15616388618946075
+      }
+    ]
+  },
+  {
+    "update": 28,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15635910630226135
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15616394579410553
+      }
+    ]
+  },
+  {
+    "update": 29,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.1246466189622879
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12388689070940018
+      }
+    ]
+  },
+  {
+    "update": 30,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.1563584953546524
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.1561637967824936
+      }
+    ]
+  },
+  {
+    "update": 31,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.1250273585319519
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15631958842277527
+      }
+    ]
+  },
+  {
+    "update": 32,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12502698600292206
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15631899237632751
+      }
+    ]
+  },
+  {
+    "update": 33,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15635930001735687
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.1563195437192917
+      }
+    ]
+  },
+  {
+    "update": 34,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15635928511619568
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15616470575332642
+      }
+    ]
+  },
+  {
+    "update": 35,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464667856693268
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15616454184055328
+      }
+    ]
+  },
+  {
+    "update": 36,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12502716481685638
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.123887799680233
+      }
+    ]
+  },
+  {
+    "update": 37,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464577704668045
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12388765811920166
+      }
+    ]
+  },
+  {
+    "update": 38,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464587390422821
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12388888746500015
+      }
+    ]
+  },
+  {
+    "update": 39,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12502709031105042
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.1238877922296524
+      }
+    ]
+  },
+  {
+    "update": 40,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12502717971801758
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12388858199119568
+      }
+    ]
+  },
+  {
+    "update": 41,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464586645364761
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.15632754564285278
+      }
+    ]
+  },
+  {
+    "update": 42,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464569509029388
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12389712780714035
+      }
+    ]
+  },
+  {
+    "update": 43,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464602291584015
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12389711290597916
+      }
+    ]
+  },
+  {
+    "update": 44,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464594841003418
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12389674037694931
+      }
+    ]
+  },
+  {
+    "update": 45,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.15635833144187927
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12389685958623886
+      }
+    ]
+  },
+  {
+    "update": 46,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.1250278204679489
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09498032182455063
+      }
+    ]
+  },
+  {
+    "update": 47,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464644759893417
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12389858067035675
+      }
+    ]
+  },
+  {
+    "update": 48,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464621663093567
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12374408543109894
+      }
+    ]
+  },
+  {
+    "update": 49,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12502755224704742
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09481707960367203
+      }
+    ]
+  },
+  {
+    "update": 50,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12502725422382355
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12389787286520004
+      }
+    ]
+  },
+  {
+    "update": 51,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464626133441925
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12389729917049408
+      }
+    ]
+  },
+  {
+    "update": 52,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09634573757648468
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12375222146511078
+      }
+    ]
+  },
+  {
+    "update": 53,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464635819196701
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12389742583036423
+      }
+    ]
+  },
+  {
+    "update": 54,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464688718318939
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12389887124300003
+      }
+    ]
+  },
+  {
+    "update": 55,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464644759893417
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09482736885547638
+      }
+    ]
+  },
+  {
+    "update": 56,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464679032564163
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12389913946390152
+      }
+    ]
+  },
+  {
+    "update": 57,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09599091112613678
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12390923500061035
+      }
+    ]
+  },
+  {
+    "update": 58,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464767694473267
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12391238659620285
+      }
+    ]
+  },
+  {
+    "update": 59,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464656680822372
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12391046434640884
+      }
+    ]
+  },
+  {
+    "update": 60,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12464690953493118
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12376353144645691
+      }
+    ]
+  },
+  {
+    "update": 61,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09599223732948303
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0948401615023613
+      }
+    ]
+  },
+  {
+    "update": 62,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12465019524097443
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09484033286571503
+      }
+    ]
+  },
+  {
+    "update": 63,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12465005367994308
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.123925119638443
+      }
+    ]
+  },
+  {
+    "update": 64,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09599780291318893
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.1239284798502922
+      }
+    ]
+  },
+  {
+    "update": 65,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.12465376406908035
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09484455734491348
+      }
+    ]
+  },
+  {
+    "update": 66,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09599710255861282
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09484467655420303
+      }
+    ]
+  },
+  {
+    "update": 67,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0963524580001831
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.123928003013134
+      }
+    ]
+  },
+  {
+    "update": 68,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.1246529221534729
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09486137330532074
+      }
+    ]
+  },
+  {
+    "update": 69,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09635859727859497
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09485872834920883
+      }
+    ]
+  },
+  {
+    "update": 70,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09635809808969498
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09504163265228271
+      }
+    ]
+  },
+  {
+    "update": 71,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09600204229354858
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12394677102565765
+      }
+    ]
+  },
+  {
+    "update": 72,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09636775404214859
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09504988044500351
+      }
+    ]
+  },
+  {
+    "update": 73,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09636612236499786
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.12397129833698273
+      }
+    ]
+  },
+  {
+    "update": 74,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09636625647544861
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0948844626545906
+      }
+    ]
+  },
+  {
+    "update": 75,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09636842459440231
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09507306665182114
+      }
+    ]
+  },
+  {
+    "update": 76,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09601295739412308
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.06964567303657532
+      }
+    ]
+  },
+  {
+    "update": 77,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09638002514839172
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0696687400341034
+      }
+    ]
+  },
+  {
+    "update": 78,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0963829979300499
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09491632133722305
+      }
+    ]
+  },
+  {
+    "update": 79,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.07112187892198563
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09510762244462967
+      }
+    ]
+  },
+  {
+    "update": 80,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09638660401105881
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09511489421129227
+      }
+    ]
+  },
+  {
+    "update": 81,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09640748053789139
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.06971351057291031
+      }
+    ]
+  },
+  {
+    "update": 82,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09640774875879288
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0697232335805893
+      }
+    ]
+  },
+  {
+    "update": 83,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.07114634662866592
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.06975943595170975
+      }
+    ]
+  },
+  {
+    "update": 84,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.07114674150943756
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.06994514912366867
+      }
+    ]
+  },
+  {
+    "update": 85,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.09643222391605377
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09520882368087769
+      }
+    ]
+  },
+  {
+    "update": 86,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.07159731537103653
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0952235609292984
+      }
+    ]
+  },
+  {
+    "update": 87,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.04999927058815956
+      },
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.09522134065628052
+      }
+    ]
+  },
+  {
+    "update": 88,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0715986117720604
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.07001244276762009
+      }
+    ]
+  },
+  {
+    "update": 89,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.07163238525390625
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.07007002830505371
+      }
+    ]
+  },
+  {
+    "update": 90,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.07163295894861221
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.07008310407400131
+      }
+    ]
+  },
+  {
+    "update": 91,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.07164882868528366
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.07010012120008469
+      }
+    ]
+  },
+  {
+    "update": 92,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0716891884803772
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.048601508140563965
+      }
+    ]
+  },
+  {
+    "update": 93,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.07170545309782028
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.04860532656311989
+      }
+    ]
+  },
+  {
+    "update": 94,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.07169943302869797
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.048677150160074234
+      }
+    ]
+  },
+  {
+    "update": 95,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.050120092928409576
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.048680201172828674
+      }
+    ]
+  },
+  {
+    "update": 96,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.07175331562757492
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.04862033203244209
+      }
+    ]
+  },
+  {
+    "update": 97,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0713464766740799
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.04872598499059677
+      }
+    ]
+  },
+  {
+    "update": 98,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.04974575713276863
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.07003505527973175
+      }
+    ]
+  },
+  {
+    "update": 99,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.04974472522735596
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.04852815344929695
+      }
+    ]
+  },
+  {
+    "update": 100,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.049763280898332596
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.04855292662978172
+      }
+    ]
+  },
+  {
+    "update": 101,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.049799419939517975
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.04852307587862015
+      }
+    ]
+  },
+  {
+    "update": 102,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.049776025116443634
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.031080609187483788
+      }
+    ]
+  },
+  {
+    "update": 103,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.032102834433317184
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.04840867966413498
+      }
+    ]
+  },
+  {
+    "update": 104,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.04948388412594795
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.03088352456688881
+      }
+    ]
+  },
+  {
+    "update": 105,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.03181210532784462
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.030893804505467415
+      }
+    ]
+  },
+  {
+    "update": 106,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.03179246559739113
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.03077959083020687
+      }
+    ]
+  },
+  {
+    "update": 107,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.03152948617935181
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.03079877607524395
+      }
+    ]
+  },
+  {
+    "update": 108,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.03179445490241051
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.048109062016010284
+      }
+    ]
+  },
+  {
+    "update": 109,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.04897502437233925
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.030632395297288895
+      }
+    ]
+  },
+  {
+    "update": 110,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.03135718032717705
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.017335332930088043
+      }
+    ]
+  },
+  {
+    "update": 111,
+    "rollouts": [
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.04880065098404884
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.030611660331487656
+      }
+    ]
+  },
+  {
+    "update": 112,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0313541516661644
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.017218343913555145
+      }
+    ]
+  },
+  {
+    "update": 113,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.031191127374768257
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.030544452369213104
+      }
+    ]
+  },
+  {
+    "update": 114,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.031189516186714172
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.017026536166667938
+      }
+    ]
+  },
+  {
+    "update": 115,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.017569757997989655
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.01712781749665737
+      }
+    ]
+  },
+  {
+    "update": 116,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.017582472413778305
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.01707407273352146
+      }
+    ]
+  },
+  {
+    "update": 117,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.008008917793631554
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.01702769659459591
+      }
+    ]
+  },
+  {
+    "update": 118,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.01748610846698284
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00765082286670804
+      }
+    ]
+  },
+  {
+    "update": 119,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.007911665365099907
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.016984282061457634
+      }
+    ]
+  },
+  {
+    "update": 120,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00790992472320795
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.007615694310516119
+      }
+    ]
+  },
+  {
+    "update": 121,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00782555341720581
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.007613165769726038
+      }
+    ]
+  },
+  {
+    "update": 122,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.002268015407025814
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.007631485816091299
+      }
+    ]
+  },
+  {
+    "update": 123,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.007828070782124996
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.002144237980246544
+      }
+    ]
+  },
+  {
+    "update": 124,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.01732797734439373
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0004180128453299403
+      }
+    ]
+  },
+  {
+    "update": 125,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0022117788903415203
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00039199827006086707
+      }
+    ]
+  },
+  {
+    "update": 126,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00036955231917090714
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0003907830687239766
+      }
+    ]
+  },
+  {
+    "update": 127,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0020690050441771746
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0021194503642618656
+      }
+    ]
+  },
+  {
+    "update": 128,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003643027739599347
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0003941101604141295
+      }
+    ]
+  },
+  {
+    "update": 129,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.002084907842800021
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0020964602008461952
+      }
+    ]
+  },
+  {
+    "update": 130,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.000371878151781857
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00033417693339288235
+      }
+    ]
+  },
+  {
+    "update": 131,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003570639237295836
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0020020718220621347
+      }
+    ]
+  },
+  {
+    "update": 132,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003412803343962878
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.002004257868975401
+      }
+    ]
+  },
+  {
+    "update": 133,
+    "rollouts": [
+      {
+        "response_ids": [
+          33,
+          13,
+          1965
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.06463287770748138
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0019468412501737475
+      }
+    ]
+  },
+  {
+    "update": 134,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0021598157472908497
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0019793608225882053
+      }
+    ]
+  },
+  {
+    "update": 135,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.007027433719485998
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0003401614958420396
+      }
+    ]
+  },
+  {
+    "update": 136,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0020525241270661354
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0019453921122476459
+      }
+    ]
+  },
+  {
+    "update": 137,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0020544843282550573
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.001944737508893013
+      }
+    ]
+  },
+  {
+    "update": 138,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0020551462657749653
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.001946873962879181
+      }
+    ]
+  },
+  {
+    "update": 139,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0020562191493809223
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0003010626242030412
+      }
+    ]
+  },
+  {
+    "update": 140,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00703178346157074
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00029498731601051986
+      }
+    ]
+  },
+  {
+    "update": 141,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00702717574313283
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00028017209842801094
+      }
+    ]
+  },
+  {
+    "update": 142,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.002060740953311324
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0019500366179272532
+      }
+    ]
+  },
+  {
+    "update": 143,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00033564813202247024
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.001904565840959549
+      }
+    ]
+  },
+  {
+    "update": 144,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0021475169342011213
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0019511973951011896
+      }
+    ]
+  },
+  {
+    "update": 145,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003360781993251294
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.006633182521909475
+      }
+    ]
+  },
+  {
+    "update": 146,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003288174921181053
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00028845362248830497
+      }
+    ]
+  },
+  {
+    "update": 147,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0020551946945488453
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00024218251928687096
+      }
+    ]
+  },
+  {
+    "update": 148,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003288866428192705
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.002022894099354744
+      }
+    ]
+  },
+  {
+    "update": 149,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0020520060788840055
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.002020495943725109
+      }
+    ]
+  },
+  {
+    "update": 150,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003271568566560745
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.002008301205933094
+      }
+    ]
+  },
+  {
+    "update": 151,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0021430584602057934
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002452684857416898
+      }
+    ]
+  },
+  {
+    "update": 152,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003225253603886813
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002422480029053986
+      }
+    ]
+  },
+  {
+    "update": 153,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.002145680831745267
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00024173481506295502
+      }
+    ]
+  },
+  {
+    "update": 154,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003271488531026989
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0018651686841621995
+      }
+    ]
+  },
+  {
+    "update": 155,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.000326503359246999
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002432790643069893
+      }
+    ]
+  },
+  {
+    "update": 156,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.002137002069503069
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002454203204251826
+      }
+    ]
+  },
+  {
+    "update": 157,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00032103582634590566
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0018726189155131578
+      }
+    ]
+  },
+  {
+    "update": 158,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00032091003959067166
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002424675622023642
+      }
+    ]
+  },
+  {
+    "update": 159,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003202307561878115
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0019833373371511698
+      }
+    ]
+  },
+  {
+    "update": 160,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003208408015780151
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0019955323077738285
+      }
+    ]
+  },
+  {
+    "update": 161,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003221334482077509
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.001993195153772831
+      }
+    ]
+  },
+  {
+    "update": 162,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00032120614196173847
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00021594589634332806
+      }
+    ]
+  },
+  {
+    "update": 163,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003262552199885249
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002138519921572879
+      }
+    ]
+  },
+  {
+    "update": 164,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003198605263605714
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00024429583572782576
+      }
+    ]
+  },
+  {
+    "update": 165,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00032063492108136415
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00020647243945859373
+      }
+    ]
+  },
+  {
+    "update": 166,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00032077700598165393
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002432999899610877
+      }
+    ]
+  },
+  {
+    "update": 167,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00031944175134412944
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002450839674565941
+      }
+    ]
+  },
+  {
+    "update": 168,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003223277162760496
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00024522707099094987
+      }
+    ]
+  },
+  {
+    "update": 169,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.000321600993629545
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0018638462061062455
+      }
+    ]
+  },
+  {
+    "update": 170,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00032016148907132447
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00021641695639118552
+      }
+    ]
+  },
+  {
+    "update": 171,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.000325745262671262
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002045457367785275
+      }
+    ]
+  },
+  {
+    "update": 172,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003148563264403492
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00021541171008720994
+      }
+    ]
+  },
+  {
+    "update": 173,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00032331785769201815
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00021465140162035823
+      }
+    ]
+  },
+  {
+    "update": 174,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00213794712908566
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002149169595213607
+      }
+    ]
+  },
+  {
+    "update": 175,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00031733192736282945
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00021504278993234038
+      }
+    ]
+  },
+  {
+    "update": 176,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003213196760043502
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00020582470460794866
+      }
+    ]
+  },
+  {
+    "update": 177,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00031671629403717816
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002042073174379766
+      }
+    ]
+  },
+  {
+    "update": 178,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003253985196352005
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00021558716252911836
+      }
+    ]
+  },
+  {
+    "update": 179,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00204857112839818
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00021502534218598157
+      }
+    ]
+  },
+  {
+    "update": 180,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0020497720688581467
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00020740192849189043
+      }
+    ]
+  },
+  {
+    "update": 181,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0020489785820245743
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00020581280114129186
+      }
+    ]
+  },
+  {
+    "update": 182,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00031579751521348953
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00021626034867949784
+      }
+    ]
+  },
+  {
+    "update": 183,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003219486679881811
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00018209894187748432
+      }
+    ]
+  },
+  {
+    "update": 184,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003251479647587985
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.001865952042862773
+      }
+    ]
+  },
+  {
+    "update": 185,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0021379722747951746
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.001874945592135191
+      }
+    ]
+  },
+  {
+    "update": 186,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0021352467592805624
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0002061490376945585
+      }
+    ]
+  },
+  {
+    "update": 187,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00032439970527775586
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0001823990314733237
+      }
+    ]
+  },
+  {
+    "update": 188,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003240274963900447
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0019541436340659857
+      }
+    ]
+  },
+  {
+    "update": 189,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.00032500774250365794
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0019730215426534414
+      }
+    ]
+  },
+  {
+    "update": 190,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0021455271635204554
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00018208134861197323
+      }
+    ]
+  },
+  {
+    "update": 191,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.0003259300719946623
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.00019707754836417735
+      }
+    ]
+  },
+  {
+    "update": 192,
+    "rollouts": [
+      {
+        "response_ids": [
+          33
+        ],
+        "mode": "original",
+        "eos": true,
+        "mean_token_kl": 0.000324873166391626
+      },
+      {
+        "response_ids": [
+          32
+        ],
+        "mode": "swapped",
+        "eos": true,
+        "mean_token_kl": 0.0019572856836020947
+      }
+    ]
+  }
+]

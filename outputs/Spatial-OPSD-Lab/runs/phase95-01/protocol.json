@@ -1,0 +1,53 @@
+{
+  "plan": {
+    "seed": 913,
+    "train_seed": 914,
+    "eval_seed": 915,
+    "train_pairs": 120,
+    "eval_pairs": 80,
+    "batch_size": 2,
+    "steps": 120,
+    "lr": 0.0001,
+    "weight_decay": 0,
+    "clip": 1,
+    "max_tokens": 6,
+    "lora": {
+      "rank": 8,
+      "alpha": 16,
+      "last_layers": 8
+    },
+    "backbone": "Qwen3-VL-2B-Instruct",
+    "primary": "both images correct on a fresh route pair, one final checkpoint",
+    "controls": [
+      "wording",
+      "locate",
+      "gray"
+    ],
+    "teacher": "frozen base with derived target coordinates",
+    "student": "same RGB with two-step prompt",
+    "loss": "on-policy reverse KL, full vocabulary, EOS excluded"
+  },
+  "seeds": [
+    "913",
+    "916",
+    "917"
+  ],
+  "split": "772c29fd9f61728d9050f813048268d4d1dceed126a7b1147afee5d25259045f",
+  "A": "previous 120 3x3 pairs",
+  "B": "60 core and 60 embedded two-step",
+  "C": "60 core, 30 embedded, 30 outer",
+  "D": "C with normalized teacher TV target minus nuisance gate before clipping; floor .25",
+  "primary": "5x5 inner pair accuracy and incorrect outer following, D minus C",
+  "secondary": "B minus A and C minus B; 3x3 retention, detour and 5x5 outer pairs",
+  "test_seed": 9507,
+  "test_pairs": 40,
+  "selection": "final only; no tuning",
+  "scripts": {
+    "phase95_data.py": "52f5a01080e6c7f3d94a3c63bfdd07038f49c64827815c4487d4f5b20680475c",
+    "phase95_train.py": "b98bfcee966d0f69cd8ce89588a79bccf3168e587d63fc4b1fd507d6d5b14ba5",
+    "phase9_route.py": "9fc120d33d26987a149f12af1645c56d50926e0acd5eaedc032019e181c220c8",
+    "train_opsd_pilot.py": "2cfcd5fe4915ee3779f01b606c0c6a2a46c0a24be0c0a9c0b783ddda965b30e1",
+    "train_opsd_smoke.py": "b04962d2f9f94ebd86a6f2071ecbb57682b0aac5ff008c3e14c80a6446f855de",
+    "phase94_grids.py": "79f4f737001e1830db4392dd9e9d553bcdc5c1d50b0c63119c71747f30b9c20d"
+  }
+}

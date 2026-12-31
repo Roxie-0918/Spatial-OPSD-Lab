@@ -1,0 +1,11 @@
+{
+  "key": "uniform-917",
+  "protocol": "43676852e6f0aee68beb68ef831bf1f16f2f678604a27c675baaf98bcb6d301b",
+  "initial": "802a6eb99412e639dc2d06f3fbf7b9a8654db9f7574c77c5af62d886ef1142b8",
+  "weights": "1bf568c9f8981410f18be92ff64481154f97102377ffef724a9f83ed4c273a15",
+  "steps": "ede76d6921743c5c212335f30ddea377a5be6daf255132db4cb2fafce7b0c1b5",
+  "drift": 0.0,
+  "adapter": "b0b8b7089e65b23ea1e10dc63aa5594466be554c6c0157f120be088a55f466f8",
+  "seconds": 14.437999999998283,
+  "peak": 4.460518836975098
+}

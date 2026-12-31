@@ -1,0 +1,12 @@
+{
+  "arm": "C",
+  "seed": "917",
+  "initial": "802a6eb99412e639dc2d06f3fbf7b9a8654db9f7574c77c5af62d886ef1142b8",
+  "weights": "6610bdd706763357f9a6b5bfb1f4d296f2d32632bd528bfb87448deb98bbb41a",
+  "drift": 0.0,
+  "steps": "216ec5ecd26c5f51f31a58cbe0827cbe791057375c1362b2606e54b0ae0d98f3",
+  "protocol": "4f1baed3edc9aec1cdf8e8040822f227129659dc227ed5f7e244b0817b88a249",
+  "gate": null,
+  "seconds": 123.3130000000001,
+  "peak": 4.319407939910889
+}

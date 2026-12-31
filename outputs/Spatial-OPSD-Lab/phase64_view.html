@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>换序实验 · NYU 128 个场景</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f5f4;color:#172e37;font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;margin:0}
+main{max-width:1140px;margin:auto;padding:32px 22px}h1{font-size:clamp(23px,3vw,32px);margin:5px 0}
+p{margin:6px 0 16px;color:#485e65}small{letter-spacing:.12em;font-weight:700;color:#146850}
+section{background:white;padding:20px 24px;border:1px solid #d9e1e0;border-radius:14px;overflow:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}
+td,th{text-align:left;padding:9px 13px;border-bottom:1px solid #e3eae9}th{font-size:13px;color:#516068}
+td:first-child,th:first-child{padding-left:0}tr:last-child td{border:0}
+.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:22px 0 12px}
+select,button{background:white;border:1px solid #c1cfcc;border-radius:7px;padding:7px;font:inherit;color:inherit}
+button{cursor:pointer;padding:7px 14px}button:hover{background:#e5efed}#count{margin-left:auto}
+article{display:grid;grid-template-columns:34% minmax(0,1fr);gap:16px}img{width:100%;display:block;border-radius:9px}
+h2{margin:0 0 11px;font-size:19px}.ok{color:#026d54}.bad{color:#ad4221}
+.track{height:9px;width:126px;background:#eff2f4;position:relative;border-radius:3px;display:inline-block;margin:0 9px}
+.track:after{content:"";position:absolute;left:50%;top:-2px;height:13px;border-left:1px solid #455860}
+.track i{position:absolute;height:100%;border-radius:3px}#detail td{font-family:Consolas,monospace}
+a{color:#146850}@media(max-width:920px){article{grid-template-columns:1fr}img{max-width:450px}main{padding:18px 10px}section{padding:14px}}
+</style>
+<main>
+<small>SPATIAL-OPSD LAB　 /　 PHASE 6.4</small>
+<h1>同一张图，换一下选项顺序</h1>
+<p>NYU 训练集 · 128 个场景 · Qwen3-VL-2B-Instruct · 训练前诊断</p>
+<section>
+<table><thead><tr><th>回答要求</th><th>负梯度余弦</th><th>余弦中位数</th><th>学生严格合规</th><th>学生两次都对</th><th>教师两次都对</th></tr></thead><tbody id="totals"></tbody></table>
+</section>
+<div class="controls">
+<select id="filter" aria-label="筛选场景">
+<option value="common">两组教师都能纠正学生</option>
+<option value="all">全部场景</option><option value="gain">去掉字母后新增两次都对</option><option value="loss">去掉字母后失去两次都对</option><option value="resolve">去掉字母后余弦由负变非负</option><option value="conflict">去掉字母后余弦仍为负</option>
+</select>
+<button id="prev">上一题</button><select id="scene" aria-label="选择场景"></select><button id="next">下一题</button><span id="count"></span>
+</div>
+<article>
+<section><img id="picture" alt="原始场景"><h2 id="question"></h2><div id="truth"></div></section>
+<section>
+<h2>哪件物体离相机更近？</h2>
+<table><thead><tr><th>问法</th><th>学生原题</th><th>学生换序</th><th>教师原题</th><th>教师换序</th></tr></thead><tbody id="detail"></tbody></table>
+<p>展示实际输出。✓ 表示选对物体，× 表示选错或无法判读。教师额外看到深度数值。</p>
+<h2>首个回答位置的梯度方向</h2>
+<table><thead><tr><th>问法</th><th>余弦　−1 至 +1</th><th>原题 KL</th><th>换序 KL</th></tr></thead><tbody id="directions"></tbody></table>
+<p>向左表示两种顺序的梯度有冲突，向右表示方向相近。KL 表示学生分布与教师分布的差异，不能直接判断对错。</p>
+</section>
+</article>
+<p>各行依次为按字母回答、保留字母要求名称、移除字母要求名称。换序时教师的深度说明也同步换序。<a href="report.md">实验报告</a> · <a href="scores.csv">逐题数据</a></p>
+</main>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id);
+const modes=['letter','name','plain'], labels=['字母','带字母问名称','无字母问名称'];
+function add(id,values){
+ const tr=$(id).insertRow();
+ for(const v of values)tr.insertCell().textContent=v;
+ return tr;
+}
+modes.forEach((m,i)=>{
+ const s=data.stats[m];
+ add('totals',[labels[i],s.negative+'/'+s.defined,s.median.toFixed(3),s.student.strict+'/256',s.student.both+'/128',s.teacher.both+'/128']);
+});
+function display(){
+ const id=$('scene').value;
+ const group=data.scenes[id];
+ const r=group[0];
+ $('picture').src='../nyu-128/images/'+id+'.png';
+ $('picture').alt=id;
+ $('question').textContent=id+' · '+r.gold+' 更近';
+ $('truth').textContent='原题顺序　'+r.a+' → '+r.b;
+ $('count').textContent=($('scene').selectedIndex+1)+' / '+$('scene').options.length;
+ $('detail').replaceChildren(); $('directions').replaceChildren();
+ group.forEach((x,i)=>{
+  const keys=['student_orig','student_swap','teacher_orig','teacher_swap'];
+  const tr=add('detail',[labels[i],...keys.map(k=>x[k+'_raw']+(x[k]===x.gold?' ✓':' ×'))]);
+  keys.forEach((k,j)=>tr.cells[j+1].className=x[k]===x.gold?'ok':'bad');
+  const c=x.cosine;
+  const cell=add('directions',[labels[i],c===null?'—':c.toFixed(3),x.orig_kl.toFixed(5),x.swap_kl.toFixed(5)]).cells[1];
+  if(c===null)return;
+  const track=document.createElement('span'), bar=document.createElement('i');
+  track.className='track'; bar.style.width=Math.abs(c)*50+'%';
+  bar.style.left=50+Math.min(0,c)*50+'%';bar.style.background=c<0?'#bd5f38':'#11816b';
+  track.append(bar);cell.prepend(track);
+ });
+}
+function filter(){
+ const ids=Object.keys(data.scenes).filter(id=>{
+  const [a,,b]=data.scenes[id];
+  return {all:true,common:a.opportunity&&b.opportunity,gain:b.student_both>a.student_both,loss:b.student_both<a.student_both,
+    resolve:a.cosine<0&&b.cosine!==null&&b.cosine>=0,conflict:a.cosine<0&&b.cosine<0}[$('filter').value];
+ }).sort();
+ $('scene').replaceChildren(...ids.map(id=>new Option(id,id)));
+ for(const k of ['prev','next','scene'])$(k).disabled=!ids.length;
+ document.querySelector('article').style.display=ids.length?'':'none';
+ if(!ids.length){$('count').textContent='没有匹配的题目';return}
+ if(ids.includes('nyu-0355'))$('scene').value='nyu-0355';
+ display();
+}
+$('filter').value='all';
+$('filter').onchange=filter; $('scene').onchange=display;
+for(const [id,delta] of [['prev',-1],['next',1]])$(id).onclick=()=>{
+ const s=$('scene');s.selectedIndex=(s.selectedIndex+delta+s.length)%s.length;display();
+};
+filter();
+</script>
+</html>

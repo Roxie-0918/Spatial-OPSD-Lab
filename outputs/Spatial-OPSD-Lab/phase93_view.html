@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>同一个终点，两种走法</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f5f5;color:#162f39;font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif;margin:0}
+main{max-width:1080px;margin:auto;padding:28px 4%}header,.flex{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+h1{font-size:clamp(26px,4vw,42px);line-height:1.25;margin:18px 0 10px}h2{font-size:21px;margin:20px 0 10px}
+p{margin:.5em 0}a,small{color:#156760}button,select{border:1px solid #b7c7c8;border-radius:6px;font:inherit;background:white;padding:6px 12px;color:inherit;cursor:pointer;max-width:100%}
+section{background:white;border-radius:14px;padding:20px;margin:15px auto;border:1px solid #d7dfdd}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:16px}article{border-top:4px solid #007b70;background:white;border-radius:8px;padding:12px 15px}strong{font-size:26px;display:block}
+.scroll{overflow:auto}table{font-size:15px;border-collapse:collapse;width:100%;text-align:center;white-space:nowrap}
+th,td{padding:9px;border-bottom:1px solid #dfe6e4}th{background:#173c49;color:white}th:first-child,td:first-child{text-align:left}
+.layout{display:grid;grid-template-columns:1fr 1.45fr;align-items:center;gap:20px}.board{display:grid;grid-template-columns:repeat(3,1fr);width:100%;max-width:295px;margin:10px auto;position:relative;background:#dae4e3;gap:2px}
+.cell{position:relative;display:grid;place-items:center;aspect-ratio:1;background:#fff;font-size:32px;font-weight:600}
+.cell:after{content:"";inset:2px;position:absolute;z-index:2;border-radius:6px}.goal:after{border:4px solid #008275}.middle:after{border:3px dashed #7c95a1}
+.board img{position:absolute;width:100%;inset:0;z-index:1}.ok{background:#def4ec;color:#0b644b}.bad{background:#fdf0e4;color:#914310}
+.note{color:#4d6771;font-size:14px}button:disabled{opacity:.45}footer{margin:20px 0}
+@media(max-width:750px){.layout{grid-template-columns:1fr}nav{grid-template-columns:repeat(2,1fr)}section{padding:12px}.board{max-width:230px}.cell{font-size:26px}}
+</style>
+<main>
+<header><small>SPATIAL-OPSD-LAB　/　9.2 – 9.3</small><div><a href="report.md">完整分析</a>　<a href="comparison.csv">逐题记录</a></div></header>
+<h1>同一个终点，两种走法</h1>
+<p>从中心格出发，向右再向上，与向上再向右都应读到右上格的数字。比较同一张图两次都答对的数量。</p>
+<div class="flex"><label>训练种子　<select id="seed"><option>913</option><option>916</option><option>917</option></select></label><small>全新 80 对网格 · 160 张图 · 不提供选项</small></div>
+<nav id="scores"></nav>
+<p class="note">同对同序给一对图相同指令。同对异序给第二张图调换顺序。每图双序让每张图都练两遍，训练回答数翻倍。</p>
+<section>
+<div class="flex"><label>选图　<select id="filter"><option value="diff">有模型换序改答</option><option value="gain">每图双序新增答对</option><option value="lost">每图双序失去答对</option><option value="all">全部</option></select></label>
+<div><button id="prev">上一张</button> <span id="counter"></span> <button id="next">下一张</button></div></div>
+<div id="sample" class="layout">
+<div><div class="board" id="board"></div>
+<div style="text-align:center"><label><input id="image" type="checkbox"> 本机手写原图</label>　<button id="other">切换配对图</button></div></div>
+<div><h2 id="question"></h2><p id="goal"></p>
+<div class="scroll"><table><thead><tr><th>模型</th><th id="one"></th><th id="two"></th><th>两次都对</th></tr></thead><tbody id="pred"></tbody></table></div>
+<p id="coord" class="note"></p></div></div>
+<p id="status" class="note"></p>
+</section>
+<h2>跨种子比较</h2>
+<div class="scroll"><table><thead><tr><th>方法</th><th>种子</th><th>双序都对 / 160</th><th>换序改答</th><th>四答全对 / 80 对</th><th>改写答对 / 160</th></tr></thead><tbody id="table"></tbody></table></div>
+<p class="note">四答全对要求同一图对的两张图、两种顺序全部正确。三个种子共用测试图。改写题是独立的英文措辞测试。</p>
+<footer><a href="directions.csv">各方向结果</a>　<a href="../phase9-results/index.html">查看上一阶段的任务与基座表现</a></footer>
+</main>
+<script>
+const d=@@DATA@@;
+const el=k=>document.getElementById(k),arms=Object.keys(d.names);
+const groups={};for(const r of d.rows){const item=groups[r.id]??={};item[r.arm==='base'?'base':r.seed+r.arm]=r}
+const pairs={};for(const [id,item] of Object.entries(groups)){(pairs[item.base.pair]??=[]).push(id)}
+function row(table,values,styles=[]){const tr=el(table).insertRow();values.forEach((v,j)=>{let td=tr.insertCell();td.textContent=v;td.className=styles[j]||''})}
+let k=0,paired=false;
+function draw(){
+ const seed=el('seed').value,filter=el('filter').value;
+ const models=item=>arms.map(a=>a==='base'?item.base:item[seed+a]);
+ const filtered=Object.keys(groups).filter(id=>{const v=models(groups[id]);return filter==='all'||(filter==='diff'&&v.some(r=>r.changed))||(filter==='gain'&&!v[1].both&&v[3].both)||(filter==='lost'&&v[1].both&&!v[3].both)});
+ el('scores').innerHTML=d.scores.filter(r=>r.arm==='base'||r.seed===seed).map(r=>'<article>'+d.names[r.arm]+'<strong>'+r.both+' / 160</strong><small>换序改答 '+r.changed+' 张</small></article>').join('');
+ el('sample').style.display=filtered.length?'grid':'none';
+ if(!filtered.length){el('status').textContent='没有匹配的图片，请切换筛选条件。';el('counter').textContent='0 / 0';return}
+ k=(k+filtered.length)%filtered.length;
+ const key=filtered[k],id=paired?pairs[groups[key].base.pair].find(i=>i!==key):key;
+ const v=models(groups[id]),x=v[0];
+ el('counter').textContent=(k+1)+' / '+filtered.length;
+ el('other').textContent=paired?'返回所选图':'切换配对图';
+ el('question').textContent=x.path+'　或　'+[...x.path].reverse().join('');
+ el('one').textContent=x.path;el('two').textContent=[...x.path].reverse().join('');
+ el('goal').textContent=id+'　·　正确数字 '+x.gold;
+ el('board').replaceChildren();el('pred').replaceChildren();
+ el('status').textContent='虚线标起点，绿框标终点。页面按标签重绘格子，原图仅随本机实验保存。'+(paired?' 目前显示配对图，筛选条件只应用于所选图。':'');
+ for(const [i,a] of [...x.grid].entries()){
+  let node=document.createElement('span');node.className='cell '+(i===4?'middle':a===x.gold?'goal':'');node.textContent=a;el('board').appendChild(node)
+ }
+ if(el('image').checked){
+  let img=document.createElement('img');img.alt='手写数字网格';img.onerror=()=>{img.remove();el('status').textContent='未找到本机图片，已显示数字重绘。'};img.src='grids/'+x.id+'.png';el('board').appendChild(img)
+ }
+ v.forEach(r=>row('pred',[d.names[r.arm],r.first,r.reverse,r.both?'是':'否'],['',r.first===x.gold?'ok':'bad',r.reverse===x.gold?'ok':'bad',r.both?'ok':'bad']));
+ el('coord').textContent='规则换算行列后让基座只读一次，回答 '+x.coordinate+'。在同一批图上共答对 '+d.coordinate+'/160 张。';
+}
+for(const r of d.scores)row('table',[d.names[r.arm],r.arm==='base'?'—':r.seed,r.both,r.changed,r.all4,r.wording]);
+for(const s of ['filter','seed'])el(s).onchange=()=>{paired=false;k=0;draw()};
+el('prev').onclick=()=>{paired=false;k--;draw()};el('next').onclick=()=>{paired=false;k++;draw()};el('image').onchange=draw;el('other').onclick=()=>{paired=!paired;draw()};draw();
+</script></html>

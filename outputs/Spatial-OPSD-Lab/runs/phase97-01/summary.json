@@ -1,0 +1,156 @@
+[
+  {
+    "model": "base",
+    "target": 16,
+    "wrong": 18,
+    "other": 46,
+    "auc": {
+      "entropy": 0.2048611111111111,
+      "vis": 0.8611111111111112,
+      "teacher": 0.07118055555555555,
+      "spatial": 1.0
+    },
+    "all_auc": {
+      "entropy": 0.111328125,
+      "vis": 0.9228515625,
+      "teacher": 0.1435546875,
+      "spatial": 0.986328125
+    },
+    "teacher_correct": 39,
+    "high_gray": 0,
+    "conditional": 0,
+    "mass": 0.9916749224066734
+  },
+  {
+    "model": "original-913",
+    "target": 48,
+    "wrong": 15,
+    "other": 17,
+    "auc": {
+      "entropy": 0.2,
+      "vis": 0.7,
+      "teacher": 0.4166666666666667,
+      "spatial": 0.9930555555555556
+    },
+    "all_auc": {
+      "entropy": 0.15364583333333334,
+      "vis": 0.6673177083333334,
+      "teacher": 0.40625,
+      "spatial": 0.9635416666666666
+    },
+    "teacher_correct": 39,
+    "high_gray": 0,
+    "conditional": 0,
+    "mass": 0.9999122694134712
+  },
+  {
+    "model": "dual-913",
+    "target": 54,
+    "wrong": 9,
+    "other": 17,
+    "auc": {
+      "entropy": 0.26954732510288065,
+      "vis": 0.6337448559670782,
+      "teacher": 0.411522633744856,
+      "spatial": 0.9794238683127572
+    },
+    "all_auc": {
+      "entropy": 0.21296296296296297,
+      "vis": 0.5256410256410257,
+      "teacher": 0.4408831908831909,
+      "spatial": 0.9358974358974359
+    },
+    "teacher_correct": 39,
+    "high_gray": 0,
+    "conditional": 0,
+    "mass": 0.9999857544898987
+  },
+  {
+    "model": "original-916",
+    "target": 50,
+    "wrong": 13,
+    "other": 17,
+    "auc": {
+      "entropy": 0.3738461538461539,
+      "vis": 0.6107692307692308,
+      "teacher": 0.34153846153846157,
+      "spatial": 1.0
+    },
+    "all_auc": {
+      "entropy": 0.238,
+      "vis": 0.5820000000000001,
+      "teacher": 0.29,
+      "spatial": 0.9606666666666667
+    },
+    "teacher_correct": 39,
+    "high_gray": 2,
+    "conditional": 2,
+    "mass": 0.9999998360872269
+  },
+  {
+    "model": "dual-916",
+    "target": 52,
+    "wrong": 12,
+    "other": 16,
+    "auc": {
+      "entropy": 0.4358974358974359,
+      "vis": 0.5032051282051282,
+      "teacher": 0.4959935897435897,
+      "spatial": 1.0
+    },
+    "all_auc": {
+      "entropy": 0.2657967032967033,
+      "vis": 0.5487637362637362,
+      "teacher": 0.4896978021978022,
+      "spatial": 0.9340659340659341
+    },
+    "teacher_correct": 39,
+    "high_gray": 0,
+    "conditional": 0,
+    "mass": 0.9999995306134224
+  },
+  {
+    "model": "original-917",
+    "target": 55,
+    "wrong": 12,
+    "other": 13,
+    "auc": {
+      "entropy": 0.29696969696969694,
+      "vis": 0.5924242424242424,
+      "teacher": 0.4575757575757576,
+      "spatial": 0.993939393939394
+    },
+    "all_auc": {
+      "entropy": 0.24363636363636362,
+      "vis": 0.6407272727272728,
+      "teacher": 0.4069090909090909,
+      "spatial": 0.957090909090909
+    },
+    "teacher_correct": 39,
+    "high_gray": 0,
+    "conditional": 0,
+    "mass": 0.9996104091405869
+  },
+  {
+    "model": "dual-917",
+    "target": 56,
+    "wrong": 11,
+    "other": 13,
+    "auc": {
+      "entropy": 0.3538961038961039,
+      "vis": 0.5925324675324676,
+      "teacher": 0.3782467532467532,
+      "spatial": 1.0
+    },
+    "all_auc": {
+      "entropy": 0.2537202380952381,
+      "vis": 0.605654761904762,
+      "teacher": 0.34672619047619047,
+      "spatial": 0.9561011904761906
+    },
+    "teacher_correct": 39,
+    "high_gray": 0,
+    "conditional": 0,
+    "mass": 0.9999336674809456
+  }
+]

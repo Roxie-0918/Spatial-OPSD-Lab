@@ -1,0 +1,1538 @@
+﻿id,raw,ended,tokens,image
+plan-0,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to move according to the following sequence:
+
+1. **One cell right**
+2. **One cell up**
+3. **One cell down**
+4. **One cell up**
+5. **One cell down**
+
+Let’s track the movement step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move one cell right**
+
+- (3, 3) → (3, 4)
+
+---
+
+**Step 2: Move one cell up**
+
+- (3, 4) → (2, 4)
+
+---
+
+**Step 3: Move one cell down**
+
+- (2, 4) → (3, 4)
+
+---
+
+**Step 4: Move one cell up**
+
+- (3, 4) → (2, 4)
+
+---
+
+**Step 5: Move one cell down**
+
+- (2, 4) → (3, 4)
+
+---
+
+Wait — we're going back and forth. Let's double-check the movement:
+
+Let’s write it clearly:
+
+1. **Right**: (3,3) → (3,4)  
+2. **Up**: (3,4) → (2,4)  
+3. **Down**: (2,4) → (3,4)  
+4. **Up**: (3,4) → (2,4)  
+5. **Down**: (2,4) → (3,4)
+
+So after 5 steps, we end at **(3,4)**.
+
+But let's verify the **final position**.
+
+We start at (3,3)
+
+- Step 1: Right → (3,4)
+- Step 2: Up → (2,4)
+- Step 3: Down → (3,4)
+- Step 4: Up → (2,4)
+- Step 5: Down → (3,4)
+
+So the final position is **(3,4)**.
+
+But wait — is this correct? Let's make sure we didn't misread the movement.
+
+The instruction says:
+
+> Move one cell right, then one cell up, then one cell down, then one cell up, then one cell down.
+
+So:
+
+1. Right: (3,3) →",0,512,
+plan-1,"We start at **row 3, column 3**.
+
+Let's follow the movement step by step:
+
+1. **Move one cell down**  
+   - From (3,3) → (4,3)
+
+2. **Move one cell right**  
+   - From (4,3) → (4,4)
+
+3. **Move one cell right**  
+   - From (4,4) → (4,5)
+
+4. **Move one cell up**  
+   - From (4,5) → (3,5)
+
+5. **Move one cell up**  
+   - From (3,5) → (2,5)
+
+So the final position is **(2,5)**.
+
+**Answer:** 2,5",1,156,
+plan-2,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to move according to the following sequence:
+
+1. **One cell right**
+2. **One cell left**
+3. **One cell up**
+4. **One cell up**
+5. **One cell down**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Right**: (3, 3) → (3, 4)  
+2. **Left**: (3, 4) → (3, 3)  
+3. **Up**: (3, 3) → (2, 3)  
+4. **Up**: (2, 3) → (1, 3)  
+5. **Down**: (1, 3) → (2, 3)
+
+Wait — that’s not right. Let's recheck the movement:
+
+We are told:
+
+> Move one cell right, then one cell left, then one cell up, then one cell up, then one cell down.
+
+So:
+
+- **Step 1**: Right → (3, 3) → (3, 4)
+- **Step 2**: Left → (3, 4) → (3, 3)
+- **Step 3**: Up → (3, 3) → (2, 3)
+- **Step 4**: Up → (2, 3) → (1, 3)
+- **Step 5**: Down → (1, 3) → (2, 3)
+
+So the final position is **(2, 3)**.
+
+But wait — the **down** move is from (1,3) to (2,3), so that's correct.
+
+Let’s double-check:
+
+- Start: (3,3)
+- Right: (3,4)
+- Left: (3,3)
+- Up: (2,3)
+- Up: (1,3)
+- Down: (2,3)
+
+So final position is **(2,3)**.
+
+But wait — the **down** move is from (1,3) to (2,3), so yes.
+
+So final row = 2, column = 3.
+
+But let’s make sure we didn’t misread the sequence.
+
+The sequence is:",0,512,
+plan-3,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of moves:
+
+1. **Move one cell down**
+2. **Move one cell left**
+3. **Move one cell right**
+4. **Move one cell right**
+5. **Move one cell down**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Down**: (3, 3) → (4, 3)  
+   → Row: 4, Column: 3
+
+2. **Left**: (4, 3) → (4, 2)  
+   → Row: 4, Column: 2
+
+3. **Right**: (4, 2) → (4, 3)  
+   → Row: 4, Column: 3
+
+4. **Right**: (4, 3) → (4, 4)  
+   → Row: 4, Column: 4
+
+5. **Down**: (4, 4) → (5, 4)  
+   → Row: 5, Column: 4
+
+---
+
+**Final position:** (5, 4)
+
+✅ Answer: **5,4**",1,287,
+plan-4,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of moves:
+
+1. **Move one cell right**  
+2. **Move one cell left**  
+3. **Move one cell left**  
+4. **Move one cell up**  
+5. **Move one cell up**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Right**: (3, 3) → (3, 4)  
+2. **Left**: (3, 4) → (3, 3)  
+3. **Left**: (3, 3) → (3, 2)  
+4. **Up**: (3, 2) → (2, 2)  
+5. **Up**: (2, 2) → (1, 2)
+
+---
+
+**Final position:** (1, 2)
+
+✅ Answer: **1,2**",1,232,
+plan-5,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of moves:
+
+1. **Move down** (1 cell down)  
+2. **Move right** (1 cell right)  
+3. **Move left** (1 cell left)  
+4. **Move down** (1 cell down)  
+5. **Move up** (1 cell up)
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move down**  
+- Row increases by 1: 3 → 4  
+- Column stays the same: 3  
+- **New position: (4, 3)**
+
+---
+
+**Step 2: Move right**  
+- Column increases by 1: 3 → 4  
+- Row stays the same: 4  
+- **New position: (4, 4)**
+
+---
+
+**Step 3: Move left**  
+- Column decreases by 1: 4 → 3  
+- Row stays the same: 4  
+- **New position: (4, 3)**
+
+---
+
+**Step 4: Move down**  
+- Row increases by 1: 4 → 5  
+- Column stays the same: 3  
+- **New position: (5, 3)**
+
+---
+
+**Step 5: Move up**  
+- Row decreases by 1: 5 → 4  
+- Column stays the same: 3  
+- **New position: (4, 3)**
+
+---
+
+### Final position: (4, 3)
+
+**Answer:** 4,3",1,372,
+plan-6,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of moves:
+
+1. **Move one cell down**
+2. **Move one cell up**
+3. **Move one cell right**
+4. **Move one cell left**
+5. **Move one cell up**
+
+Let’s go step by step.
+
+---
+
+### Step 1: Start at (3, 3)
+
+- **Move down**: (3, 3) → (4, 3)  
+  → Now at (4, 3)
+
+- **Move up**: (4, 3) → (3, 3)  
+  → Now at (3, 3)
+
+- **Move right**: (3, 3) → (3, 4)  
+  → Now at (3, 4)
+
+- **Move left**: (3, 4) → (3, 3)  
+  → Now at (3, 3)
+
+- **Move up**: (3, 3) → (2, 3)  
+  → Now at (2, 3)
+
+---
+
+### Final position: (2, 3)
+
+**Answer: 2,3**
+
+✅ **2,3**",1,287,
+plan-7,"We start at **row 3, column 3**.
+
+We follow the movement sequence:
+
+1. **Move one cell left**  
+   → From (3,3) → (3,2)
+
+2. **Move one cell up**  
+   → From (3,2) → (2,2)
+
+3. **Move one cell left**  
+   → From (2,2) → (2,1)
+
+4. **Move one cell down**  
+   → From (2,1) → (3,1)
+
+5. **Move one cell up**  
+   → From (3,1) → (2,1)
+
+Wait — that’s not right. Let's retrace carefully.
+
+Let’s go step by step:
+
+- Start: **(3,3)**
+
+1. **Left**: (3,3) → (3,2)  
+2. **Up**: (3,2) → (2,2)  
+3. **Left**: (2,2) → (2,1)  
+4. **Down**: (2,1) → (3,1)  
+5. **Up**: (3,1) → (2,1)
+
+So the final position is **(2,1)**
+
+But wait — the movement is:
+
+- Left → (3,3) → (3,2)  
+- Up → (3,2) → (2,2)  
+- Left → (2,2) → (2,1)  
+- Down → (2,1) → (3,1)  
+- Up → (3,1) → (2,1)
+
+So final position: **(2,1)**
+
+But let's double-check the movement:
+
+- Start: (3,3)
+- Left: (3,3) → (3,2)
+- Up: (3,2) → (2,2)
+- Left: (2,2) → (2,1)
+- Down: (2,1) → (3,1)
+- Up: (3,1) → (2,1)
+
+Yes, final position is **(2,1)**
+
+So the final row and column are:
+
+**2,1**
+
+✅ Answer: **2,1**",1,471,
+plan-8,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. Move **one cell right**
+2. Move **one cell left**
+3. Move **one cell down**
+4. Move **one cell up**
+5. Move **one cell down**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move one cell right**  
+→ (3, 3 + 1) = (3, 4)
+
+---
+
+**Step 2: Move one cell left**  
+→ (3, 4 - 1) = (3, 3)
+
+---
+
+**Step 3: Move one cell down**  
+→ (3 + 1, 3) = (4, 3)
+
+---
+
+**Step 4: Move one cell up**  
+→ (4 - 1, 3) = (3, 3)
+
+---
+
+**Step 5: Move one cell down**  
+→ (3 + 1, 3) = (4, 3)
+
+---
+
+So the final position is **(4, 3)**.
+
+✅ Final answer: **4,3**",1,285,
+plan-9,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow this sequence of moves:
+
+1. **Left**  
+2. **Up**  
+3. **Down**  
+4. **Right**  
+5. **Left**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move one cell left**  
+→ (3, 3) → (3, 2)  
+(Left from 3 to 2)
+
+---
+
+**Step 2: Move one cell up**  
+→ (3, 2) → (2, 2)  
+(Up from row 3 to row 2)
+
+---
+
+**Step 3: Move one cell down**  
+→ (2, 2) → (3, 2)  
+(Down from row 2 to row 3)
+
+---
+
+**Step 4: Move one cell right**  
+→ (3, 2) → (3, 3)  
+(Right from column 2 to 3)
+
+---
+
+**Step 5: Move one cell left**  
+→ (3, 3) → (3, 2)  
+(Left from column 3 to 2)
+
+---
+
+**Final position:** (3, 2)
+
+---
+
+✅ **Answer:** 3,2
+
+**3,2**",1,316,
+plan-10,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to move according to the following sequence:
+
+1. **One cell left**
+2. **One cell right**
+3. **One cell up**
+4. **One cell up**
+5. **One cell right**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move one cell left**
+
+- From (3,3) → (3,2)
+
+---
+
+**Step 2: Move one cell right**
+
+- From (3,2) → (3,3)
+
+---
+
+**Step 3: Move one cell up**
+
+- From (3,3) → (2,3)
+
+---
+
+**Step 4: Move one cell up**
+
+- From (2,3) → (1,3)
+
+---
+
+**Step 5: Move one cell right**
+
+- From (1,3) → (1,4)
+
+---
+
+### Final position: (1,4)
+
+**Answer:** 1,4
+
+✅ **Final row and column: 1,4**",1,261,
+plan-11,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow this sequence of moves:
+
+1. **One cell up**
+2. **One cell up**
+3. **One cell left**
+4. **One cell down**
+5. **One cell down**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Move up**:  
+   Row: 3 → 2  
+   → (2, 3)
+
+2. **Move up**:  
+   Row: 2 → 1  
+   → (1, 3)
+
+3. **Move left**:  
+   Column: 3 → 2  
+   → (1, 2)
+
+4. **Move down**:  
+   Row: 1 → 2  
+   → (2, 2)
+
+5. **Move down**:  
+   Row: 2 → 3  
+   → (3, 2)
+
+---
+
+**Final position:** (3, 2)
+
+✅ Answer: **3,2**",1,249,
+plan-12,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of moves:
+
+1. **Move one cell right**  
+2. **Move one cell left**  
+3. **Move one cell left**  
+4. **Move one cell down**  
+5. **Move one cell down**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Right**: (3, 3) → (3, 4)  
+2. **Left**: (3, 4) → (3, 3)  
+3. **Left**: (3, 3) → (3, 2)  
+4. **Down**: (3, 2) → (4, 2)  
+5. **Down**: (4, 2) → (5, 2)
+
+---
+
+**Final position:** (5, 2)
+
+✅ Answer: **5,2**",1,232,
+plan-13,"We start at **row 3, column 3**.
+
+Let's follow the movement step by step:
+
+1. **Move one cell up**  
+   - From (3,3) → (2,3)
+
+2. **Move one cell right**  
+   - From (2,3) → (2,4)
+
+3. **Move one cell left**  
+   - From (2,4) → (1,4)
+
+4. **Move one cell right**  
+   - From (1,4) → (1,5)
+
+5. **Move one cell down**  
+   - From (1,5) → (2,5)
+
+So the final position is **(2,5)**.
+
+**Answer:** 2,5",1,156,
+plan-14,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow this sequence of moves:
+
+1. Move **one cell down**
+2. Move **one cell down**
+3. Move **one cell up**
+4. Move **one cell left**
+5. Move **one cell left**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Move down** → (3+1, 3) = (4, 3)
+
+2. **Move down** → (4+1, 3) = (5, 3)
+
+3. **Move up** → (5-1, 3) = (4, 3)
+
+4. **Move left** → (4, 3-1) = (4, 2)
+
+5. **Move left** → (4, 2-1) = (4, 1)
+
+---
+
+**Final position:** (4, 1)
+
+✅ Answer: **4,1**",1,244,
+plan-15,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. Move **one cell right**
+2. Move **one cell right**
+3. Move **one cell up**
+4. Move **one cell down**
+5. Move **one cell down**
+
+Let's track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Right**: (3, 3) → (3, 4)  
+2. **Right**: (3, 4) → (3, 5)  
+3. **Up**: (3, 5) → (2, 5)  
+4. **Down**: (2, 5) → (3, 5)  
+5. **Down**: (3, 5) → (4, 5)
+
+---
+
+**Final position:** (4, 5)
+
+✅ Answer: **4,5**
+
+**4,5**",1,235,
+plan-16,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. **Up**  
+2. **Right**  
+3. **Down**  
+4. **Left**  
+5. **Left**  
+6. **Up**
+
+Let’s track the position step by step.
+
+---
+
+### Start: (3, 3)
+
+---
+
+**Step 1: Move Up**  
+- Row decreases by 1: 3 → 2  
+- Column stays the same: 3  
+- **New position: (2, 3)**
+
+---
+
+**Step 2: Move Right**  
+- Row stays the same: 2  
+- Column increases by 1: 3 → 4  
+- **New position: (2, 4)**
+
+---
+
+**Step 3: Move Down**  
+- Row increases by 1: 2 → 3  
+- Column stays the same: 4  
+- **New position: (3, 4)**
+
+---
+
+**Step 4: Move Left**  
+- Row stays the same: 3  
+- Column decreases by 1: 4 → 3  
+- **New position: (3, 3)**
+
+---
+
+**Step 5: Move Left**  
+- Row stays the same: 3  
+- Column decreases by 1: 3 → 2  
+- **New position: (3, 2)**
+
+---
+
+**Step 6: Move Up**  
+- Row decreases by 1: 3 → 2  
+- Column stays the same: 2  
+- **Final position: (2, 2)**
+
+---
+
+### ✅ Final answer: **2,2**
+
+**Answer: 2,2**",1,396,
+plan-17,"We start at **row 3, column 3**.
+
+We follow the movement sequence:
+
+1. **Move one cell down**  
+   → Row increases by 1: 3 → 4  
+   → Now at **row 4, column 3**
+
+2. **Move one cell right**  
+   → Column increases by 1: 3 → 4  
+   → Now at **row 4, column 4**
+
+3. **Move one cell left**  
+   → Column decreases by 1: 4 → 3  
+   → Now at **row 4, column 3**
+
+4. **Move one cell up**  
+   → Row decreases by 1: 4 → 3  
+   → Now at **row 3, column 3**
+
+5. **Move one cell left**  
+   → Column decreases by 1: 3 → 2  
+   → Now at **row 3, column 2**
+
+6. **Move one cell down**  
+   → Row increases by 1: 3 → 4  
+   → Now at **row 4, column 2**
+
+### Final position: **row 4, column 2**
+
+**Answer: 4,2**",1,256,
+plan-18,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. **Up** (1 cell up)  
+2. **Down** (1 cell down)  
+3. **Right** (1 cell right)  
+4. **Up** (1 cell up)  
+5. **Right** (1 cell right)  
+6. **Up** (1 cell up)
+
+Let’s track the position step by step.
+
+---
+
+### Start: (3, 3)
+
+#### Step 1: Move **up** → (3-1, 3) = (2, 3)
+
+#### Step 2: Move **down** → (2+1, 3) = (3, 3)
+
+#### Step 3: Move **right** → (3, 3+1) = (3, 4)
+
+#### Step 4: Move **up** → (3-1, 4) = (2, 4)
+
+#### Step 5: Move **right** → (2, 4+1) = (2, 5)
+
+#### Step 6: Move **up** → (2-1, 5) = (1, 5)
+
+---
+
+### Final position: **(1, 5)**
+
+✅ Answer: **1,5**",1,313,
+plan-19,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of moves:
+
+1. **Move one cell up**  
+2. **Move one cell down**  
+3. **Move one cell down**  
+4. **Move one cell right**  
+5. **Move one cell down**  
+6. **Move one cell up**
+
+Let’s go step by step.
+
+---
+
+### Start: (3, 3)
+
+#### Step 1: Move one cell **up**  
+- Row: 3 - 1 = **2**  
+- Column: 3  
+→ (2, 3)
+
+#### Step 2: Move one cell **down**  
+- Row: 2 + 1 = **3**  
+- Column: 3  
+→ (3, 3)
+
+#### Step 3: Move one cell **down**  
+- Row: 3 + 1 = **4**  
+- Column: 3  
+→ (4, 3)
+
+#### Step 4: Move one cell **right**  
+- Row: 4  
+- Column: 3 + 1 = **4**  
+→ (4, 4)
+
+#### Step 5: Move one cell **down**  
+- Row: 4 + 1 = **5**  
+- Column: 4  
+→ (5, 4)
+
+#### Step 6: Move one cell **up**  
+- Row: 5 - 1 = **4**  
+- Column: 4  
+→ (4, 4)
+
+---
+
+### Final position: **(4, 4)**
+
+✅ Answer: **4,4**",1,375,
+plan-20,"We start at **row 3, column 3**.
+
+We follow the sequence of moves:
+
+1. **Move down** → from (3,3) to (4,3)  
+2. **Move left** → from (4,3) to (4,2)  
+3. **Move down** → from (4,2) to (5,2)  
+4. **Move up** → from (5,2) to (4,2)  
+5. **Move right** → from (4,2) to (4,3)  
+6. **Move left** → from (4,3) to (4,2)
+
+Let’s track each step:
+
+- Start: (3,3)  
+- After move 1 (down): (4,3)  
+- After move 2 (left): (4,2)  
+- After move 3 (down): (5,2)  
+- After move 4 (up): (4,2)  
+- After move 5 (right): (4,3)  
+- After move 6 (left): (4,2)
+
+So the final position is **(4,2)**.
+
+**Answer: 4,2**",1,257,
+plan-21,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of movements:
+
+1. Move **one cell down**
+2. Move **one cell up**
+3. Move **one cell right**
+4. Move **one cell right**
+5. Move **one cell left**
+6. Move **one cell up**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move down**  
+→ (3+1, 3) = (4, 3)
+
+---
+
+**Step 2: Move up**  
+→ (4-1, 3) = (3, 3)
+
+---
+
+**Step 3: Move right**  
+→ (3, 3+1) = (3, 4)
+
+---
+
+**Step 4: Move right**  
+→ (3, 4+1) = (3, 5)
+
+---
+
+**Step 5: Move left**  
+→ (3, 5-1) = (3, 4)
+
+---
+
+**Step 6: Move up**  
+→ (3-1, 4) = (2, 4)
+
+---
+
+**Final position:** (2, 4)
+
+✅ Answer: **2,4**",1,298,
+plan-22,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of movements:
+
+1. **Left**  
+2. **Down**  
+3. **Down**  
+4. **Right**  
+5. **Left**  
+6. **Right**
+
+Let’s go step by step.
+
+---
+
+### Start: (3, 3)
+
+#### Step 1: Move **Left** → (3, 3) → (3, 2)
+
+- Row: 3, Column: 2
+
+#### Step 2: Move **Down** → (4, 2)
+
+- Row: 4, Column: 2
+
+#### Step 3: Move **Down** → (5, 2)
+
+- Row: 5, Column: 2
+
+#### Step 4: Move **Right** → (5, 3)
+
+- Row: 5, Column: 3
+
+#### Step 5: Move **Left** → (5, 2)
+
+- Row: 5, Column: 2
+
+#### Step 6: Move **Right** → (5, 3)
+
+- Row: 5, Column: 3
+
+---
+
+### Final position: **(5, 3)**
+
+✅ **Answer: 5,3**",1,301,
+plan-23,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of movements:
+
+1. **Left**  
+2. **Up**  
+3. **Right**  
+4. **Up**  
+5. **Down**  
+6. **Left**
+
+Let’s track the position step by step.
+
+---
+
+### Start: (3, 3)
+
+---
+
+**Step 1: Move Left**  
+- From (3,3) → (3,2)  
+- **New position: (3,2)**
+
+---
+
+**Step 2: Move Up**  
+- From (3,2) → (2,2)  
+- **New position: (2,2)**
+
+---
+
+**Step 3: Move Right**  
+- From (2,2) → (2,3)  
+- **New position: (2,3)**
+
+---
+
+**Step 4: Move Up**  
+- From (2,3) → (1,3)  
+- **New position: (1,3)**
+
+---
+
+**Step 5: Move Down**  
+- From (1,3) → (2,3)  
+- **New position: (2,3)**
+
+---
+
+**Step 6: Move Left**  
+- From (2,3) → (2,2)  
+- **New position: (2,2)**
+
+---
+
+### Final position: **(2,2)**
+
+✅ **Answer: 2,2**
+
+**Row, Column: 2,2**",1,353,
+plan-24,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. **Left**  
+2. **Right**  
+3. **Left**  
+4. **Right**  
+5. **Up**  
+6. **Right**
+
+Let’s go step by step.
+
+---
+
+### Start: (3, 3)
+
+We'll track the position after each move.
+
+---
+
+**Step 1: Move Left**  
+From (3,3) → (3,2)  
+→ **(3,2)**
+
+---
+
+**Step 2: Move Right**  
+From (3,2) → (3,3)  
+→ **(3,3)**
+
+---
+
+**Step 3: Move Left**  
+From (3,3) → (3,2)  
+→ **(3,2)**
+
+---
+
+**Step 4: Move Right**  
+From (3,2) → (3,3)  
+→ **(3,3)**
+
+---
+
+**Step 5: Move Up**  
+From (3,3) → (2,3)  
+→ **(2,3)**
+
+---
+
+**Step 6: Move Right**  
+From (2,3) → (2,4)  
+→ **(2,4)**
+
+---
+
+### Final position: **(2,4)**
+
+✅ Answer: **2,4**
+
+**2,4**",1,330,
+plan-25,"We start at **row 3, column 3**.
+
+Let's follow the movement step by step:
+
+1. **Move one cell down**  
+   - From (3,3) → (4,3)  
+   - Row: 4, Column: 3
+
+2. **Move one cell down**  
+   - From (4,3) → (5,3)  
+   - Row: 5, Column: 3
+
+3. **Move one cell left**  
+   - From (5,3) → (5,2)  
+   - Row: 5, Column: 2
+
+4. **Move one cell left**  
+   - From (5,2) → (5,1)  
+   - Row: 5, Column: 1
+
+5. **Move one cell up**  
+   - From (5,1) → (4,1)  
+   - Row: 4, Column: 1
+
+6. **Move one cell down**  
+   - From (4,1) → (5,1)  
+   - Row: 5, Column: 1
+
+Wait — that's the same as before. Let's double-check the sequence:
+
+> Move one cell down, then one cell down, then one cell left, then one cell left, then one cell up, then one cell down.
+
+So:
+
+1. Down → (3,3) → (4,3)  
+2. Down → (4,3) → (5,3)  
+3. Left → (5,3) → (5,2)  
+4. Left → (5,2) → (5,1)  
+5. Up → (5,1) → (4,1)  
+6. Down → (4,1) → (5,1)
+
+So final position is **(5,1)**
+
+✅ Final row: 5  
+✅ Final column: 1
+
+**Answer: 5,1**",1,415,
+plan-26,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of movements:
+
+1. Move **one cell right**
+2. Move **one cell up**
+3. Move **one cell up**
+4. Move **one cell left**
+5. Move **one cell left**
+6. Move **one cell right**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Right**: (3, 3) → (3, 4)  
+2. **Up**: (3, 4) → (4, 4)  
+3. **Up**: (4, 4) → (5, 4)  
+4. **Left**: (5, 4) → (5, 3)  
+5. **Left**: (5, 3) → (5, 2)  
+6. **Right**: (5, 2) → (5, 3)
+
+Wait — let's double-check the movement sequence:
+
+- Start: (3,3)
+
+1. **Right**: (3,3) → (3,4)  
+2. **Up**: (3,4) → (4,4)  
+3. **Up**: (4,4) → (5,4)  
+4. **Left**: (5,4) → (5,3)  
+5. **Left**: (5,3) → (5,2)  
+6. **Right**: (5,2) → (5,3)
+
+So the final position is **(5,3)**
+
+---
+
+**Final answer:** 5,3
+
+✅ **5,3**",1,385,
+plan-27,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of movements:
+
+1. Move **one cell down**
+2. Move **one cell right**
+3. Move **one cell up**
+4. Move **one cell up**
+5. Move **one cell down**
+6. Move **one cell down**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+1. **Move down** → (3+1, 3) = (4, 3)
+
+2. **Move right** → (4, 3+1) = (4, 4)
+
+3. **Move up** → (4-1, 4) = (3, 4)
+
+4. **Move up** → (3-1, 4) = (2, 4)
+
+5. **Move down** → (2+1, 4) = (3, 4)
+
+6. **Move down** → (3+1, 4) = (4, 4)
+
+---
+
+**Final position:** (4, 4)
+
+---
+
+✅ Answer: **4,4**",1,278,
+plan-28,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. Move **one cell left**
+2. Move **one cell right**
+3. Move **one cell right**
+4. Move **one cell right**
+5. Move **one cell down**
+6. Move **one cell down**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Left**: (3, 3) → (3, 2)  
+2. **Right**: (3, 2) → (3, 3)  
+3. **Right**: (3, 3) → (3, 4)  
+4. **Right**: (3, 4) → (3, 5)  
+5. **Down**: (3, 5) → (4, 5)  
+6. **Down**: (4, 5) → (5, 5)
+
+---
+
+**Final position:** (5, 5)
+
+✅ Answer: **5,5**",1,255,
+plan-29,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of movements:
+
+1. **Move one cell down**  
+2. **Move one cell left**  
+3. **Move one cell right**  
+4. **Move one cell up**  
+5. **Move one cell left**  
+6. **Move one cell left**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+1. **Move down** → (3+1, 3) = **(4, 3)**
+
+2. **Move left** → (4, 3-1) = **(4, 2)**
+
+3. **Move right** → (4, 2+1) = **(4, 3)**
+
+4. **Move up** → (4-1, 3) = **(3, 3)**
+
+5. **Move left** → (3, 3-1) = **(3, 2)**
+
+6. **Move left** → (3, 2-1) = **(3, 1)**
+
+---
+
+**Final position:** (3, 1)
+
+✅ Answer: **3,1**",1,290,
+plan-30,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of moves:
+
+1. **Move one cell up**  
+2. **Move one cell down**  
+3. **Move one cell right**  
+4. **Move one cell left**  
+5. **Move one cell right**  
+6. **Move one cell right**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+1. **Move up** → (3-1, 3) = (2, 3)  
+2. **Move down** → (2+1, 3) = (3, 3)  
+3. **Move right** → (3, 3+1) = (3, 4)  
+4. **Move left** → (3, 4-1) = (3, 3)  
+5. **Move right** → (3, 3+1) = (3, 4)  
+6. **Move right** → (3, 4+1) = (3, 5)
+
+---
+
+Now, the final position is **(3, 5)**.
+
+✅ Final row: 3  
+✅ Final column: 5
+
+**Answer:** 3,5",1,300,
+plan-31,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to move according to the following sequence:
+
+1. Move **one cell right**
+2. Move **one cell left**
+3. Move **one cell left**
+4. Move **one cell left**
+5. Move **one cell up**
+6. Move **one cell up**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Right**: (3, 3) → (3, 4)  
+2. **Left**: (3, 4) → (3, 3)  
+3. **Left**: (3, 3) → (3, 2)  
+4. **Left**: (3, 2) → (3, 1)  
+5. **Up**: (3, 1) → (2, 1)  
+6. **Up**: (2, 1) → (1, 1)
+
+---
+
+**Final position:** (1, 1)
+
+✅ Answer: **1,1**",1,258,
+direct-0-0,7,1,1,facad04ab591f75f3d8a72429f90c2f56fc3277ba7c6cfe34cb3ff9489d535af
+direct-0-1,7,1,1,1b9af6220f16cc84ce7ff2e0e503273e6a69fe77bac6d88dddca4c26271cdb7d
+direct-1-0,2,1,1,90062d77940e6bfde3276b23cfbe127a9b127e472c7763594332ab501a000c1d
+direct-1-1,2,1,1,f37af1bc142b2e16b1000018330465918419660689985ddb4ccc590dcb3e6950
+direct-2-0,3,1,1,cdea070ff7f6bd8e17bc1090a98d289eb3b871475bff980591710e8ba535ab9a
+direct-2-1,3,1,1,4db28ea97c22558cb088bf5a27f78ea038eb5bef6bd761031f64304f8635e0f0
+direct-3-0,2,1,1,21d84e26246b134ee3257feb8a1cc8e072d0fe549ea173dd7d9d2897bb8821cb
+direct-3-1,2,1,1,40bb1660523e8ba7b185592e2c8932f66726b7684bdf5d2a1b96509dc52f3623
+direct-4-0,9,1,1,0ef3acec696a532e16495af5067259e9a515efbf673a877440a6d75106c06a3a
+direct-4-1,9,1,1,19b29e59656cc8d434b9354568e4cc22d7955ad4afb3a18b3f9d9e071c15bc91
+direct-5-0,7,1,1,5e1dfeb028055bad8bcb8de26fbcf61fe62c67128818950a0484b5439e813625
+direct-5-1,7,1,1,552001eec982e0b1e26e6b2c92ad97781ad941abd44d2348465a5084fb883b73
+direct-6-0,5,1,1,98209f514c3ab6f30140fd475fbc076693cfcfd9e0a37e6c9219fcee8a8263e0
+direct-6-1,5,1,1,cc13bcccbbc634854de41292d5f2c29ad2e2cd252d4bd01e48fab6df2844a4b6
+direct-7-0,2,1,1,d1939265357a2ecf85d74252b43228a9ac13ff8891dcdfc66f9c4da8f7917a5d
+direct-7-1,2,1,1,f894f34faae8ca75b5f4a1d015b9133e9886ac834e4c8650f7e209c42194f92b
+direct-8-0,7,1,1,56c3272f42248df49556d1cf3bb8b5ceb3a634abc5051edab69fc3bd6834a3b7
+direct-8-1,7,1,1,a49f942727249c3dbd02f8d6d9bd4f781806ca047f1428d4485ef173438efa0a
+direct-9-0,6,1,1,495c4b9c13dc7e8dcdff4caf7ba2be3f4b2d9f9a88fd09c93caa4170c756ae4e
+direct-9-1,6,1,1,2b364f1b1538b0dd316c4011dcf77b5b28f9dbe8c64d1d9b3b1575640c6421e9
+direct-10-0,2,1,1,e01e2538bd0fbb830a075639d88c3343f5b53755d8e5ca96df0fab6da6d4ee63
+direct-10-1,2,1,1,a8de81db2a8555cfadd749166c1cce2c73c3dcc66702870fdffc2d92bddc31a4
+direct-11-0,5,1,1,8951a57d2a3d3c7433ce8be674ba9cd0c569bff39ba9bce44f0ed58e17c34167
+direct-11-1,5,1,1,ab2a8c2136f12bdfc1a6914a2a0d63497b33b9f9ad57862afd5c6595f5eebe43
+direct-12-0,2,1,1,0dcf0ae27bcceaeb2b750e832ce7cf6f3b839d216f58d2247f63e686b1eb2f25
+direct-12-1,3,1,1,ef5adbbf3490d5da5fcbca7a9ead8211d44e1cb74821af86328388afdc55dd81
+direct-13-0,4,1,1,d6b99a5cbe3fdb71e14310bc0538d20cdf7da4ed6d48f7756cf40af5c29f00c6
+direct-13-1,4,1,1,26dcee968def44f1361a9cf3341f6850da8d6b66df070be57c8d2f1e3ad8df8e
+direct-14-0,6,1,1,2339012895a65fa399fbd8c55f257ef632155fdf56e301e54fbcc9ec4c57101c
+direct-14-1,6,1,1,28ba91feac347f27967979e090f76b72595e5d12c3d0b23ea1156217cbb94852
+direct-15-0,9,1,1,9ceef0c54a2efdc2a8588c1367b8888b1348a86c845d3cde0bff8b898a1522fb
+direct-15-1,9,1,1,b83467f94c8929e1bc2591581f3365c17d6ad515d161449a8f081d8e7d2d01fa
+direct-16-0,2,1,1,9f1c890de2b0c08bb142d31d25b347667f5b4ce37f3ec2ec3cef82b4efb6af73
+direct-16-1,2,1,1,05ea1f947a7b13f19983728949280983df36fffcba6ec5455a3d89ac3bf1aeb2
+direct-17-0,5,1,1,55f102fe53df0fe1ec378b435f7a8c649f0412b4779094dad5ee8405eebb1f2b
+direct-17-1,5,1,1,99268e5f2c151c8cb884480ddeb056c43cb09d4fe0490c1683441ab842852df4
+direct-18-0,1,1,1,2552e396bfb5b3c04e6d85eccbae7120e41f23c0c262cadd3606239c18415f0b
+direct-18-1,3,1,1,986606ec12103437d0fbfd406ae465e54469d691013680baabb16607fcda1d0d
+direct-19-0,7,1,1,c263692a0e466faf1516fc4a2d5659d538bd6d36f983dc9383a6446585322e41
+direct-19-1,7,1,1,814d95872565b8d0e127e2f25b6d60402157a66b078fd3dc03c6c2a794ea9d99
+direct-20-0,6,1,1,9faa7f5c7bf46c43693eae3614784b45929861bc13ada6ec42f6b9d3a8a4eed7
+direct-20-1,6,1,1,cbd0487cb790972dc0f803a6e1bea370d41e9baed66848ca5ef2ac53ec9d080d
+direct-21-0,0,1,1,b5b0682607bfaa5a494789992e92dcc7a673bb253529ddcbbd6b5c6d965967a7
+direct-21-1,0,1,1,76891ff57350ad3380655b4a520bd9d0c06f61f2ec5ce16f182e8e2a30ac7c47
+direct-22-0,6,1,1,3d9c7b969da91d0f9fd5ac562b02ce6129d905117ffcb35c3d25eeb52b8065db
+direct-22-1,6,1,1,a26e523f1a8300f896562e5f64d81479c6ddd80def34242b27a3bc0845c3a707
+direct-23-0,2,1,1,6a78e91c34522bf9357bacae42b279e5603084cc444619641c165898e092d4d0
+direct-23-1,2,1,1,f5cb3bdd911f8023bd4e9f06a2f96204031390301d3f498cc841abc1b815ef86
+direct-24-0,2,1,1,91ebb87218e2cb2aecd95fd2c895e162a44dc8970e53c2c114400c228fea837a
+direct-24-1,2,1,1,7b9ad54f2485b3d0fe0aef102159ba236b787d347a2af3f8d8e5b65670c29084
+direct-25-0,2,1,1,e6190764fd643f9ca56a2c58a8ec85dd8d9a4627999a3ed587ffdc94c98c5270
+direct-25-1,2,1,1,f8a6873965807a48d34a812108268c2da40e28aeeae1fec6c7a262bb6708bf83
+direct-26-0,8,1,1,380478953a06bcd22da6e4085b0067d38820801b84f978cc3b162b7f4ac876bc
+direct-26-1,8,1,1,2d9c1eff7182f382500dd31de56c62db7a093f35ac106fe4d45010ef23574f20
+direct-27-0,6,1,1,4900fb5485a4a8cbd5d9a9cbedbf38f5fd2ec09961f154ea4997ec4359c19815
+direct-27-1,6,1,1,1debfce16eb6b4559d3adabae693025f58b7e9e158c30830245f0acc72becaff
+direct-28-0,1,1,1,e5f7bacf6856f832f69f1cb9108d571adc8dd8032fa9c4c0cfdd3996b81d32dc
+direct-28-1,3,1,1,fc11184b538bfdeabfd3aeadff2cd721122cb61b44bc43a58120539055176f5c
+direct-29-0,3,1,1,36c65ed6167e7c358d13d47fdfd7117facbe91f587e50280de75f3d6ea7ba036
+direct-29-1,3,1,1,e0855ee4a8eecad15d710615ec66a3228df64e850fdcec765fbc904395308eb9
+direct-30-0,9,1,1,77b33bfb3a32d59b066949b2db437afacdebf1e91aea46f0c31ed3bf59dd7eaa
+direct-30-1,9,1,1,f46d1e5e44aa9aff3d0f0217c45a08a1806f4c8ece045b16532eecf5251f0a3c
+direct-31-0,5,1,1,34b6e16ab0a3d3892a34e8297c4b6b282ab27e8a751b6b0b2e7007cdb4306acc
+direct-31-1,8,1,1,62552626039dded88c53317c9ee5965ed012f783761efe733fe7ac19ed75e2ca
+planned-1-0,8,1,1,895b10a82beffa9f9dc472d0a0b53a0d80accafe8fcfe2a898c20246c81dc360
+planned-1-1,4,1,1,c86f7a5c48aad6a117a4d045c0fc866f0ffff78f478a782c23720e416916fed3
+planned-3-0,4,1,1,4cfc314b86f71ce849535ed489043dd0be1acc5aa88633d813279ad31b6e599a
+planned-3-1,7,1,1,7a76f6dd55b6548ec11ccdc1f39f3c9661feb97eba86e0152e862348294f342f
+planned-4-0,7,1,1,71a52a0c760c77e5c00eaa44e4c6a39429dee101e4e5e3572595360917b9c471
+planned-4-1,6,1,1,a5424978aa4382658b2c1927f22299fb0163a8029ad87c16a1960043e76cc147
+planned-5-0,5,1,1,cfc645d4d1163a618eb85188a80a5c8f8ab926d7020c9961b77e93ac24baf58f
+planned-5-1,9,1,1,aeaf690b3021f59a470ede81650b68afc3c08953c1d7d9986377f3a3a57d9816
+planned-6-0,0,1,1,b75882a301ceb3c371f6b13f485c7e62e4f653c96d681d3a529c78dcf7ded80d
+planned-6-1,2,1,1,affe190ec5ac0b4701b5b19820699fa1865939b8cd9932198be1edffdcc6e2d2
+planned-7-0,0,1,1,67cd8e950fd9b8f281f459fdcef43dd434835a89ab4834b643c640517b6ade56
+planned-7-1,3,1,1,3121aba46bd7e31c11819ebe781c75ae34cb5669c06bf70f45c5920d5ee15c41
+planned-8-0,0,1,1,dd8dad5aba33700ff316320259e929a694317aa6a664d44a783123ebfe97c8d3
+planned-8-1,4,1,1,73988d439c2ad22510ec4260a74c84a4150b3cff4465803ea2414be12dfd03c9
+planned-9-0,4,1,1,0fcd7c27bcd3f79434ebcdf04b19d4e24f258a3f897aa8f3cf32c505d4256fcd
+planned-9-1,2,1,1,dea1c51fc3253c70c99dea6b9a4fa327c4693f500fde615903629a2aa71378ef
+planned-11-0,4,1,1,7ae7bdb19e6eb7ccf5833559698d1e78b0fc4a956df2c8d4c0b1691efcceb65f
+planned-11-1,3,1,1,3ce1a379a3b3b06d9cd56cd616f86f5e73dc9b71f0726eea0f05078172290153
+planned-12-0,7,1,1,f3b602a71c9ddb861d483a366d331b89b181fc7ae77c025c1b56296276bd6f4a
+planned-12-1,8,1,1,545dc6f9e0a428a4e70e34dc0746a87732a891577c90db49f00e7481c6d5b749
+planned-13-0,4,1,1,b6f656a142450e921fbfd52aa91ab294a344f0a63f56d10e793c08129ff7be4a
+planned-13-1,4,1,1,b6f656a142450e921fbfd52aa91ab294a344f0a63f56d10e793c08129ff7be4a
+planned-14-0,7,1,1,41262b907f603c6c4fa762dd7b92dbf3fadb48940b53e4c8275e665a029a31f8
+planned-14-1,3,1,1,41c25054b6c466813ddd9f551166e0cdfa2de83dc8a0f231540a8518e233b2db
+planned-15-0,6,1,1,d8f16d53ab9b87f65113cd17c5ceb4d2dbf5ef12ca1b6daf16ebe74933bfc32f
+planned-15-1,7,1,1,01bf0660fc324d3e40a3ab6cda86b37f7d4d7521b90b508856c10841516a3543
+planned-16-0,7,1,1,6ce4855ee637ccf890562e81cade23c07b9bea0ccbfacf46a8a668f8aec29193
+planned-16-1,6,1,1,f299a4a4b8e7998a2be649ad49dd0131c1161219426102b300514d909a5dd07a
+planned-17-0,9,1,1,8df651f9b1fb4bb4fec581e80cbde72a3ffb69491f20946b5c611701f99ebda3
+planned-17-1,2,1,1,04ed02ab27a24eabd9c78390597b0d51c23a7b2242417bd2e3b11509a2a05c31
+planned-18-0,9,1,1,9e13481e3eefe1c4ae939185916d23c527297f282edb9ac4074171b9d393715a
+planned-18-1,3,1,1,26329d515994c59a28c2c2cc376dd901c96de08d36058f831a8435fdcfba3ece
+planned-19-0,2,1,1,df2983de51b6453ea59ccb46eb6ad8c4af67b35d1a702938436a105cb19ea7a1
+planned-19-1,9,1,1,9642eae2410aed1fe41a5807a7f4cc69eb26982f25641955eaeac710535052e7
+planned-20-0,2,1,1,5eaadfd20f4bafe18963961868c9c5a092f50b606c9a725fe7b4629c86a1a762
+planned-20-1,7,1,1,c6dc0bca9a0c0ebf490b3a6a7017a63a4b6e8561de60b09b4974a3d765557c8e
+planned-21-0,9,1,1,6e9da73343b44b2fd6c9b7c30c3f37beaba69fcbd7aa7fda573a4ae9dc768376
+planned-21-1,4,1,1,b3743d5ec06c969c7941e181e79d22a1cdbd95b1b5290ecec7789f66c5666cfe
+planned-22-0,4,1,1,4b1370d2676108c9d4deca06026be171457a215e08877b6d55938c49fe8528ab
+planned-22-1,3,1,1,0cc24bb2d456722dad8fa26743b65a219d64b6133e77a987fc88cdca4b640bb2
+planned-24-0,6,1,1,069814f8f2042699dab64da1bc60ab95a5f8c71867709f07e1087063af7c489a
+planned-24-1,8,1,1,c6f81e43251d0c8497462af227e4686a0f2ce37048514755141b6d8b2569e5a5
+planned-25-0,8,1,1,f9d8e32af75267f7dfe31cb80b70c60eeaa5d255bb1f9ce8c02eb813b3d962bf
+planned-25-1,6,1,1,e7bf020d149470ea3c70211b0caf220a926463611212a298fba3a7d4a83a3a3a
+planned-26-0,7,1,1,a48c9d384536a36b4ccd2f29f5dc956c3ed354814ff4cd5ca4305760efe1f401
+planned-26-1,7,1,1,a48c9d384536a36b4ccd2f29f5dc956c3ed354814ff4cd5ca4305760efe1f401
+planned-27-0,1,1,1,1fc95133a3d608c76b2e55bebba2f07015f0eb8e270471f738992752208342ec
+planned-27-1,7,1,1,25eeb33e151dd8a37a0d35999ba60d2979280295b2627e659f1bc0dc0a5c6695
+planned-28-0,1,1,1,3cfb17fa58c81eab503eef0f1b591ca7da4ba1f0f4498a29d4f32bdebd20f33a
+planned-28-1,3,1,1,eb6aa8d2a7db735ab0dfc10377c58eb5c923cbc35cd2e4dc0849d35434b1ab74
+planned-29-0,7,1,1,036c01c3f23ae70eeafa2a435403357fe12e87cb5b2b2b280a3e513aa2d0009a
+planned-29-1,4,1,1,16f5d7e9d0e465689168224acd5c0b85b8db04ad7010b01353b05ed4bee811ec
+planned-30-0,5,1,1,a7d3c4f8a5cc9af1e3c7cf5a81c34bd9dd1f89f78d644f744201d741a8652fcc
+planned-30-1,3,1,1,924b6488a7ab883e3d52b31e35b8f1a55c855dbcd5f3000a1377fe26d1fa601a
+planned-31-0,6,1,1,9faa7b61fa96e7a1d75be0e96be2d2f5a670946fefda3a87a90bcda9461a80c0
+planned-31-1,9,1,1,a649bcd784a914cfcaeb49a1c0d5f7e74b786aa2664fdc15136b029cf5d37c47
+opposite-1-0,7,1,1,8abff61ac492282ec2e4a7b7b8b2edc424eaf1bc11a23f264507bac690724998
+opposite-1-1,7,1,1,8abff61ac492282ec2e4a7b7b8b2edc424eaf1bc11a23f264507bac690724998
+opposite-3-0,8,1,1,642cb5b3216ee294050b67646e0f348b742a33261ee4e9d304b12e39db43eefd
+opposite-3-1,8,1,1,642cb5b3216ee294050b67646e0f348b742a33261ee4e9d304b12e39db43eefd
+opposite-4-0,2,1,1,7c3b7003e340c200cf882f398bc2b50a0a4feb449803636b3d61ebd2802d5599
+opposite-4-1,2,1,1,7c3b7003e340c200cf882f398bc2b50a0a4feb449803636b3d61ebd2802d5599
+opposite-5-0,6,1,1,eeb22e44fe11575b72cdd6ce12b6c5516af4080425e25f0f1df69c79a8f79da7
+opposite-5-1,6,1,1,eeb22e44fe11575b72cdd6ce12b6c5516af4080425e25f0f1df69c79a8f79da7
+opposite-6-0,4,1,1,989bf63fcc14d160b031336cc1e4bbd76809d017976b0280d4ab194ca30839af
+opposite-6-1,4,1,1,989bf63fcc14d160b031336cc1e4bbd76809d017976b0280d4ab194ca30839af
+opposite-7-0,7,1,1,63c79f9e83c86da3c50068477259539e8e12431be0972797cb5557bc28848d40
+opposite-7-1,7,1,1,63c79f9e83c86da3c50068477259539e8e12431be0972797cb5557bc28848d40
+opposite-8-0,2,1,1,e1a575ee5cfd7ff44b4e36d2601f5d395906ccc6d46025277426395ff51dd49b
+opposite-8-1,2,1,1,e1a575ee5cfd7ff44b4e36d2601f5d395906ccc6d46025277426395ff51dd49b
+opposite-9-0,7,1,1,152aa6e50a5df47c10f4aa52e411a2d1a8657d9530b81e56e535afc9fc832280
+opposite-9-1,7,1,1,152aa6e50a5df47c10f4aa52e411a2d1a8657d9530b81e56e535afc9fc832280
+opposite-11-0,8,1,1,37ad8df2f788c63cabda9f160f4fed6472d5ec50120f9cb539492618b5c7590f
+opposite-11-1,8,1,1,37ad8df2f788c63cabda9f160f4fed6472d5ec50120f9cb539492618b5c7590f
+opposite-12-0,6,1,1,aa008471cf81f16b2ec7aa1a503e010fcd2af2a0d658fd70d58b4aba9d1775b2
+opposite-12-1,6,1,1,aa008471cf81f16b2ec7aa1a503e010fcd2af2a0d658fd70d58b4aba9d1775b2
+opposite-13-0,8,1,1,6a9d60089e66fde9bb495f6553e4363494366d0aaf4df59b4e38135060879f5f
+opposite-13-1,8,1,1,6a9d60089e66fde9bb495f6553e4363494366d0aaf4df59b4e38135060879f5f
+opposite-14-0,9,1,1,5bf452a63f5405a09f63fcce1355047361f238ff073b06f9b1903f9e36ee8d12
+opposite-14-1,9,1,1,5bf452a63f5405a09f63fcce1355047361f238ff073b06f9b1903f9e36ee8d12
+opposite-15-0,4,1,1,4b311a8096205d6331fb6efeac372e5863952c4b99f557b370427931f392d7a1
+opposite-15-1,4,1,1,4b311a8096205d6331fb6efeac372e5863952c4b99f557b370427931f392d7a1
+opposite-16-0,3,1,1,4d6479d532cf25c3352193cdab15425d4f86b621efc79fd80ac23805ef87141c
+opposite-16-1,3,1,1,4d6479d532cf25c3352193cdab15425d4f86b621efc79fd80ac23805ef87141c
+opposite-17-0,8,1,1,623200aba748ce4d4ede08c40dd4a487bd4be082b8a732927b27bc62618a8ee3
+opposite-17-1,8,1,1,623200aba748ce4d4ede08c40dd4a487bd4be082b8a732927b27bc62618a8ee3
+opposite-18-0,6,1,1,b0b30df54731b9d527bfe799a0a8337f920ad9a79afe4dc683b44ee7af2c6e75
+opposite-18-1,6,1,1,b0b30df54731b9d527bfe799a0a8337f920ad9a79afe4dc683b44ee7af2c6e75
+opposite-19-0,6,1,1,5924c3ff6f3c83d905f7f1e8af8e4142c0703a7499086a2205493d1dff4d4da7
+opposite-19-1,6,1,1,5924c3ff6f3c83d905f7f1e8af8e4142c0703a7499086a2205493d1dff4d4da7
+opposite-20-0,4,1,1,98eb838f5b2b0dde6c2c816f6088eadaa3b3b473add740e31f4aae0b9c5c5062
+opposite-20-1,4,1,1,98eb838f5b2b0dde6c2c816f6088eadaa3b3b473add740e31f4aae0b9c5c5062
+opposite-21-0,7,1,1,90d546fe5b5541bb2f5c049429015f4187bd5decce978c8a8f4440339f1ddff9
+opposite-21-1,7,1,1,90d546fe5b5541bb2f5c049429015f4187bd5decce978c8a8f4440339f1ddff9
+opposite-22-0,1,1,1,679e2b7ab880fceb05e6b8f331e9fba018a6554e5f7a5c99f70bb9f1a89af3ae
+opposite-22-1,1,1,1,679e2b7ab880fceb05e6b8f331e9fba018a6554e5f7a5c99f70bb9f1a89af3ae
+opposite-24-0,1,1,1,d4c70c321db453dadb356d351c2a9552df40ba2dd6c5de410bcd384099489e8e
+opposite-24-1,1,1,1,d4c70c321db453dadb356d351c2a9552df40ba2dd6c5de410bcd384099489e8e
+opposite-25-0,3,1,1,1a20598c5ad50fd725086ac2956252f8b637ac45e6f1b232967cda8b64db8202
+opposite-25-1,3,1,1,1a20598c5ad50fd725086ac2956252f8b637ac45e6f1b232967cda8b64db8202
+opposite-26-0,4,1,1,70490cfb31b6b4efbbd4a1203ef0f6a28bf5ada70fd8d32004d7d92fcf346b6a
+opposite-26-1,9,1,1,b2366843ae9a0ddbb2c76b53a509f6b87939d30fe2b6921ad6c397c68cd39cb0
+opposite-27-0,2,1,1,2366e41273ace02eaecbf5e71dab3b3a4bd768facfa3363380f6de60c43c22a4
+opposite-27-1,2,1,1,2366e41273ace02eaecbf5e71dab3b3a4bd768facfa3363380f6de60c43c22a4
+opposite-28-0,0,1,1,78c6fdf2d0f156974d6302f08311c3b843e43a8a8183e3fc8d24562949c48ea0
+opposite-28-1,0,1,1,78c6fdf2d0f156974d6302f08311c3b843e43a8a8183e3fc8d24562949c48ea0
+opposite-29-0,5,1,1,1e95a1685455c0da1628acb22b331a7fd2cd0dd13d8bc9a4155c9cba2d0f5371
+opposite-29-1,5,1,1,1e95a1685455c0da1628acb22b331a7fd2cd0dd13d8bc9a4155c9cba2d0f5371
+opposite-30-0,7,1,1,2b29f3f74dc14ece97c81318879df5964ab3d54a36677bca81fa507e2b4d9790
+opposite-30-1,7,1,1,2b29f3f74dc14ece97c81318879df5964ab3d54a36677bca81fa507e2b4d9790
+opposite-31-0,7,1,1,f0a308760c995d587ebd1ab1bda63f8c18ec5283f2067f59fe96b8c7846106b7
+opposite-31-1,7,1,1,f0a308760c995d587ebd1ab1bda63f8c18ec5283f2067f59fe96b8c7846106b7

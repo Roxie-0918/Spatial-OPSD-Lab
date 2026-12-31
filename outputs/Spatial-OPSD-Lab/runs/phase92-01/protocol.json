@@ -1,0 +1,17 @@
+{
+  "seeds": [
+    "913",
+    "916",
+    "917"
+  ],
+  "fresh_seed": 9201,
+  "fresh_pairs": 40,
+  "primary": "fresh: both commuted instructions correct on the same board",
+  "secondary": "all four answers correct (two boards by two equivalent instructions)",
+  "intervention": "reverse the student moves for variant 1 only; no change to teacher",
+  "checkpoint": "final step 120 for every seed; no selection",
+  "split": "4b98756ebcf7530a36c9d36d487cd9bc191e304d60ab892ff299bc859341d9df",
+  "source": "73a7bac28a70a997675cb24eb3f5401e69c3dd95c7c3c0aa3c46db4fa6bff71d",
+  "script": "8ca4fe22e7e0f1348cf64c0d70284215dd1096092ad5d3b2d5d51720f09e6dcc",
+  "training_code": "9fc120d33d26987a149f12af1645c56d50926e0acd5eaedc032019e181c220c8"
+}

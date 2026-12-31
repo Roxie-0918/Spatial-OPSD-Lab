@@ -1,0 +1,11 @@
+{
+  "key": "spatial-913",
+  "protocol": "43676852e6f0aee68beb68ef831bf1f16f2f678604a27c675baaf98bcb6d301b",
+  "initial": "7a0e1f7cb9aa26f7ff66669977bf1badadc96b9ab41f224513e15d8dfa38f5e2",
+  "weights": "d1fc46dc1e92d2fb972d0d5cac259f45a85e94a3fa8979ca870620ce73e41334",
+  "steps": "2f25dc0ea9a47aced9fa7947dffba325c9c0372897ecd76956ff5458b4836cf5",
+  "drift": 0.0,
+  "adapter": "da1b015d56bc0676b8db79b138894665fd54ca80d22525cdaf1919353fe9b700",
+  "seconds": 14.328000000001339,
+  "peak": 4.460518836975098
+}

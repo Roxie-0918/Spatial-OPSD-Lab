@@ -1,0 +1,20 @@
+{
+  "seeds": [
+    "913",
+    "916",
+    "917"
+  ],
+  "test_seed": 9301,
+  "pairs": 80,
+  "steps": 120,
+  "boards_per_update": 2,
+  "responses_per_update": 4,
+  "primary": "both equivalent orders correct on the same unseen board",
+  "secondary": "all four responses correct per swapped board pair; paraphrase and gray",
+  "exposure": "two orders per board, twice the trajectories, unchanged optimizer step count",
+  "selection": "final only, identical seed, training images, pair scheduling and teacher",
+  "script": "0a5f720432434570abd7274d8d545a808896c485d329c5b0bef88e0bc4d1383f",
+  "split": "e7a8bfc0d1d8e8b89945259c8eb63cc5604dc7675eca27ebef746bb19ee2a246",
+  "source": "73a7bac28a70a997675cb24eb3f5401e69c3dd95c7c3c0aa3c46db4fa6bff71d",
+  "mixed": "4b98756ebcf7530a36c9d36d487cd9bc191e304d60ab892ff299bc859341d9df"
+}

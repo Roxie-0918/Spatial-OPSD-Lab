@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NYU · 首个回答 token</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f4;color:#193036;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1090px;margin:auto;padding:32px 20px}h1{font-size:29px;margin:0 0 16px}h2{font-size:19px;margin:0 0 12px}small,p{color:#486065}small{font-size:14px}
+header,.legend,.tools,.stats{display:flex;align-items:center;flex-wrap:wrap;gap:12px}header{justify-content:space-between}
+select{max-width:100%;font:inherit;background:white;border:1px solid #bacbcc;border-radius:7px;padding:7px}
+.grid{display:grid;grid-template-columns:38% 1fr;gap:16px;margin:20px 0}
+section{background:white;border:1px solid #dfe6e3;padding:20px;border-radius:14px}img{width:100%;border-radius:7px}
+.bar{background:#e1e5e6;display:flex;height:18px;overflow:hidden;border-radius:4px;margin:6px 0 16px}
+.a{background:#00756c}.b{background:#6550af}.legend b{font-size:14px;border-radius:5px;color:white;padding:3px 10px}
+.row{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.row strong{font-size:15px}.legend{margin-bottom:16px}.stats div{flex:1;min-width:145px;padding:12px;background:#eef5f2;border-radius:8px}
+.stats b{display:block;font-size:24px;font-weight:600;font-variant-numeric:tabular-nums}p{margin-bottom:0}
+@media(max-width:800px){.grid{grid-template-columns:1fr}section{padding:14px}main{padding:16px}}
+</style>
+<main>
+<header><small>PHASE 4.4　 /　 NYU Depth V2</small><small>Qwen3-VL-2B-Instruct　·　开发集　·　仅推理</small></header>
+<h1>深度提示如何影响第一个回答 token？</h1>
+<div class="tools"><label>场景 <select id="scene"></select></label><label>排列 <select id="order"></select></label></div>
+<div class="grid">
+<section><img id="rgb" alt="NYU 室内场景"><h2>哪个物体沿相机视轴更近？</h2>
+<div id="answers"></div><p id="truth"></p><small id="hint"></small></section>
+<section><h2>模型对 A、B 的预测概率</h2>
+<div class="legend"><b class="a" id="optA"></b><b class="b" id="optB"></b><small>灰色为其他 token</small></div>
+<div id="bars"></div><small>每一行都用完整词表计算。标为平局时，两个字母的概率完全相等。显示值保留三位小数。</small></section>
+</div>
+<section><h2 id="result"></h2>
+<label>跟踪目标 <select id="target"><option value="gold">正确字母</option><option value="student_token">学生输出的字母</option></select></label>
+<div style="height:14px"></div>
+<div class="stats"><div>Δvis · 原图减灰图<b id="vis"></b></div><div>Δpriv · 真实深度减原图<b id="priv"></b></div><div>全词表反向 KL<b id="kl"></b></div></div>
+<p id="why"></p><small>两个 Δ 都是自然对数概率之差。反向 KL 衡量首个回答位置上学生与教师的分布差异，与跟踪哪个字母无关。教师和学生使用同一份权重。</small></section>
+</main>
+<script>
+const [cases,orders,labels]=__DATA__;
+const el=id=>document.getElementById(id);
+Object.keys(cases).forEach(k=>el("scene").add(new Option(k,k)));
+orders.forEach((name,i)=>el("order").add(new Option(name,i)));
+const pct=x=>(100*x).toFixed(3)+"%";
+function render(){
+ const entry=cases[el("scene").value], i=+el("order").value, r=entry.orders[i];
+ const opts=entry.meta.options.slice();
+ if(i) opts.reverse();
+ el("rgb").src="../"+entry.meta.image;
+ el("answers").textContent=opts.map((o,j)=>"AB"[j]+". "+o.name+"（"+o.depth_m.toFixed(3)+" m）").join("　");
+ el("truth").textContent="正确选项 "+r.gold+" · "+opts["AB".indexOf(r.gold)].name;
+ el("hint").textContent="上面列出真实深度中位数。深度提示按 "+(i===1?"B、A":"A、B")+" 的顺序给出。交换深度组故意对调两个数值。";
+ el("optA").textContent="A · "+opts[0].name;
+ el("optB").textContent="B · "+opts[1].name;
+ const bars=el("bars"); bars.replaceChildren();
+ for(const [m,label] of Object.entries(labels)){
+  const a=r[m+"_p_A"], b=r[m+"_p_B"], row=document.createElement("div"), bar=document.createElement("div");
+  row.className="row"; bar.className="bar";
+  const title=document.createElement("strong"); title.textContent=label+(a===b?" · 平局":"");
+  row.append(title,"A "+pct(a)+"　 B "+pct(b));
+  for(const [cls,x] of [["a",a],["b",b]]){
+   const segment=document.createElement("span"); segment.className=cls; segment.style.width=100*x+"%";bar.append(segment);
+  }
+  bar.title="其他 token "+pct(r[m+"_p_other"]); bars.append(row,bar);
+ }
+ const key=el("target").value, token=r[key], suffix=key==="gold"?"_gold":"";
+ el("result").textContent="学生选 "+r.plain_top+"，教师选 "+r.privileged_top+"，正确选项为 "+r.gold;
+ for(const x of ["vis","priv"])el(x).textContent=r["delta_"+x+suffix].toFixed(4);
+ el("kl").textContent=r.reverse_kl.toPrecision(5);
+ el("why").textContent="跟踪 "+token+" 时，灰图下的概率为 "+pct(r["gray_p_"+token])+"，看原图后为 "+pct(r["plain_p_"+token])+"，加入真实深度后为 "+pct(r["privileged_p_"+token])+"。";
+}
+for(const id of ["scene","order","target"])el(id).onchange=render;
+render();
+</script></html>

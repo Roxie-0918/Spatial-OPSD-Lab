@@ -1,0 +1,20 @@
+{
+  "dataset": "count",
+  "source": {
+    "source": "https://huggingface.co/datasets/vikhyatk/CountBenchQA/resolve/76d600309e9d6147bd3713b4cd431518ac1206c8/data/test-00000-of-00001.parquet",
+    "sha256": "a3345e936f1c78742038c906314fb440a5b8e206d66468a64d3cdb05d81190bd"
+  },
+  "n": 491,
+  "arms": [
+    "base",
+    "step512"
+  ],
+  "adapter": "6c139a1a85b245829ae9619c5015701f5aa022487896483e7ce5b2a2a2312e09",
+  "model": "Qwen3-VL-2B-Instruct",
+  "batch": 4,
+  "gray": 128,
+  "limit": 8,
+  "script_sha256": "7a7cb8f3967efa1bfbc05d6217fd58724f7e07e25a8d8478091fc6cdb6d0aa85",
+  "torch": "2.14.1+cu126",
+  "cuda": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

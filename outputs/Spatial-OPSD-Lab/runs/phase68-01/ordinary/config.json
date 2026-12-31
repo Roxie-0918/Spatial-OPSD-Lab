@@ -1,0 +1,34 @@
+{
+  "model": "D:\\models\\Qwen3-VL-2B-Instruct",
+  "seed": 42,
+  "initial_sha256": "a85ec7271837e793ee328cb21482b2ef769231a240407c71b7eb87c4cc7e1184",
+  "train_sha256": "3e5162672ad04823ded8303598a56ececf2d99faca94b09b338d14fbf632e7fb",
+  "script_sha256": "e43876bebf166bd4fbe4f1b0374e0f490cdf75db4c4cee55f59e37dec9e605c3",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.24.0",
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "last_layers": 4
+  },
+  "lr": 3e-05,
+  "optimizer": "AdamW",
+  "weight_decay": 0,
+  "clip": 1,
+  "max_new_tokens": 12,
+  "scenes_per_step": 4,
+  "orders": [
+    "orig",
+    "swap"
+  ],
+  "rollout": "greedy, EOS excluded",
+  "objective": "mean full-vocabulary reverse KL over generated tokens in the batch",
+  "mode": "letter",
+  "policy": "gate",
+  "updates": 32,
+  "unique_scenes": 24,
+  "selection_sha256": "cecdf4f427f0f98d76f113fa5eab28a4c17659d8ecc4637f4ebdc0476baba90d",
+  "trainer_sha256": "da776d5b700fb3495dab22acb8318069b1147902ce0efeef298550ea57e8db9f",
+  "method": "ordinary"
+}

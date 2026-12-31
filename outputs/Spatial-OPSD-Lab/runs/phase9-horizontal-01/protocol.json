@@ -1,0 +1,27 @@
+{
+  "dataset": "horizontal",
+  "source": {
+    "source": "https://www.kaggle.com/datasets/ultralytics/coco128",
+    "labels": "https://raw.githubusercontent.com/ultralytics/ultralytics/main/ultralytics/cfg/datasets/coco128.yaml",
+    "files": {
+      "coco128-kaggle.zip": "4f299028ca05e4571aa6ea51c2663592e4ce82b4688de76c69da63cac1e2db7d",
+      "coco-names.yaml": "07a083c6edd3098d4c9b7c7e8915c46ccd8dd48c8eb970bfb14d958958392844"
+    },
+    "selection": "one largest eligible unique-category object per image, area >= 3%, |cx-.5| >= .10, min dim >= .09",
+    "units": 1000,
+    "hit": "both axes within 100 units"
+  },
+  "n": 106,
+  "arms": [
+    "base",
+    "step512"
+  ],
+  "adapter": "6c139a1a85b245829ae9619c5015701f5aa022487896483e7ce5b2a2a2312e09",
+  "model": "Qwen3-VL-2B-Instruct",
+  "batch": 4,
+  "gray": 128,
+  "limit": 8,
+  "script_sha256": "7a7cb8f3967efa1bfbc05d6217fd58724f7e07e25a8d8478091fc6cdb6d0aa85",
+  "torch": "2.14.1+cu126",
+  "cuda": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

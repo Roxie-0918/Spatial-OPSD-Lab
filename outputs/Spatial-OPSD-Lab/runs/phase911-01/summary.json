@@ -1,0 +1,1362 @@
+{
+  "arms": {
+    "correction": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 30.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 8.333333333333332,
+        "outer_change": 53.333333333333336,
+        "control_change": 10.0
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 16.666666666666664,
+        "control": 0.4166666666666667,
+        "robust": 0,
+        "target_change": 7.5,
+        "outer_change": 43.75,
+        "control_change": 10.833333333333334
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 2.5,
+        "control": 0,
+        "robust": 0,
+        "target_change": 6.666666666666667,
+        "outer_change": 10.416666666666668,
+        "control_change": 4.583333333333333
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 89.375,
+        "valid_pair": 87.91666666666667,
+        "valid_outer": 85.83333333333333,
+        "outer": 5.416666666666667,
+        "control": 0.4166666666666667,
+        "robust": 0,
+        "target_change": 10.0,
+        "outer_change": 30.0,
+        "control_change": 15.0
+      },
+      "coordinate": {
+        "pair": 29.166666666666668,
+        "original": 34.166666666666664,
+        "edited": 43.75,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 2.5,
+        "control": 0,
+        "robust": 24.583333333333332,
+        "target_change": 52.083333333333336,
+        "outer_change": 19.166666666666668,
+        "control_change": 9.583333333333334
+      }
+    },
+    "base": {
+      "route": {
+        "pair": 0,
+        "original": 1.25,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 17.5,
+        "control": 0,
+        "robust": 0,
+        "target_change": 12.5,
+        "outer_change": 37.5,
+        "control_change": 15.0
+      },
+      "size": {
+        "pair": 0,
+        "original": 1.25,
+        "edited": 0,
+        "valid": 98.4375,
+        "valid_pair": 97.5,
+        "valid_outer": 98.75,
+        "outer": 12.5,
+        "control": 0,
+        "robust": 0,
+        "target_change": 12.5,
+        "outer_change": 31.25,
+        "control_change": 17.5
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 1.25,
+        "control": 0,
+        "robust": 0,
+        "target_change": 7.5,
+        "outer_change": 11.25,
+        "control_change": 3.75
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 74.375,
+        "valid_pair": 66.25,
+        "valid_outer": 68.75,
+        "outer": 1.25,
+        "control": 0,
+        "robust": 0,
+        "target_change": 22.5,
+        "outer_change": 21.25,
+        "control_change": 15.0
+      },
+      "coordinate": {
+        "pair": 33.75,
+        "original": 40.0,
+        "edited": 48.75,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 2.5,
+        "control": 0,
+        "robust": 28.749999999999996,
+        "target_change": 61.25000000000001,
+        "outer_change": 18.75,
+        "control_change": 8.75
+      }
+    }
+  },
+  "by_model": {
+    "base": {
+      "route": {
+        "pair": 0,
+        "original": 1.25,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 17.5,
+        "control": 0,
+        "robust": 0,
+        "target_change": 12.5,
+        "outer_change": 37.5,
+        "control_change": 15.0
+      },
+      "size": {
+        "pair": 0,
+        "original": 1.25,
+        "edited": 0,
+        "valid": 98.4375,
+        "valid_pair": 97.5,
+        "valid_outer": 98.75,
+        "outer": 12.5,
+        "control": 0,
+        "robust": 0,
+        "target_change": 12.5,
+        "outer_change": 31.25,
+        "control_change": 17.5
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 1.25,
+        "control": 0,
+        "robust": 0,
+        "target_change": 7.5,
+        "outer_change": 11.25,
+        "control_change": 3.75
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 74.375,
+        "valid_pair": 66.25,
+        "valid_outer": 68.75,
+        "outer": 1.25,
+        "control": 0,
+        "robust": 0,
+        "target_change": 22.5,
+        "outer_change": 21.25,
+        "control_change": 15.0
+      },
+      "coordinate": {
+        "pair": 33.75,
+        "original": 40.0,
+        "edited": 48.75,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 2.5,
+        "control": 0,
+        "robust": 28.749999999999996,
+        "target_change": 61.25000000000001,
+        "outer_change": 18.75,
+        "control_change": 8.75
+      }
+    },
+    "correction-913": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 33.75,
+        "control": 0,
+        "robust": 0,
+        "target_change": 7.5,
+        "outer_change": 58.75,
+        "control_change": 13.750000000000002
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 17.5,
+        "control": 0,
+        "robust": 0,
+        "target_change": 8.75,
+        "outer_change": 47.5,
+        "control_change": 8.75
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 2.5,
+        "control": 0,
+        "robust": 0,
+        "target_change": 6.25,
+        "outer_change": 8.75,
+        "control_change": 6.25
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 84.0625,
+        "valid_pair": 81.25,
+        "valid_outer": 80.0,
+        "outer": 7.5,
+        "control": 0,
+        "robust": 0,
+        "target_change": 10.0,
+        "outer_change": 30.0,
+        "control_change": 18.75
+      },
+      "coordinate": {
+        "pair": 28.749999999999996,
+        "original": 33.75,
+        "edited": 43.75,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 2.5,
+        "control": 0,
+        "robust": 23.75,
+        "target_change": 52.5,
+        "outer_change": 18.75,
+        "control_change": 11.25
+      }
+    },
+    "correction-916": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 30.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 7.5,
+        "outer_change": 51.24999999999999,
+        "control_change": 7.5
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 17.5,
+        "control": 1.25,
+        "robust": 0,
+        "target_change": 7.5,
+        "outer_change": 45.0,
+        "control_change": 15.0
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 2.5,
+        "control": 0,
+        "robust": 0,
+        "target_change": 7.5,
+        "outer_change": 10.0,
+        "control_change": 2.5
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 90.0,
+        "valid_pair": 88.75,
+        "valid_outer": 86.25,
+        "outer": 3.75,
+        "control": 0,
+        "robust": 0,
+        "target_change": 12.5,
+        "outer_change": 28.749999999999996,
+        "control_change": 11.25
+      },
+      "coordinate": {
+        "pair": 30.0,
+        "original": 35.0,
+        "edited": 43.75,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 2.5,
+        "control": 0,
+        "robust": 25.0,
+        "target_change": 52.5,
+        "outer_change": 20.0,
+        "control_change": 11.25
+      }
+    },
+    "correction-917": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 26.25,
+        "control": 0,
+        "robust": 0,
+        "target_change": 10.0,
+        "outer_change": 50.0,
+        "control_change": 8.75
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 15.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 6.25,
+        "outer_change": 38.75,
+        "control_change": 8.75
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 2.5,
+        "control": 0,
+        "robust": 0,
+        "target_change": 6.25,
+        "outer_change": 12.5,
+        "control_change": 5.0
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 94.0625,
+        "valid_pair": 93.75,
+        "valid_outer": 91.25,
+        "outer": 5.0,
+        "control": 1.25,
+        "robust": 0,
+        "target_change": 7.5,
+        "outer_change": 31.25,
+        "control_change": 15.0
+      },
+      "coordinate": {
+        "pair": 28.749999999999996,
+        "original": 33.75,
+        "edited": 43.75,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 2.5,
+        "control": 0,
+        "robust": 25.0,
+        "target_change": 51.24999999999999,
+        "outer_change": 18.75,
+        "control_change": 6.25
+      }
+    }
+  },
+  "by_path": {
+    "down left": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 6.666666666666667,
+        "outer_change": 20.0,
+        "control_change": 10.0
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 3.3333333333333335,
+        "robust": 0,
+        "target_change": 3.3333333333333335,
+        "outer_change": 13.333333333333334,
+        "control_change": 10.0
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 3.3333333333333335,
+        "outer_change": 10.0,
+        "control_change": 3.3333333333333335
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 98.33333333333333,
+        "valid_pair": 96.66666666666667,
+        "valid_outer": 96.66666666666667,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 3.3333333333333335,
+        "outer_change": 13.333333333333334,
+        "control_change": 6.666666666666667
+      },
+      "coordinate": {
+        "pair": 40.0,
+        "original": 40.0,
+        "edited": 40.0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 40.0,
+        "target_change": 46.666666666666664,
+        "outer_change": 23.333333333333332,
+        "control_change": 3.3333333333333335
+      }
+    },
+    "down right": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 76.66666666666667,
+        "control": 0,
+        "robust": 0,
+        "target_change": 0,
+        "outer_change": 80.0,
+        "control_change": 0
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 16.666666666666664,
+        "control": 0,
+        "robust": 0,
+        "target_change": 16.666666666666664,
+        "outer_change": 60.0,
+        "control_change": 20.0
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 10.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 20.0,
+        "outer_change": 16.666666666666664,
+        "control_change": 13.333333333333334
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 81.66666666666667,
+        "valid_pair": 83.33333333333334,
+        "valid_outer": 76.66666666666667,
+        "outer": 10.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 3.3333333333333335,
+        "outer_change": 30.0,
+        "control_change": 23.333333333333332
+      },
+      "coordinate": {
+        "pair": 20.0,
+        "original": 20.0,
+        "edited": 20.0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 10.0,
+        "control": 0,
+        "robust": 10.0,
+        "target_change": 26.666666666666668,
+        "outer_change": 13.333333333333334,
+        "control_change": 13.333333333333334
+      }
+    },
+    "left down": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 10.0,
+        "outer_change": 23.333333333333332,
+        "control_change": 10.0
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 16.666666666666664,
+        "outer_change": 23.333333333333332,
+        "control_change": 13.333333333333334
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 0,
+        "outer_change": 10.0,
+        "control_change": 0
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 10.0,
+        "outer_change": 23.333333333333332,
+        "control_change": 6.666666666666667
+      },
+      "coordinate": {
+        "pair": 40.0,
+        "original": 50.0,
+        "edited": 60.0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 20.0,
+        "target_change": 70.0,
+        "outer_change": 26.666666666666668,
+        "control_change": 3.3333333333333335
+      }
+    },
+    "left up": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 53.333333333333336,
+        "control": 0,
+        "robust": 0,
+        "target_change": 0,
+        "outer_change": 90.0,
+        "control_change": 6.666666666666667
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 63.33333333333333,
+        "control": 0,
+        "robust": 0,
+        "target_change": 3.3333333333333335,
+        "outer_change": 86.66666666666667,
+        "control_change": 3.3333333333333335
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 13.333333333333334,
+        "outer_change": 10.0,
+        "control_change": 3.3333333333333335
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 83.33333333333334,
+        "valid_pair": 76.66666666666667,
+        "valid_outer": 80.0,
+        "outer": 23.333333333333332,
+        "control": 0,
+        "robust": 0,
+        "target_change": 20.0,
+        "outer_change": 63.33333333333333,
+        "control_change": 23.333333333333332
+      },
+      "coordinate": {
+        "pair": 40.0,
+        "original": 50.0,
+        "edited": 70.0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 36.666666666666664,
+        "target_change": 80.0,
+        "outer_change": 20.0,
+        "control_change": 13.333333333333334
+      }
+    },
+    "right down": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 46.666666666666664,
+        "control": 0,
+        "robust": 0,
+        "target_change": 10.0,
+        "outer_change": 60.0,
+        "control_change": 6.666666666666667
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 3.3333333333333335,
+        "outer_change": 20.0,
+        "control_change": 20.0
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 10.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 0,
+        "outer_change": 10.0,
+        "control_change": 0
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 99.16666666666667,
+        "valid_pair": 100,
+        "valid_outer": 96.66666666666667,
+        "outer": 0,
+        "control": 3.3333333333333335,
+        "robust": 0,
+        "target_change": 13.333333333333334,
+        "outer_change": 13.333333333333334,
+        "control_change": 20.0
+      },
+      "coordinate": {
+        "pair": 0,
+        "original": 0,
+        "edited": 10.0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 10.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 23.333333333333332,
+        "outer_change": 36.666666666666664,
+        "control_change": 16.666666666666664
+      }
+    },
+    "right up": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 3.3333333333333335,
+        "control": 0,
+        "robust": 0,
+        "target_change": 16.666666666666664,
+        "outer_change": 30.0,
+        "control_change": 23.333333333333332
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 10.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 3.3333333333333335,
+        "outer_change": 26.666666666666668,
+        "control_change": 6.666666666666667
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 10.0,
+        "outer_change": 3.3333333333333335,
+        "control_change": 13.333333333333334
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 80.0,
+        "valid_pair": 76.66666666666667,
+        "valid_outer": 76.66666666666667,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 6.666666666666667,
+        "outer_change": 13.333333333333334,
+        "control_change": 10.0
+      },
+      "coordinate": {
+        "pair": 3.3333333333333335,
+        "original": 23.333333333333332,
+        "edited": 20.0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 40.0,
+        "outer_change": 13.333333333333334,
+        "control_change": 26.666666666666668
+      }
+    },
+    "up left": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 40.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 10.0,
+        "outer_change": 80.0,
+        "control_change": 13.333333333333334
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 36.666666666666664,
+        "control": 0,
+        "robust": 0,
+        "target_change": 10.0,
+        "outer_change": 76.66666666666667,
+        "control_change": 10.0
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 3.3333333333333335,
+        "outer_change": 23.333333333333332,
+        "control_change": 3.3333333333333335
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 94.16666666666667,
+        "valid_pair": 96.66666666666667,
+        "valid_outer": 90.0,
+        "outer": 10.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 6.666666666666667,
+        "outer_change": 50.0,
+        "control_change": 16.666666666666664
+      },
+      "coordinate": {
+        "pair": 60.0,
+        "original": 60.0,
+        "edited": 70.0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 60.0,
+        "target_change": 70.0,
+        "outer_change": 10.0,
+        "control_change": 0
+      }
+    },
+    "up right": {
+      "route": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 20.0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 13.333333333333334,
+        "outer_change": 43.333333333333336,
+        "control_change": 10.0
+      },
+      "size": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 6.666666666666667,
+        "control": 0,
+        "robust": 0,
+        "target_change": 3.3333333333333335,
+        "outer_change": 43.333333333333336,
+        "control_change": 3.3333333333333335
+      },
+      "start": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 3.3333333333333335,
+        "outer_change": 0,
+        "control_change": 0
+      },
+      "both": {
+        "pair": 0,
+        "original": 0,
+        "edited": 0,
+        "valid": 78.33333333333333,
+        "valid_pair": 73.33333333333333,
+        "valid_outer": 70.0,
+        "outer": 0,
+        "control": 0,
+        "robust": 0,
+        "target_change": 16.666666666666664,
+        "outer_change": 33.33333333333333,
+        "control_change": 13.333333333333334
+      },
+      "coordinate": {
+        "pair": 30.0,
+        "original": 30.0,
+        "edited": 60.0,
+        "valid": 100,
+        "valid_pair": 100,
+        "valid_outer": 100,
+        "outer": 0,
+        "control": 0,
+        "robust": 30.0,
+        "target_change": 60.0,
+        "outer_change": 10.0,
+        "control_change": 0
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "model": "correction",
+      "condition": "size",
+      "metric": "pair",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction",
+      "condition": "size",
+      "metric": "outer",
+      "delta": -13.33,
+      "low": -22.5,
+      "high": -4.58
+    },
+    {
+      "model": "correction",
+      "condition": "size",
+      "metric": "robust",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction",
+      "condition": "start",
+      "metric": "pair",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction",
+      "condition": "start",
+      "metric": "outer",
+      "delta": -27.5,
+      "low": -36.67,
+      "high": -18.75
+    },
+    {
+      "model": "correction",
+      "condition": "start",
+      "metric": "robust",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction",
+      "condition": "both",
+      "metric": "pair",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction",
+      "condition": "both",
+      "metric": "outer",
+      "delta": -24.58,
+      "low": -33.33,
+      "high": -16.25
+    },
+    {
+      "model": "correction",
+      "condition": "both",
+      "metric": "robust",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction",
+      "condition": "coordinate",
+      "metric": "pair",
+      "delta": 29.17,
+      "low": 19.58,
+      "high": 39.17
+    },
+    {
+      "model": "correction",
+      "condition": "coordinate",
+      "metric": "outer",
+      "delta": -27.5,
+      "low": -37.08,
+      "high": -18.75
+    },
+    {
+      "model": "correction",
+      "condition": "coordinate",
+      "metric": "robust",
+      "delta": 24.58,
+      "low": 15.42,
+      "high": 34.17
+    },
+    {
+      "model": "base",
+      "condition": "size",
+      "metric": "pair",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "base",
+      "condition": "size",
+      "metric": "outer",
+      "delta": -5.0,
+      "low": -11.25,
+      "high": 0.0
+    },
+    {
+      "model": "base",
+      "condition": "size",
+      "metric": "robust",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "base",
+      "condition": "start",
+      "metric": "pair",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "base",
+      "condition": "start",
+      "metric": "outer",
+      "delta": -16.25,
+      "low": -25.0,
+      "high": -8.75
+    },
+    {
+      "model": "base",
+      "condition": "start",
+      "metric": "robust",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "base",
+      "condition": "both",
+      "metric": "pair",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "base",
+      "condition": "both",
+      "metric": "outer",
+      "delta": -16.25,
+      "low": -25.0,
+      "high": -8.75
+    },
+    {
+      "model": "base",
+      "condition": "both",
+      "metric": "robust",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "base",
+      "condition": "coordinate",
+      "metric": "pair",
+      "delta": 33.75,
+      "low": 23.75,
+      "high": 43.75
+    },
+    {
+      "model": "base",
+      "condition": "coordinate",
+      "metric": "outer",
+      "delta": -15.0,
+      "low": -22.5,
+      "high": -7.5
+    },
+    {
+      "model": "base",
+      "condition": "coordinate",
+      "metric": "robust",
+      "delta": 28.75,
+      "low": 18.75,
+      "high": 38.75
+    },
+    {
+      "model": "correction-base",
+      "condition": "route",
+      "metric": "pair",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction-base",
+      "condition": "route",
+      "metric": "outer",
+      "delta": 12.5,
+      "low": 4.58,
+      "high": 21.25
+    },
+    {
+      "model": "correction-base",
+      "condition": "route",
+      "metric": "robust",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction-base",
+      "condition": "size",
+      "metric": "pair",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction-base",
+      "condition": "size",
+      "metric": "outer",
+      "delta": 4.17,
+      "low": -6.67,
+      "high": 15.0
+    },
+    {
+      "model": "correction-base",
+      "condition": "size",
+      "metric": "robust",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction-base",
+      "condition": "start",
+      "metric": "pair",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction-base",
+      "condition": "start",
+      "metric": "outer",
+      "delta": 1.25,
+      "low": 0.0,
+      "high": 3.75
+    },
+    {
+      "model": "correction-base",
+      "condition": "start",
+      "metric": "robust",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction-base",
+      "condition": "both",
+      "metric": "pair",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction-base",
+      "condition": "both",
+      "metric": "outer",
+      "delta": 4.17,
+      "low": 0.83,
+      "high": 8.33
+    },
+    {
+      "model": "correction-base",
+      "condition": "both",
+      "metric": "robust",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction-base",
+      "condition": "coordinate",
+      "metric": "pair",
+      "delta": -4.58,
+      "low": -10.83,
+      "high": 1.25
+    },
+    {
+      "model": "correction-base",
+      "condition": "coordinate",
+      "metric": "outer",
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "model": "correction-base",
+      "condition": "coordinate",
+      "metric": "robust",
+      "delta": -4.17,
+      "low": -10.0,
+      "high": 0.42
+    }
+  ],
+  "valid_only": {
+    "correction": {
+      "outer": {
+        "total": 240,
+        "retained": 206,
+        "route": 61,
+        "both": 13
+      },
+      "pair": {
+        "total": 240,
+        "retained": 211,
+        "route": 0,
+        "both": 0
+      }
+    },
+    "base": {
+      "outer": {
+        "total": 80,
+        "retained": 55,
+        "route": 10,
+        "both": 1
+      },
+      "pair": {
+        "total": 80,
+        "retained": 53,
+        "route": 0,
+        "both": 0
+      }
+    }
+  },
+  "outputs": 6400,
+  "peak": 4.7796244621276855
+}

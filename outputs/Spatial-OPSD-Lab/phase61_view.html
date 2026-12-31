@@ -1,0 +1,68 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NYU 教师可靠性与视觉依赖</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f5f5;color:#17343c;font:16px/1.6 system-ui,sans-serif}
+main{max-width:1130px;margin:auto;padding:24px}h1{font-size:28px;margin:4px 0 14px}h2{font-size:18px;margin:0 0 12px}
+section{background:white;border:1px solid #d8e3e2;border-radius:12px;padding:18px}select{font:inherit;border:1px solid #91a9aa;border-radius:6px;background:white;padding:6px}
+nav,.legend{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.legend{margin-bottom:16px}b{font-weight:650}
+article{display:grid;grid-template-columns:37% 1fr;gap:14px;margin:16px 0}img{width:100%;border-radius:6px}
+.bar{display:flex;height:17px;border-radius:4px;overflow:hidden}.a{background:#067b71}.b{background:#6552ae}
+.legend b{color:white;border-radius:6px;padding:4px 10px}small{color:#50656a;font-size:14px}
+.row{display:grid;grid-template-columns:134px 1fr 120px;align-items:center;gap:10px;margin:9px 0;font-size:14px;font-variant-numeric:tabular-nums}
+.row span{text-align:right}.group{margin:14px 0 3px;font-size:13px;color:#516871;border-top:1px solid #e3eaea;padding-top:8px}
+#decision{background:#eef4f2;padding:12px;border-radius:6px}#why{margin:8px 0 0}p{margin:12px 0}
+@media(max-width:800px){article{grid-template-columns:1fr}main{padding:10px}section{padding:12px}.row{grid-template-columns:108px 1fr 104px;gap:4px;font-size:13px}}
+</style><main>
+<small>PHASE 6.1　 /　 NYU Depth V2　 /　 Qwen3-VL-2B-Instruct</small>
+<h1>教师在什么条件下会改变选择？</h1>
+<nav><label>集合 <select id="split"><option value="train">训练集</option><option value="dev">开发集</option></select></label>
+<label>筛选 <select id="filter"><option value="all">全部</option><option value="fix">学生错、教师对</option><option value="hurt">学生对、教师错</option><option value="keep">满足两项规则</option><option value="unstable">换序不稳定或平局</option></select></label>
+<label>题号 <select id="sample"></select></label><small id="count"></small></nav>
+<article id="detail"><section><img id="image" alt="NYU 场景"><h2>哪个物体沿相机视轴更近？</h2><div id="objects"></div><p id="answer"></p>
+<div id="decision"></div><p id="why"></p></section>
+<section><div class="legend"><b id="a" class="a"></b><b id="b" class="b"></b></div>
+<small>所有概率都映射回原物体，在 A/B 内归一化。两种颜色代表固定物体，换序后保持不变。</small>
+<div id="bars"></div></section></article>
+<section><h2>怎么判断？</h2>
+四种排列下，教师都严格偏向同一个物体，并且真实深度比交换深度给这个物体的概率至少高 10 个百分点，才入选。平局不算稳定。
+所有条件都比较首个回答位置。图中的正确答案只用于事后评分，学生和教师共享冻结参数。换成灰图导致的概率变化反映画面敏感性。教师灰图仍包含真实深度数字。</section>
+</main>
+<script>
+const data=__CASES__;
+const $=id=>document.getElementById(id);
+const filters={all:r=>true,fix:r=>r.student_choice!==r.gold&&r.teacher_choice===r.gold,hurt:r=>r.student_choice===r.gold&&r.teacher_choice!==r.gold,keep:r=>r.keep,unstable:r=>!r.stable};
+function list(){
+ const sub=data[$("split").value], rows=Object.values(sub).filter(filters[$("filter").value]);
+ $("sample").replaceChildren();for(const r of rows)$("sample").add(new Option(r.id,r.id));
+ $("count").textContent=rows.length+" / "+Object.keys(sub).length+" 题";
+ $("detail").style.display=rows.length?"grid":"none";
+ if(!rows.length)return;
+ if(rows.some(r=>r.id==="nyu-0355"))$("sample").value="nyu-0355";
+ render();
+}
+function render(){
+ const r=data[$("split").value][$("sample").value], [a,b]=r.options;
+ $("image").src="../nyu-128/images/"+r.id+".png";
+ $("objects").textContent="A. "+a.name+"（"+a.depth_m.toFixed(3)+" m）　B. "+b.name+"（"+b.depth_m.toFixed(3)+" m）";
+ $("a").textContent="A · "+a.name;$("b").textContent="B · "+b.name;
+ $("answer").textContent="正解 "+r.gold+"，学生 "+r.student_choice+"，教师 "+r.teacher_choice+"。";
+ $("decision").textContent=(r.keep?"入选":"未入选")+" · "+(r.stable?"排列稳定":"排列不稳定或平局")+" · 深度支持 "+(100*r.depth_support).toFixed(1)+" 个百分点";
+ $("why").textContent="换成灰图后，学生概率变化 "+(r.student_visual*100).toFixed(1)+" 个百分点，教师变化 "+(r.teacher_visual*100).toFixed(1)+" 个百分点。首位置 KL 为 "+r.reverse_kl.toPrecision(4)+"。";
+ const box=$("bars");box.replaceChildren();
+ function group(title,items){
+  const g=document.createElement("div");g.className="group";g.textContent=title;box.append(g);
+  for(const [m,name] of Object.entries(items)){
+   const p=r[m+"_pa"],line=document.createElement("div"),bar=document.createElement("div"),numbers=document.createElement("span");
+   line.className="row";bar.className="bar";
+   for(const [c,v] of [["a",p],["b",1-p]]){const s=document.createElement("div");s.className=c;s.style.width=(100*v)+"%";bar.append(s)}
+   numbers.textContent=(100*p).toFixed(1)+"% / "+(100*(1-p)).toFixed(1)+"%";
+   line.append(name+(r[m+"_tie"]?" (平)":"") ,bar,numbers);box.append(line);
+  }
+ }
+ group("学生 · 无深度",{student:"原图",gray:"灰图",student_swap:"只换选项"});
+ group("教师 · 四种正确对应的排列",{teacher:"原顺序",swap:"只换选项",lines:"只换说明行",both:"同步换序"});
+ group("教师 · 其他对照",{teacher_gray:"灰图＋真深度",wrong:"原图＋错深度"});
+}
+$("split").onchange=list;$("filter").onchange=list;$("sample").onchange=render;list();
+</script></html>

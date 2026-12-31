@@ -1,0 +1,35 @@
+{
+  "image": "images/nyu-0036.png",
+  "model": "D:\\models\\Qwen3-VL-2B-Instruct",
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "last_layers": 4
+  },
+  "initial_sha256": "a85ec7271837e793ee328cb21482b2ef769231a240407c71b7eb87c4cc7e1184",
+  "torch": "2.14.1+cu126",
+  "transformers": "5.24.0",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "seed": 42,
+  "lr": 3e-05,
+  "steps": 192,
+  "train_keys": [
+    "original",
+    "swapped"
+  ],
+  "ids": [
+    32,
+    33
+  ],
+  "optimizer": "AdamW",
+  "max_grad_norm": 1,
+  "weight_decay": 0,
+  "prompts": {
+    "student": "Which object is closer to the camera along the viewing direction? Compare the typical depth of each visible object.\nA. door\nB. table\nAnswer with the option letter only.",
+    "teacher": "Which object is closer to the camera along the viewing direction? Compare the typical depth of each visible object.\nA. door\nB. table\nAnswer with the option letter only.\n\nKinect depth measurements aligned to the RGB frame. The values are median surface depths along the camera's viewing axis, in meters.\ndoor: 4.783 m\ntable: 2.139 m",
+    "student_swap": "Which object is closer to the camera along the viewing direction? Compare the typical depth of each visible object.\nA. table\nB. door\nAnswer with the option letter only.",
+    "both": "Which object is closer to the camera along the viewing direction? Compare the typical depth of each visible object.\nA. table\nB. door\nAnswer with the option letter only.\n\nKinect depth measurements aligned to the RGB frame. The values are median surface depths along the camera's viewing axis, in meters.\ntable: 2.139 m\ndoor: 4.783 m"
+  },
+  "rollout": "greedy, 12 tokens maximum, EOS excluded",
+  "loss": "mean token reverse KL, full vocabulary"
+}

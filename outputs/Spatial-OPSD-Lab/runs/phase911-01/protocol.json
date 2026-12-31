@@ -1,0 +1,46 @@
+{
+  "spec": {
+    "seed": 91101,
+    "n": 80,
+    "views": [
+      "original",
+      "target",
+      "outer",
+      "control"
+    ],
+    "conditions": [
+      "route",
+      "size",
+      "start",
+      "both",
+      "coordinate"
+    ],
+    "models": [
+      "base",
+      "correction-913",
+      "correction-916",
+      "correction-917"
+    ],
+    "primary": "correction: both minus route on original + target both correct, average seeds within board",
+    "secondary": "size, start, oracle endpoint, base, outer following, unrelated corner, all views",
+    "source": "unused MNIST train glyphs, exclude all prior panels by pixel hash",
+    "boot": 5000,
+    "boot_seed": 91102,
+    "batch": 10,
+    "max_tokens": 6
+  },
+  "weights": {
+    "base": "base",
+    "correction-913": "05e0de907b84fd2a5860aa2c55498b5d24eeac8d0872ac4706d4b7208eea07b1",
+    "correction-916": "c98613d3d08b34f48a9e3e85eea023b229c5f9ba495f506157f2efa7e825fb43",
+    "correction-917": "1265965a9a91d12a3622d414f721a0d32c0b3e7ddb445d26557ee312b29f1962"
+  },
+  "prior": "97a0b1ea05718ca0d0c119242a9ed99e7feecd15f84cd7999dd2c8bb28f1342c",
+  "manifest": "7a36682b63b593e0b6a996b7ddcccb78bad8c8ef10591d6a9e004dcaa2238682",
+  "code": {
+    "phase911_design.py": "2b490e2bc304f5abfd96d6c9c544d0e6abf407e75c0d4d8119b605896c501569",
+    "phase911_run.py": "49a3d48b5ed4ac4ac755f5b17cd91fe9ac8196a02ecb8b7f3d457acef9801a34",
+    "phase96_eval.py": "14ecd859d2dabb699968ca0705c6a1fea3633fc8fb91027a1346ccd5ff95c4d0",
+    "phase95_data.py": "52f5a01080e6c7f3d94a3c63bfdd07038f49c64827815c4487d4f5b20680475c"
+  }
+}

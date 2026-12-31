@@ -1,0 +1,71 @@
+{
+  "base": {
+    "nyu": {
+      "correct": 15,
+      "gained": [],
+      "lost": []
+    },
+    "blink": {
+      "correct": 93,
+      "gained": [],
+      "lost": []
+    },
+    "blink_ba": {
+      "correct": 84,
+      "gained": [],
+      "lost": []
+    },
+    "both": {
+      "correct": 83,
+      "gained": [],
+      "lost": []
+    },
+    "unparsed": 0
+  },
+  "ordinary": {
+    "nyu": {
+      "correct": 15,
+      "gained": [],
+      "lost": []
+    },
+    "blink": {
+      "correct": 93,
+      "gained": [],
+      "lost": []
+    },
+    "blink_ba": {
+      "correct": 84,
+      "gained": [],
+      "lost": []
+    },
+    "both": {
+      "correct": 83,
+      "gained": [],
+      "lost": []
+    },
+    "unparsed": 0
+  },
+  "pcgrad": {
+    "nyu": {
+      "correct": 15,
+      "gained": [],
+      "lost": []
+    },
+    "blink": {
+      "correct": 93,
+      "gained": [],
+      "lost": []
+    },
+    "blink_ba": {
+      "correct": 84,
+      "gained": [],
+      "lost": []
+    },
+    "both": {
+      "correct": 83,
+      "gained": [],
+      "lost": []
+    },
+    "unparsed": 0
+  }
+}

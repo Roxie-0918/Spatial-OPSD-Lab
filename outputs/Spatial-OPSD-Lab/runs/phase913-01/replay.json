@@ -1,0 +1,11 @@
+{
+  "protocol": "70406e562bb36054ed331cf9b28489b5f6d51432d5798d08be80c9637f0c275d",
+  "source": "fdb5c9e574fecc753f0783ca29d635424625e0e7a1daadab9f10e48040f80ebf",
+  "reference": {
+    "base": "c3ea7e2b5dca7b4501381ef59574f1ec37b0a8fcbd79eb36f135a90bb71b05ca",
+    "correction-913": "d7eec25e7e94f2c778a2ffa65f515d6c6fa96fd05420dc8b105791c32e1bcc77",
+    "correction-916": "c914449d9b0eae910acd5b41054b6650ff4c33574d5926d3691825b16588407a",
+    "correction-917": "5944ca2f1f4a7161b24d63a3bd784b32e85ff23f14b591670e6f3aac0fbdc8f7"
+  },
+  "rule": "post hoc: remove one leading check mark from last nonempty line, keep all other rules"
+}

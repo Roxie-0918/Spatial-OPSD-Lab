@@ -1,0 +1,129 @@
+﻿model,task,path,raw,gold,valid,ok
+base,short,left up,"We are given a 5×5 grid, with rows","2,2",0,0
+base,side,left up right,"We are given a 5×5 grid, with rows","2,3",0,0
+base,detour,right up left left,"We are given a 5×5 grid, with rows","2,2",0,0
+base,outer,left up left up,"We are given a 5×5 grid, with rows","1,1",0,0
+base,short,up left,"We are given a 5×5 grid, with rows","2,2",0,0
+base,side,up left down,"We are given a 5×5 grid, with rows","3,2",0,0
+base,detour,down left up up,"We start at **row 3, column 3**","2,2",0,0
+base,outer,up left up left,"We are given a 5×5 grid, with rows","1,1",0,0
+base,short,left down,"We are given a 5×5 grid, with rows","4,2",0,0
+base,side,left down right,"We are given a 5×5 grid, with rows","4,3",0,0
+base,detour,right down left left,"We are given a 5×5 grid, with rows","4,2",0,0
+base,outer,left down left down,"We are given a 5×5 grid, with rows","5,1",0,0
+base,short,down left,"We start at **row 3, column 3**","4,2",0,0
+base,side,down left up,"We start at **row 3, column 3**","3,2",0,0
+base,detour,up left down down,"We are given a 5×5 grid, with rows","4,2",0,0
+base,outer,down left down left,"We are given a 5×5 grid, with rows","5,1",0,0
+base,short,right up,"We are given a 5×5 grid, with rows","2,4",0,0
+base,side,right up left,"We are given a 5×5 grid, with rows","2,3",0,0
+base,detour,left up right right,"We are given a 5×5 grid, with rows","2,4",0,0
+base,outer,right up right up,"We are given a 5×5 grid, with rows","1,5",0,0
+base,short,up right,"We start at **row 3, column 3**","2,4",0,0
+base,side,up right down,"We start at **row 3, column 3**","3,4",0,0
+base,detour,down right up up,"We start at **row 3, column 3**","2,4",0,0
+base,outer,up right up right,"We are given a 5×5 grid, with rows","1,5",0,0
+base,short,right down,"We are given a 5×5 grid, with rows","4,4",0,0
+base,side,right down left,"We start at **row 3, column 3**","4,3",0,0
+base,detour,left down right right,"We are given a 5×5 grid, with rows","4,4",0,0
+base,outer,right down right down,"We are given a 5×5 grid, with rows","5,5",0,0
+base,short,down right,"We start at **row 3, column 3**","4,4",0,0
+base,side,down right up,"We start at **row 3, column 3**","3,4",0,0
+base,detour,up right down down,"We are given a 5×5 grid, with rows","4,4",0,0
+base,outer,down right down right,"We start at **row 3, column 3**","5,5",0,0
+correction-913,short,left up,"We are given a 5×5 grid, with rows","2,2",0,0
+correction-913,side,left up right,"We are given a 5×5 grid, with rows","2,3",0,0
+correction-913,detour,right up left left,"We are given a 5×5 grid, with rows","2,2",0,0
+correction-913,outer,left up left up,"We are given a 5×5 grid, with rows","1,1",0,0
+correction-913,short,up left,"We start at **row 3, column 3**","2,2",0,0
+correction-913,side,up left down,"We start at **row 3, column 3**","3,2",0,0
+correction-913,detour,down left up up,"We start at **row 3, column 3**","2,2",0,0
+correction-913,outer,up left up left,"We are given a 5×5 grid, with rows","1,1",0,0
+correction-913,short,left down,"We are given a 5×5 grid, with rows","4,2",0,0
+correction-913,side,left down right,"We are given a 5×5 grid, with rows","4,3",0,0
+correction-913,detour,right down left left,"We are given a 5×5 grid, with rows","4,2",0,0
+correction-913,outer,left down left down,"We are given a 5×5 grid, with rows","5,1",0,0
+correction-913,short,down left,"We start at **row 3, column 3**","4,2",0,0
+correction-913,side,down left up,"We start at **row 3, column 3**","3,2",0,0
+correction-913,detour,up left down down,"We are given a 5×5 grid, with rows","4,2",0,0
+correction-913,outer,down left down left,"We start at **row 3, column 3**","5,1",0,0
+correction-913,short,right up,"We are given a 5×5 grid, with rows","2,4",0,0
+correction-913,side,right up left,"We start at **row 3, column 3**","2,3",0,0
+correction-913,detour,left up right right,"We are given a 5×5 grid, with rows","2,4",0,0
+correction-913,outer,right up right up,"We are given a 5×5 grid, with rows","1,5",0,0
+correction-913,short,up right,"We start at **row 3, column 3**","2,4",0,0
+correction-913,side,up right down,"We start at **row 3, column 3**","3,4",0,0
+correction-913,detour,down right up up,"We start at **row 3, column 3**","2,4",0,0
+correction-913,outer,up right up right,"We start at **row 3, column 3**","1,5",0,0
+correction-913,short,right down,"We start at **row 3, column 3**","4,4",0,0
+correction-913,side,right down left,"We start at **row 3, column 3**","4,3",0,0
+correction-913,detour,left down right right,"We are given a 5×5 grid, with rows","4,4",0,0
+correction-913,outer,right down right down,"We are given a 5×5 grid, with rows","5,5",0,0
+correction-913,short,down right,"We start at **row 3, column 3**","4,4",0,0
+correction-913,side,down right up,"We start at **row 3, column 3**","3,4",0,0
+correction-913,detour,up right down down,"We are given a 5×5 grid, with rows","4,4",0,0
+correction-913,outer,down right down right,"We start at **row 3, column 3**","5,5",0,0
+correction-916,short,left up,"We are given a 5×5 grid, with rows","2,2",0,0
+correction-916,side,left up right,"We are given a 5×5 grid, with rows","2,3",0,0
+correction-916,detour,right up left left,"We are given a 5×5 grid, with rows","2,2",0,0
+correction-916,outer,left up left up,"We are given a 5×5 grid, with rows","1,1",0,0
+correction-916,short,up left,"We start at **row 3, column 3**","2,2",0,0
+correction-916,side,up left down,"We start at **row 3, column 3**","3,2",0,0
+correction-916,detour,down left up up,"We start at **row 3, column 3**","2,2",0,0
+correction-916,outer,up left up left,"We are given a 5×5 grid, with rows","1,1",0,0
+correction-916,short,left down,"We are given a 5×5 grid, with rows","4,2",0,0
+correction-916,side,left down right,"We start at **row 3, column 3**","4,3",0,0
+correction-916,detour,right down left left,"We are given a 5×5 grid, with rows","4,2",0,0
+correction-916,outer,left down left down,"We are given a 5×5 grid, with rows","5,1",0,0
+correction-916,short,down left,"We start at **row 3, column 3**","4,2",0,0
+correction-916,side,down left up,"We start at **row 3, column 3**","3,2",0,0
+correction-916,detour,up left down down,"We are given a 5×5 grid, with rows","4,2",0,0
+correction-916,outer,down left down left,"We are given a 5×5 grid, with rows","5,1",0,0
+correction-916,short,right up,"We are given a 5×5 grid, with rows","2,4",0,0
+correction-916,side,right up left,"We start at **row 3, column 3**","2,3",0,0
+correction-916,detour,left up right right,"We are given a 5×5 grid, with rows","2,4",0,0
+correction-916,outer,right up right up,"We are given a 5×5 grid, with rows","1,5",0,0
+correction-916,short,up right,"We start at **row 3, column 3**","2,4",0,0
+correction-916,side,up right down,"We start at **row 3, column 3**","3,4",0,0
+correction-916,detour,down right up up,"We start at **row 3, column 3**","2,4",0,0
+correction-916,outer,up right up right,"We start at **row 3, column 3**","1,5",0,0
+correction-916,short,right down,"We start at **row 3, column 3**","4,4",0,0
+correction-916,side,right down left,"We start at **row 3, column 3**","4,3",0,0
+correction-916,detour,left down right right,"We are given a 5×5 grid, with rows","4,4",0,0
+correction-916,outer,right down right down,"We are given a 5×5 grid, with rows","5,5",0,0
+correction-916,short,down right,"We start at **row 3, column 3**","4,4",0,0
+correction-916,side,down right up,"We start at **row 3, column 3**","3,4",0,0
+correction-916,detour,up right down down,"We are given a 5×5 grid, with rows","4,4",0,0
+correction-916,outer,down right down right,"We start at **row 3, column 3**","5,5",0,0
+correction-917,short,left up,"We are given a 5×5 grid, with rows","2,2",0,0
+correction-917,side,left up right,"We are given a 5×5 grid, with rows","2,3",0,0
+correction-917,detour,right up left left,"We are given a 5×5 grid, with rows","2,2",0,0
+correction-917,outer,left up left up,"We are given a 5×5 grid, with rows","1,1",0,0
+correction-917,short,up left,"We start at **row 3, column 3**","2,2",0,0
+correction-917,side,up left down,"We start at **row 3, column 3**","3,2",0,0
+correction-917,detour,down left up up,"We start at **row 3, column 3**","2,2",0,0
+correction-917,outer,up left up left,"We are given a 5×5 grid, with rows","1,1",0,0
+correction-917,short,left down,"We are given a 5×5 grid, with rows","4,2",0,0
+correction-917,side,left down right,"We start at **row 3, column 3**","4,3",0,0
+correction-917,detour,right down left left,"We are given a 5×5 grid, with rows","4,2",0,0
+correction-917,outer,left down left down,"We are given a 5×5 grid, with rows","5,1",0,0
+correction-917,short,down left,"We start at **row 3, column 3**","4,2",0,0
+correction-917,side,down left up,"We start at **row 3, column 3**","3,2",0,0
+correction-917,detour,up left down down,"We are given a 5×5 grid, with rows","4,2",0,0
+correction-917,outer,down left down left,"We are given a 5×5 grid, with rows","5,1",0,0
+correction-917,short,right up,"We are given a 5×5 grid, with rows","2,4",0,0
+correction-917,side,right up left,"We start at **row 3, column 3**","2,3",0,0
+correction-917,detour,left up right right,"We are given a 5×5 grid, with rows","2,4",0,0
+correction-917,outer,right up right up,"We are given a 5×5 grid, with rows","1,5",0,0
+correction-917,short,up right,"We start at **row 3, column 3**","2,4",0,0
+correction-917,side,up right down,"We start at **row 3, column 3**","3,4",0,0
+correction-917,detour,down right up up,"We are given a 5×5 grid, with rows","2,4",0,0
+correction-917,outer,up right up right,"We start at **row 3, column 3**","1,5",0,0
+correction-917,short,right down,"We start at **row 3, column 3**","4,4",0,0
+correction-917,side,right down left,"We start at **row 3, column 3**","4,3",0,0
+correction-917,detour,left down right right,"We are given a 5×5 grid, with rows","4,4",0,0
+correction-917,outer,right down right down,"We start at **row 3, column 3**","5,5",0,0
+correction-917,short,down right,"We start at **row 3, column 3**","4,4",0,0
+correction-917,side,down right up,"We start at **row 3, column 3**","3,4",0,0
+correction-917,detour,up right down down,"We are given a 5×5 grid, with rows","4,4",0,0
+correction-917,outer,down right down right,"We start at **row 3, column 3**","5,5",0,0

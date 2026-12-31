@@ -1,0 +1,26 @@
+{
+  "dataset": "grid",
+  "source": {
+    "source": "https://ossci-datasets.s3.amazonaws.com/mnist/",
+    "sha256": {
+      "t10k-images-idx3-ubyte.gz": "8d422c7b0a1c1c79245a5bcf07fe86e33eeafee792b84584aec276f5a2dbc4e6",
+      "t10k-labels-idx1-ubyte.gz": "f7ae60f92e00ec6debd23a6088c31dbd2371eca3ffa0defaefb259924204aec6"
+    },
+    "seed": 902,
+    "pairs": 40,
+    "definition": "project grid; crop is a privileged OCR control"
+  },
+  "n": 320,
+  "arms": [
+    "base",
+    "step512"
+  ],
+  "adapter": "6c139a1a85b245829ae9619c5015701f5aa022487896483e7ce5b2a2a2312e09",
+  "model": "Qwen3-VL-2B-Instruct",
+  "batch": 4,
+  "gray": 128,
+  "limit": 8,
+  "script_sha256": "7a7cb8f3967efa1bfbc05d6217fd58724f7e07e25a8d8478091fc6cdb6d0aa85",
+  "torch": "2.14.1+cu126",
+  "cuda": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

@@ -1,0 +1,88 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>教师筛选与纠错 · Phase 6.7</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f3;color:#20373d;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{max-width:1120px;margin:auto;padding:30px 20px}small{letter-spacing:.1em;font-weight:700;color:#096854}
+h1{font-size:clamp(23px,3vw,32px);margin:4px 0 6px}h2{font-size:18px;margin:0 0 8px}
+p{margin:6px 0 15px;color:#4e6265}section{padding:20px;background:white;border:1px solid #dbe2df;border-radius:12px;overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 11px;border-bottom:1px solid #e2e8e6}th{font-size:13px;color:#506567}
+tr:last-child td{border-bottom:0}td:first-child,th:first-child{padding-left:0}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:20px 0 14px}
+select,button{font:inherit;background:white;border:1px solid #b5c9c3;border-radius:7px;color:inherit;padding:6px 10px;cursor:pointer}
+button:hover{background:#edf3ef}#count{margin-left:auto}
+article{display:grid;grid-template-columns:33% minmax(0,1fr);gap:14px}img{width:100%;max-width:440px;border-radius:6px}
+.yes,a{color:#076958}.no{color:#ad471b}.bar{display:inline-block;width:80px;height:8px;background:#e6ece9;margin-left:8px;position:relative}
+.bar span{display:block;height:100%}.bar:after{content:"";position:absolute;left:50%;top:-2px;height:12px;border-left:1px solid #46585c}
+@media(max-width:860px){article{grid-template-columns:1fr}main{padding:18px 10px}section{padding:14px}}
+</style>
+<main><small>SPATIAL-OPSD LAB　/　PHASE 6.7</small>
+<h1>筛选教师之后，学生改选了吗？</h1>
+<p>Qwen3-VL-2B-Instruct · 每组 32 步 · 训练题按场景筛选 · 开发题不参与训练</p>
+<section><table><thead><tr><th>模型</th><th>训练场景</th><th>入选题教师双序对</th><th>开发集学生双序对</th><th>开发集首位置 KL</th><th>开发集改选</th></tr></thead><tbody id="totals"></tbody></table></section>
+<div class="actions">
+<select id="filter" aria-label="场景组"><option value="help">开发集 · 学生错、教师对的场景</option>
+<option value="dev">开发集 · 全部</option><option value="both">训练集 · 稳定纠错题</option>
+<option value="gate">训练集 · 仅门控入选</option><option value="kl">训练集 · 仅高 KL 入选</option>
+<option value="train">训练集 · 全部</option></select>
+<button id="prev">上一题</button><select id="scene" aria-label="题号"></select><button id="next">下一题</button>
+<span id="count"></span></div>
+<article id="card"><section><img id="image" alt="原图"><h2 id="target"></h2><p id="opts"></p><div id="extra"></div></section>
+<section><h2>哪个物体更靠近相机？</h2>
+<table><thead><tr><th>模型</th><th>原题回答</th><th>正确物体概率</th><th>换序回答</th><th>正确物体概率</th></tr></thead><tbody id="detail"></tbody></table>
+<p>按物体名展示判读结果。条形表示正确物体在 A/B 内的归一化概率，竖线标记 50%。学生按完整生成判读，教师只看首位置 A/B 偏好。</p>
+<p id="reason"></p></section></article>
+<p><a href="report.md">实验报告</a>　<a href="audit.csv">训练筛选表</a>　<a href="scores.csv">逐条评分</a></p></main>
+<script>
+const d=__DATA__;
+const $=k=>document.getElementById(k);
+function add(id,values){
+ const tr=$(id).insertRow();
+ for(const value of values)tr.insertCell().textContent=value;
+ return tr;
+}
+for(const [k,name] of Object.entries(d.labels)){
+ const s=d.stats.dev[k],a=d.selection[k];
+ add('totals',[name,a?a.n:'—',a?a.teacher_both+'/'+a.n:'—',s.both+'/32',s.mean_kl.toFixed(5),s.changed+'/64']);
+}
+const pct=p=>(100*p).toFixed(2)+'%';
+function display(){
+ const id=$('scene').value,g=d.scenes[id],base=g.base[0],sel=d.plan.scores[id];
+ $('image').src='../nyu-128/images/'+id+'.png'; $('image').alt=id;
+ $('count').textContent=($('scene').selectedIndex+1)+' / '+$('scene').length;
+ $('target').textContent=id+' · '+base.gold+' 更近';
+ $('opts').textContent='原题 A. '+base.A+'　B. '+base.B;
+ $('extra').textContent=sel?'门控组出现 '+d.plan.schedule.gate.filter(k=>k===id).length+' 次，高 KL 组出现 '+d.plan.schedule.kl.filter(k=>k===id).length+' 次。':'开发集场景，不参与筛选和训练。';
+ $('reason').textContent=sel?'教师同步换序'+(sel.stable?'稳定':'不稳定')+'，深度支持度为 '+(sel.support*100).toFixed(2)+' 个百分点。门控要求两种顺序严格偏好同一物体，且深度支持度至少为 10 个百分点。':'两种排列使用相同图片。可以比较学生与教师的正确选项概率，查看训练后是否越过 50%。';
+ $('detail').replaceChildren();
+ for(const [k,name] of Object.entries({...d.labels,teacher:'冻结教师'})){
+  const t=k==='teacher', pair=t?g.base:g[k];
+  const probs=pair.map(r=>t?r.teacher_p_gold:r.p_gold);
+  const objects=pair.map(r=>t?r.teacher_forced:r.predicted);
+  const tr=add('detail',[name,objects[0],pct(probs[0]),objects[1],pct(probs[1])]);
+  probs.forEach((p,i)=>{
+   tr.cells[1+2*i].className=objects[i]===base.gold?'yes':'no';
+   const bar=document.createElement('span'),fill=document.createElement('span');
+   bar.className='bar';fill.style.width=pct(p);fill.style.background=p>=.5?'#147b66':'#b96537';
+   bar.append(fill);tr.cells[2+2*i].append(bar);
+  });
+ }
+}
+function filter(){
+ const ids=Object.keys(d.scenes).filter(id=>{
+  const g=d.scenes[id],s=g.base[0].split,gate=d.plan.groups.gate.includes(id),kl=d.plan.groups.kl.includes(id);
+  return {help:s==='dev'&&g.base.some(r=>!r.correct&&r.teacher_forced===r.gold),dev:s==='dev',
+   both:d.selection.full.opportunities.includes(id),gate:gate&&!kl,kl:kl&&!gate,train:s==='train'}[$('filter').value];
+ }).sort();
+ $('scene').replaceChildren(...ids.map(id=>new Option(id,id)));
+ $('card').style.display=ids.length?'':'none';
+ for(const k of ['prev','next','scene'])$(k).disabled=!ids.length;
+ if(ids.length)display();else $('count').textContent='无匹配场景';
+}
+$('filter').onchange=filter;$('scene').onchange=display;
+for(const [k,dir] of [['prev',-1],['next',1]])$(k).onclick=()=>{
+ const s=$('scene');s.selectedIndex=(s.selectedIndex+dir+s.length)%s.length;display();
+};
+filter();
+</script></html>

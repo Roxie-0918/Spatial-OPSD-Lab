@@ -1,0 +1,97 @@
+{
+  "weight": 0.0,
+  "grid": [
+    {
+      "weight": 0.0,
+      "both": 28,
+      "single": 58
+    },
+    {
+      "weight": 0.1,
+      "both": 28,
+      "single": 58
+    },
+    {
+      "weight": 0.2,
+      "both": 28,
+      "single": 58
+    },
+    {
+      "weight": 0.3,
+      "both": 27,
+      "single": 57
+    },
+    {
+      "weight": 0.4,
+      "both": 27,
+      "single": 56
+    },
+    {
+      "weight": 0.5,
+      "both": 27,
+      "single": 56
+    },
+    {
+      "weight": 0.6,
+      "both": 27,
+      "single": 56
+    },
+    {
+      "weight": 0.7,
+      "both": 27,
+      "single": 56
+    },
+    {
+      "weight": 0.8,
+      "both": 26,
+      "single": 55
+    },
+    {
+      "weight": 0.9,
+      "both": 26,
+      "single": 55
+    },
+    {
+      "weight": 1.0,
+      "both": 26,
+      "single": 55
+    }
+  ],
+  "order": [
+    "max both",
+    "max individual",
+    "min weight"
+  ],
+  "selected_from": "step512 NYU dev 32 scenes",
+  "loo_weights": {
+    "0.0": 32
+  },
+  "loo_both": 28,
+  "adapter": "6c139a1a85b245829ae9619c5015701f5aa022487896483e7ce5b2a2a2312e09",
+  "scores": "833c7b682efa2ee312756727bd28cf554d60f1e0d53b5b4cfff1adf0744f3e34",
+  "tokens": "1488dac96fb39a564262e6e5a932c91b33e268d81f3391738ed2a3940bc913c1",
+  "eps": 1e-08,
+  "ties": "Keep generated RGB letter, also count both correct excluding tied decisions",
+  "arms": [
+    "base",
+    "step512"
+  ],
+  "fixed_controls": [
+    0,
+    1
+  ],
+  "primary": "paired both correct, same weight for both arms",
+  "secondary": "equal-weight average of object-aligned margins across two orders; tie uses original",
+  "fresh": {
+    "n": 64,
+    "seed": 87,
+    "exclude": [
+      "nyu-128",
+      "nyu-pilot"
+    ],
+    "source": "NYU Depth V2 labeled",
+    "fallback": "largest even count below 64 if fewer eligible scenes",
+    "challenge": "remaining disjoint scenes, same two names and reversed nearest objects; unique scenes, greedy rare pairs first"
+  },
+  "script_sha256": "c3fe8568a3f65bcbd667c1e2840c231bfd31aec3ee55f0f8469a8d44c2eaff71"
+}

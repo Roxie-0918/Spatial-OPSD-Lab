@@ -1,0 +1,9 @@
+{
+  "blink_sha256": "4cd1d5840a2f9e3ad86b310865bd44a29555344b0c6b67b36f9ab1c1029a4d1a",
+  "script_sha256": "5f41b3d4e6397d51557fcbd412d60ba0ee07cd3c2595ba6e277bdd5b7b39e1de",
+  "adapters": {
+    "ordinary": "e927acc70d7d3109bd67be91b9f037983a48ddf80e4d35cd14d79bc683ccb73a",
+    "pcgrad": "5f27f1d88b47fa2efa0eaea3a0a39fd544d9dac8f89e1b5808e03422376ea1c2"
+  },
+  "n": 264
+}

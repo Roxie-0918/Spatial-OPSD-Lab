@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>五轮训练 · 空间判断与灰图对照</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f6f5;color:#17373a;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;margin:0}
+main{max-width:1160px;margin:auto;padding:30px 22px}h1{font-size:clamp(22px,3vw,30px);margin:6px 0}
+p{margin:5px 0 15px;color:#4b6062}small{color:#126957;font-weight:700;letter-spacing:.1em}
+.row{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:14px 0}
+section{background:#fff;border:1px solid #d7e2e0;border-radius:13px;padding:17px 20px;overflow:auto}
+select,button{font:inherit;border:1px solid #b8c9c6;border-radius:7px;padding:6px 10px;color:inherit;background:white;cursor:pointer}
+button:hover{background:#e8efed}h2{font-size:17px;margin:0 0 9px}a{color:#106451}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;white-space:nowrap}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #e1e9e7}
+th{font-size:13px;font-weight:600;color:#466060}tr:last-child td{border-bottom:none}
+.graphs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:15px}
+svg{display:block;width:100%}.cases{display:grid;grid-template-columns:33% minmax(0,1fr);gap:14px}
+img{display:block;width:100%;max-width:420px;border-radius:8px;margin-bottom:10px}
+.yes{color:#056455}.no{color:#ba481e}#count{margin-left:auto}
+@media(max-width:850px){.cases,.graphs{grid-template-columns:1fr}main{padding:15px 10px}section{padding:13px}svg{max-width:380px;margin:auto}}
+</style>
+<main>
+<small>SPATIAL-OPSD LAB　 /　 PHASE 6.6</small>
+<h1>多练几轮，空间判断变了吗？</h1>
+<p>同一条训练轨迹 · 轮次 0 是基座 · 每轮 32 次更新 · 学生测试时看不到深度</p>
+<div class="row"><label>查看 <select id="split"><option value="dev">开发集 · 32 张</option><option value="train">训练集 · 128 张</option></select></label>
+<span>每张图都问两次，交换 A 和 B 的物体顺序。</span></div>
+<div class="graphs">
+<section><h2>两次都答对的场景数 ↑</h2><svg id="both" viewBox="0 0 300 145"></svg></section>
+<section><h2>首位置平均反向 KL ↓</h2><svg id="kl" viewBox="0 0 300 145"></svg></section>
+<section><h2>原图与灰图的概率差 · 百分点</h2><svg id="vis" viewBox="0 0 300 145"></svg></section>
+</div>
+<section><table><thead><tr><th>轮次</th><th>原题答对</th><th>换序答对</th><th>两次都对</th><th>选择同一物体</th><th>灰图吻合</th><th>换灰图后改选</th></tr></thead><tbody id="overview"></tbody></table></section>
+<p>灰图只保留文字和选项。概率差为 A/B 内归一化后，原图与灰图给同一选项的概率差绝对值的平均。图中各纵轴独立缩放，请看标注数值。</p>
+<div class="row"><select id="filter" aria-label="筛选场景">
+<option value="all">全部场景</option><option value="changed">任意轮次选的物体变过</option>
+<option value="gain">第 5 轮新增双序都对</option><option value="loss">第 5 轮失去双序都对</option>
+<option value="error">第 5 轮至少错一次</option></select>
+<button id="prev">上一题</button><select id="scene" aria-label="场景编号"></select><button id="next">下一题</button><span id="count"></span></div>
+<div id="cases" class="cases">
+<section><img id="image" alt="场景图"><h2 id="question"></h2><div id="options"></div></section>
+<section><h2>哪个物体离相机更近？</h2><table>
+<thead><tr><th>轮次</th><th>排列</th><th>实际回答</th><th>物体</th><th>原图概率</th><th>灰图概率</th><th>KL</th></tr></thead>
+<tbody id="detail"></tbody></table>
+<p>两列概率都指向正确物体。实际回答按完整生成计分，概率只比较首位置 A 与 B。星号表示平局。灰图选项不作为正确答案标签。</p></section>
+</div>
+<p><a href="report.md">查看实验报告</a>　<a href="scores.csv">逐条评分 CSV</a>　<a href="summary.json">汇总数据</a></p>
+</main>
+<script>
+const data=__PAYLOAD__;
+const $=k=>document.getElementById(k);
+function row(table,cells){
+ const tr=$(table).insertRow();
+ cells.forEach(text=>tr.insertCell().textContent=text);return tr;
+}
+const current=()=>data.scenes[$('split').value];
+const both=pair=>pair.every(x=>x.correct);
+function display(){
+ const id=$('scene').value, rr=current()[id], first=rr[0][0];
+ $('count').textContent=($('scene').selectedIndex+1)+' / '+$('scene').length;
+ $('image').src='../nyu-128/images/'+id+'.png';
+ $('image').alt=id;
+ $('question').textContent=id+' · '+first.gold+' 更近';
+ $('options').textContent='原题 A. '+first.A+'　B. '+first.B;
+ $('detail').replaceChildren();
+ for(const pair of rr)for (const x of pair){
+  const tr=row('detail',[x.epoch,x.order==='orig'?'原题':'换序',x.text,(x.predicted||'无法判读')+(x.correct?' ✓':' ×'),
+   (x.p_gold*100).toFixed(1)+'%'+(x.tie?'*':''),(x.gray_p_gold*100).toFixed(1)+'%'+(x.gray_tie?'*':''),x.kl.toFixed(5)]);
+  tr.cells[3].className=x.correct?'yes':'no';
+ }
+}
+function filter(){
+ const ids=Object.keys(current()).filter(id=>{
+  const arr=current()[id], start=arr[0],end=arr[arr.length-1];
+  return {all:true,gain:both(end)&&!both(start),loss:!both(end)&&both(start),error:!both(end),
+   changed:arr.some(pair=>pair.some((q,i)=>q.predicted!==start[i].predicted))}[$('filter').value];
+ }).sort();
+ $('scene').replaceChildren(...ids.map(id=>new Option(id,id)));
+ for(const k of ['prev','scene','next'])$(k).disabled=!ids.length;
+ $('cases').style.display=ids.length?'':'none';
+ if(!ids.length){$('count').textContent='没有匹配的题目';return}
+ if(ids.includes('nyu-0355'))$('scene').value='nyu-0355';
+ display();
+}
+function graph(id,v,dec,color){
+ const lo=Math.min(...v),hi=Math.max(...v);
+ const pts=v.map((a,i)=>[25+data.epochs[i]*50,lo===hi?77:105-73*(a-lo)/(hi-lo)]);
+ const svg=$(id);svg.replaceChildren();
+ function add(tag,attrs,label){
+  const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
+  for(const [key,val] of Object.entries(attrs))el.setAttribute(key,val);
+  if(label!==undefined)el.textContent=label;
+  svg.append(el);
+ }
+ for(const y of [32,68,105])add('line',{x1:19,x2:280,y1:y,y2:y,stroke:'#e1eae8'});
+ add('polyline',{points:pts.map(p=>p.join(',')).join(' '),fill:'none',stroke:color,'stroke-width':2.6});
+ pts.forEach(([x,y],i)=>{
+  add('circle',{cx:x,cy:y,r:4,fill:color});
+  add('text',{x,y:y-11,'text-anchor':'middle',fill:color,'font-size':12},v[i].toFixed(dec));
+  add('text',{x,y:133,'text-anchor':'middle',fill:'#54706f','font-size':12},data.epochs[i]+'轮');
+ });
+}
+function update(){
+ const stats=data.epochs.map(e=>data.stats[$('split').value][e]);
+ graph('both',stats.map(r=>r.both),0,'#087967');
+ graph('kl',stats.map(r=>r.mean_kl),4,'#704797');
+ graph('vis',stats.map(r=>100*r.abs_vis),2,'#aa531e');
+ $('overview').replaceChildren();
+ stats.forEach((r,i)=>row('overview',[data.epochs[i],r.orig+'/'+r.n,r.swap+'/'+r.n,r.both+'/'+r.n,r.consistent+'/'+r.n,
+ r.gray_correct+'/'+(2*r.n),r.gray_flip+'/'+(2*r.n)]));
+ filter();
+}
+$('split').onchange=update;$('filter').onchange=filter;$('scene').onchange=display;
+for(const [k,d] of [['prev',-1],['next',1]])$(k).onclick=()=>{
+ const s=$('scene');s.selectedIndex=(s.selectedIndex+d+s.length)%s.length;display();
+};
+update();
+</script></html>

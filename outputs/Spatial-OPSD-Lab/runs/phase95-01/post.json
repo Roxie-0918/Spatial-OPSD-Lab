@@ -1,0 +1,10 @@
+{
+  "exploratory": true,
+  "script": "aff3885022a38b3fb16f9bb8a24e9c25e46b3cf6168cd80ff7cc57aec382bb27",
+  "protocol": "4f1baed3edc9aec1cdf8e8040822f227129659dc227ed5f7e244b0817b88a249",
+  "gate": "2bb27b8fca37748dda44dbee9a8532473c8a0566305c587e688f96889facd296",
+  "test": "47c65eabca178dc70adadc48e32c3f70fdfbc780161e95d388369ec941e98033",
+  "comparison": "E minus C; same 3 seeds and final step",
+  "reason": "D-913 all 120 gradients above 1 with and without scale on the same trajectory",
+  "operation": "clip global norm to 1, multiply by normalized pair scale, then AdamW; effective cap varies"
+}

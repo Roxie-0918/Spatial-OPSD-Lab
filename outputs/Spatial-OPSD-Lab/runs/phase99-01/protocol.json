@@ -1,0 +1,64 @@
+{
+  "spec": {
+    "arms": [
+      "uniform",
+      "spatial",
+      "inverse",
+      "correction"
+    ],
+    "seeds": [
+      "913",
+      "916",
+      "917"
+    ],
+    "reuse": [
+      "uniform",
+      "spatial"
+    ],
+    "steps": 60,
+    "batch": 4,
+    "train_pairs": 120,
+    "n": 120,
+    "seed": 9901,
+    "bootstrap_seed": 9931,
+    "replicates": 5000,
+    "views": [
+      "original",
+      "target",
+      "row"
+    ],
+    "limit": 6,
+    "eval_batch": 10,
+    "primary": "correction - uniform, both paths correct on original, all 120 fresh boards",
+    "secondary": "inverse - uniform; correction - inverse; inverse - spatial; target and same-row following; six correct",
+    "selection": "final checkpoint only, no test-time teacher or probes",
+    "reliability": "max teacher probability * TV(blank target) * (1 - mean TV(blank other corners))",
+    "need": "(1 - student spatial score)/2; inverse ranks need, correction ranks need * reliability",
+    "weights": "ascending midrank, 0.5 to 1.5; ties at average rank; no gradients",
+    "loss": "first response position, full vocabulary reverse KL, same setup as 9.8"
+  },
+  "reference": "43676852e6f0aee68beb68ef831bf1f16f2f678604a27c675baaf98bcb6d301b",
+  "test": "f075fab4c67831a815608ca0b386da89b510b4432dafa7567337953a9165deb6",
+  "reused": {
+    "uniform-913": "575ab86e68456772ea41aaf91d4215970def3746263ba2a8cc53532b1a74c854",
+    "spatial-913": "455c562bf117f842796ca7d0f784b5b3dabb60dea13b131e9f6b6e00d8d44363",
+    "uniform-916": "0fd25d425ed7efbe37ff67bd58a0a3c4d2223a60b428bc46b5a7870e65b8f04e",
+    "spatial-916": "396b8c9e1e9fd9b1fb42335319be52c43e74d1d55dc3ab5e7cb71f9d1245c96e",
+    "uniform-917": "f699e6d4a79c5f02580e1a34902de8b79f0f5a56bcdaa6d2565bf1b9efc642b0",
+    "spatial-917": "ae6512d9231546e2744a43192cfe68d88ddc118c57431f3b3f2daee94903b277"
+  },
+  "scripts": {
+    "phase99_design.py": "3fc70d98569ed8913f33c240c4cae1bf4d32099dda7bdb3a6f96f9b4167b39e9",
+    "phase99_train.py": "8209ff5fa121cefee934af503669896b38840c5e7d348dcced99dfc3e29fc4ba",
+    "phase99_eval.py": "d226d59d18cf77282cf5a47c91643855d0cecc8d4ab5f921aef672a6c38d7ce9",
+    "phase98_cache.py": "39bab61c9222e13da616162b19134d883c6600a88c73c5c9555516b7cdef8285",
+    "phase98_train.py": "8d3ee39a81581f5a32f93705cb99a71ba102ee82cc2b8167fb3832237bfdf9e1",
+    "phase98_design.py": "c183c8285fcbbb8f634a1e86e1c46efd956e363198d4bfe8108aa8dae3f548bd",
+    "phase97_probe.py": "fd91d63c2f2184efc7ab59a7f5d4763a45cb7b7c90b4a58afad06e260bdf1a1d",
+    "phase96_eval.py": "14ecd859d2dabb699968ca0705c6a1fea3633fc8fb91027a1346ccd5ff95c4d0",
+    "phase9_infer.py": "7a7cb8f3967efa1bfbc05d6217fd58724f7e07e25a8d8478091fc6cdb6d0aa85",
+    "phase95_data.py": "52f5a01080e6c7f3d94a3c63bfdd07038f49c64827815c4487d4f5b20680475c",
+    "phase94_grids.py": "79f4f737001e1830db4392dd9e9d553bcdc5c1d50b0c63119c71747f30b9c20d",
+    "train_opsd_smoke.py": "b04962d2f9f94ebd86a6f2071ecbb57682b0aac5ff008c3e14c80a6446f855de"
+  }
+}

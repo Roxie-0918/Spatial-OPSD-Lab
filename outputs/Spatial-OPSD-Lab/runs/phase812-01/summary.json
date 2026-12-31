@@ -1,0 +1,27 @@
+{
+  "base": {
+    "generated": 14,
+    "zero": 14,
+    "full": 14,
+    "change": {
+      "gained": [],
+      "lost": [],
+      "paired_p": 1.0
+    }
+  },
+  "step512": {
+    "generated": 14,
+    "zero": 14,
+    "full": 14,
+    "change": {
+      "gained": [],
+      "lost": [],
+      "paired_p": 1.0
+    }
+  },
+  "training": {
+    "gained": [],
+    "lost": [],
+    "paired_p": 1.0
+  }
+}

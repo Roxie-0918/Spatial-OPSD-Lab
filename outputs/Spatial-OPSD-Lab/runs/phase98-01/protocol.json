@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "seeds": [
+      "913",
+      "916",
+      "917"
+    ],
+    "arms": [
+      "uniform",
+      "entropy",
+      "vis",
+      "spatial"
+    ],
+    "steps": 60,
+    "batch": 4,
+    "pairs": 120,
+    "order": "two adjacent source pairs per batch, shuffle 60 batches by seed",
+    "response": "current student unrestricted greedy first token only; full vocabulary reverse KL at that position",
+    "teacher": "frozen base, full original board with derived row and column",
+    "weights": "within-update ascending midrank, 0.5 to 1.5, detached, uniform if tied",
+    "primary": "spatial minus uniform, both orders correct on original test image",
+    "secondary": "target following and incorrect same-row following; entropy and vis controls",
+    "test_views": [
+      "original",
+      "target",
+      "row"
+    ],
+    "selection": "last only",
+    "bootstrap": 5000,
+    "bootstrap_seed": 9819
+  },
+  "train": "73a7bac28a70a997675cb24eb3f5401e69c3dd95c7c3c0aa3c46db4fa6bff71d",
+  "panels": "d0b756f4a7d049c79cc5c6dc27e96d96b0ef3a81225bfdab3d1849f7cb27804f",
+  "dev": "f0b2557369bc5860bac780b1322915e08184be8c52e2d920e8713a33ca8c7ccd",
+  "lora": {
+    "rank": 8,
+    "alpha": 16,
+    "last_layers": 8
+  },
+  "lr": 0.0001,
+  "clip": 1,
+  "weight_decay": 0,
+  "scripts": {
+    "phase98_cache.py": "39bab61c9222e13da616162b19134d883c6600a88c73c5c9555516b7cdef8285",
+    "phase98_train.py": "8d3ee39a81581f5a32f93705cb99a71ba102ee82cc2b8167fb3832237bfdf9e1",
+    "phase98_design.py": "c183c8285fcbbb8f634a1e86e1c46efd956e363198d4bfe8108aa8dae3f548bd",
+    "phase97_probe.py": "fd91d63c2f2184efc7ab59a7f5d4763a45cb7b7c90b4a58afad06e260bdf1a1d",
+    "phase98_eval.py": "aefd5834810301dd2a8ab066e96c99d4556f365be02283518f69ce3695adb3b7",
+    "train_opsd_smoke.py": "b04962d2f9f94ebd86a6f2071ecbb57682b0aac5ff008c3e14c80a6446f855de",
+    "phase9_data.py": "685ca525144fad370c8e05dbca4ab911c13d0b248055c5a925c9f55956012a3a"
+  }
+}

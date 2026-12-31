@@ -1,0 +1,69 @@
+{
+  "spec": {
+    "models": [
+      "base",
+      "correction-913",
+      "correction-916",
+      "correction-917"
+    ],
+    "views": [
+      "original",
+      "target"
+    ],
+    "planner": "text only, 1-based row,column, no retry",
+    "compare": "same 80 groups as 9.11, central 3x3 vs intact 5x5 on the original route prompt",
+    "other": "tool crop at predicted cell vs true endpoint OCR; one answer per route for text planning",
+    "plan_tokens": 12,
+    "visual_tokens": 6,
+    "visual_batch": 10,
+    "ocr": "What handwritten digit is shown? Reply with the digit only.",
+    "bootstrap_seed": 91202,
+    "replicates": 5000
+  },
+  "prior": "7ae90f0588fdda569593dc80691cd3064a46c40ca6cf0f279481994a325fa038",
+  "weights": {
+    "base": "base",
+    "correction-913": "05e0de907b84fd2a5860aa2c55498b5d24eeac8d0872ac4706d4b7208eea07b1",
+    "correction-916": "c98613d3d08b34f48a9e3e85eea023b229c5f9ba495f506157f2efa7e825fb43",
+    "correction-917": "1265965a9a91d12a3622d414f721a0d32c0b3e7ddb445d26557ee312b29f1962"
+  },
+  "prompts": {
+    "short-0": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell left, then one cell up. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "side-0": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell left, then one cell up, then one cell right. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "detour-0": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell right, then one cell up, then one cell left, then one cell left. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "outer-0": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell left, then one cell up, then one cell left, then one cell up. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "short-1": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell up, then one cell left. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "side-1": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell up, then one cell left, then one cell down. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "detour-1": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell down, then one cell left, then one cell up, then one cell up. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "outer-1": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell up, then one cell left, then one cell up, then one cell left. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "short-2": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell left, then one cell down. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "side-2": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell left, then one cell down, then one cell right. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "detour-2": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell right, then one cell down, then one cell left, then one cell left. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "outer-2": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell left, then one cell down, then one cell left, then one cell down. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "short-3": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell down, then one cell left. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "side-3": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell down, then one cell left, then one cell up. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "detour-3": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell up, then one cell left, then one cell down, then one cell down. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "outer-3": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell down, then one cell left, then one cell down, then one cell left. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "short-4": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell right, then one cell up. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "side-4": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell right, then one cell up, then one cell left. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "detour-4": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell left, then one cell up, then one cell right, then one cell right. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "outer-4": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell right, then one cell up, then one cell right, then one cell up. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "short-5": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell up, then one cell right. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "side-5": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell up, then one cell right, then one cell down. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "detour-5": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell down, then one cell right, then one cell up, then one cell up. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "outer-5": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell up, then one cell right, then one cell up, then one cell right. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "short-6": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell right, then one cell down. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "side-6": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell right, then one cell down, then one cell left. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "detour-6": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell left, then one cell down, then one cell right, then one cell right. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "outer-6": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell right, then one cell down, then one cell right, then one cell down. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "short-7": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell down, then one cell right. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "side-7": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell down, then one cell right, then one cell up. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "detour-7": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell up, then one cell right, then one cell down, then one cell down. What is the final row and column? Reply with two integers in row,column order separated by a comma only.",
+    "outer-7": "A grid has 5 rows and 5 columns. Rows increase from top to bottom, columns from left to right. Both start at 1. Start at row 3, column 3. Move one cell down, then one cell right, then one cell down, then one cell right. What is the final row and column? Reply with two integers in row,column order separated by a comma only."
+  },
+  "code": {
+    "phase912_design.py": "d3ec14cc156e45723b5b3bb7638fe45bce7a15e4c2ff006f679bb73c87d269cc",
+    "phase912_run.py": "f28a9e5127b1e9c7f80c1a5db702b35bb0c8fe1b9aa13dd320eb6a4c0a31778b",
+    "phase911_run.py": "49a3d48b5ed4ac4ac755f5b17cd91fe9ac8196a02ecb8b7f3d457acef9801a34"
+  }
+}

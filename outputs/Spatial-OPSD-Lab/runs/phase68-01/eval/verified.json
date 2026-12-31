@@ -1,0 +1,9 @@
+{
+  "weights": {
+    "ordinary": "e927acc70d7d3109bd67be91b9f037983a48ddf80e4d35cd14d79bc683ccb73a",
+    "pcgrad": "5f27f1d88b47fa2efa0eaea3a0a39fd544d9dac8f89e1b5808e03422376ea1c2"
+  },
+  "dev_sha256": "4008972d1d2cd7dc285bbbd889dbf584b47cd510b359fc70a68c8fbb5347de7c",
+  "script_sha256": "7da5bea24f7355e1b359bbf62c5503c42bac2652e760f994320b1a44e6c8650d",
+  "seconds": 216.9086588
+}

@@ -1,0 +1,11 @@
+{
+  "key": "uniform-913",
+  "protocol": "43676852e6f0aee68beb68ef831bf1f16f2f678604a27c675baaf98bcb6d301b",
+  "initial": "7a0e1f7cb9aa26f7ff66669977bf1badadc96b9ab41f224513e15d8dfa38f5e2",
+  "weights": "c5eab7c0dc21d3487ef46c332873d045e789de36fea858ff5309170148fe5deb",
+  "steps": "30298bd9bfc601b38f59f9f832dd1bea0aa15dea49641c02a806f599e1f0c05f",
+  "drift": 0.0,
+  "adapter": "72a4699f0745dec0aa87769a9a5fe7c1258d9295c10b363604180b1cd0f5401d",
+  "seconds": 15.96900000000096,
+  "peak": 4.460518836975098
+}

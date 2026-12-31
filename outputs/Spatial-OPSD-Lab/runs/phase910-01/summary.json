@@ -1,0 +1,2675 @@
+{
+  "arms": {
+    "g3_short": {
+      "base": {
+        "success": 27.500000000000004,
+        "single": 36.25,
+        "valid": 100,
+        "first": 32.5,
+        "last": 40.0,
+        "changed": 0
+      },
+      "uniform": {
+        "success": 53.33333333333333,
+        "single": 61.25,
+        "valid": 100,
+        "first": 64.16666666666667,
+        "last": 58.33333333333333,
+        "changed": 45.416666666666664
+      },
+      "spatial": {
+        "success": 53.333333333333336,
+        "single": 60.416666666666664,
+        "valid": 100,
+        "first": 63.33333333333333,
+        "last": 57.49999999999999,
+        "changed": 47.08333333333333
+      },
+      "inverse": {
+        "success": 53.333333333333336,
+        "single": 63.333333333333336,
+        "valid": 100,
+        "first": 66.66666666666667,
+        "last": 60.0,
+        "changed": 46.666666666666664
+      },
+      "correction": {
+        "success": 55.0,
+        "single": 63.75,
+        "valid": 100,
+        "first": 67.5,
+        "last": 60.0,
+        "changed": 47.5
+      }
+    },
+    "g3_side": {
+      "base": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 0,
+        "last": 10.0,
+        "changed": 0
+      },
+      "uniform": {
+        "success": 0,
+        "single": 0.8333333333333334,
+        "valid": 100,
+        "first": 1.6666666666666667,
+        "last": 0,
+        "changed": 62.5
+      },
+      "spatial": {
+        "success": 0,
+        "single": 0.8333333333333334,
+        "valid": 100,
+        "first": 1.6666666666666667,
+        "last": 0,
+        "changed": 65.0
+      },
+      "inverse": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 62.91666666666667
+      },
+      "correction": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 64.16666666666667
+      }
+    },
+    "g3_detour": {
+      "base": {
+        "success": 17.5,
+        "single": 28.749999999999996,
+        "valid": 100,
+        "first": 25.0,
+        "last": 32.5,
+        "changed": 0
+      },
+      "uniform": {
+        "success": 32.5,
+        "single": 47.5,
+        "valid": 100,
+        "first": 51.666666666666664,
+        "last": 43.333333333333336,
+        "changed": 56.25
+      },
+      "spatial": {
+        "success": 32.5,
+        "single": 44.166666666666664,
+        "valid": 100,
+        "first": 46.666666666666664,
+        "last": 41.666666666666664,
+        "changed": 56.666666666666664
+      },
+      "inverse": {
+        "success": 34.166666666666664,
+        "single": 45.833333333333336,
+        "valid": 99.58333333333333,
+        "first": 46.666666666666664,
+        "last": 45.0,
+        "changed": 57.08333333333333
+      },
+      "correction": {
+        "success": 32.5,
+        "single": 45.0,
+        "valid": 99.58333333333333,
+        "first": 47.5,
+        "last": 42.5,
+        "changed": 58.75
+      }
+    },
+    "g5_short": {
+      "base": {
+        "success": 0,
+        "single": 12.5,
+        "valid": 100,
+        "first": 7.5,
+        "last": 17.5,
+        "changed": 0,
+        "follow": 22.5,
+        "retain": 5.0,
+        "changed_outer": 42.5,
+        "changed_target": 5.0
+      },
+      "uniform": {
+        "success": 0,
+        "single": 4.583333333333333,
+        "valid": 100,
+        "first": 2.5,
+        "last": 6.666666666666667,
+        "changed": 40.416666666666664,
+        "follow": 35.833333333333336,
+        "retain": 2.5,
+        "changed_outer": 58.333333333333336,
+        "changed_target": 7.5
+      },
+      "spatial": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 2.5,
+        "last": 7.5,
+        "changed": 40.833333333333336,
+        "follow": 37.5,
+        "retain": 2.5,
+        "changed_outer": 58.33333333333333,
+        "changed_target": 6.666666666666667
+      },
+      "inverse": {
+        "success": 0,
+        "single": 5.833333333333333,
+        "valid": 100,
+        "first": 2.5,
+        "last": 9.166666666666666,
+        "changed": 45.833333333333336,
+        "follow": 31.666666666666668,
+        "retain": 1.6666666666666667,
+        "changed_outer": 56.66666666666667,
+        "changed_target": 6.666666666666667
+      },
+      "correction": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 2.5,
+        "last": 7.5,
+        "changed": 44.583333333333336,
+        "follow": 34.16666666666667,
+        "retain": 1.6666666666666667,
+        "changed_outer": 55.0,
+        "changed_target": 6.666666666666667
+      }
+    },
+    "g5_side": {
+      "base": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 7.5,
+        "last": 5.0,
+        "changed": 0
+      },
+      "uniform": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 8.333333333333334,
+        "last": 4.166666666666667,
+        "changed": 46.666666666666664
+      },
+      "spatial": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 9.166666666666666,
+        "last": 3.3333333333333335,
+        "changed": 46.25
+      },
+      "inverse": {
+        "success": 0,
+        "single": 5.833333333333333,
+        "valid": 100,
+        "first": 7.5,
+        "last": 4.166666666666667,
+        "changed": 48.333333333333336
+      },
+      "correction": {
+        "success": 0,
+        "single": 5.833333333333333,
+        "valid": 100,
+        "first": 7.5,
+        "last": 4.166666666666667,
+        "changed": 48.75
+      }
+    },
+    "g5_detour": {
+      "base": {
+        "success": 0,
+        "single": 8.75,
+        "valid": 100,
+        "first": 5.0,
+        "last": 12.5,
+        "changed": 0
+      },
+      "uniform": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 5.0,
+        "last": 7.5,
+        "changed": 48.333333333333336
+      },
+      "spatial": {
+        "success": 0,
+        "single": 5.833333333333333,
+        "valid": 100,
+        "first": 5.833333333333333,
+        "last": 5.833333333333333,
+        "changed": 47.5
+      },
+      "inverse": {
+        "success": 0,
+        "single": 6.666666666666667,
+        "valid": 100,
+        "first": 5.0,
+        "last": 8.333333333333334,
+        "changed": 53.75
+      },
+      "correction": {
+        "success": 0,
+        "single": 6.666666666666667,
+        "valid": 100,
+        "first": 5.0,
+        "last": 8.333333333333334,
+        "changed": 52.5
+      }
+    },
+    "g5_outer": {
+      "base": {
+        "success": 22.5,
+        "single": 33.75,
+        "valid": 100,
+        "first": 35.0,
+        "last": 32.5,
+        "changed": 0
+      },
+      "uniform": {
+        "success": 27.5,
+        "single": 47.083333333333336,
+        "valid": 100,
+        "first": 45.833333333333336,
+        "last": 48.333333333333336,
+        "changed": 45.833333333333336
+      },
+      "spatial": {
+        "success": 30.833333333333332,
+        "single": 48.333333333333336,
+        "valid": 100,
+        "first": 49.166666666666664,
+        "last": 47.5,
+        "changed": 45.0
+      },
+      "inverse": {
+        "success": 25.833333333333332,
+        "single": 47.083333333333336,
+        "valid": 100,
+        "first": 47.5,
+        "last": 46.666666666666664,
+        "changed": 52.91666666666667
+      },
+      "correction": {
+        "success": 26.666666666666668,
+        "single": 46.666666666666664,
+        "valid": 100,
+        "first": 45.833333333333336,
+        "last": 47.5,
+        "changed": 52.916666666666664
+      }
+    },
+    "g5_coordinate": {
+      "base": {
+        "success": 45.0,
+        "single": 50.0,
+        "valid": 100,
+        "first": 50.0,
+        "last": 50.0,
+        "changed": 0
+      },
+      "uniform": {
+        "success": 40.833333333333336,
+        "single": 52.916666666666664,
+        "valid": 100,
+        "first": 55.833333333333336,
+        "last": 50.0,
+        "changed": 10.416666666666668
+      },
+      "spatial": {
+        "success": 42.5,
+        "single": 54.16666666666667,
+        "valid": 100,
+        "first": 56.666666666666664,
+        "last": 51.66666666666667,
+        "changed": 11.25
+      },
+      "inverse": {
+        "success": 39.166666666666664,
+        "single": 52.916666666666664,
+        "valid": 100,
+        "first": 56.666666666666664,
+        "last": 49.166666666666664,
+        "changed": 11.25
+      },
+      "correction": {
+        "success": 38.333333333333336,
+        "single": 51.666666666666664,
+        "valid": 100,
+        "first": 55.833333333333336,
+        "last": 47.5,
+        "changed": 10.416666666666666
+      }
+    },
+    "nyu": {
+      "base": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "uniform": {
+        "success": 71.875,
+        "single": 82.29166666666667,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.77083333333333,
+        "changed": 0.2604166666666667
+      },
+      "spatial": {
+        "success": 71.875,
+        "single": 82.55208333333333,
+        "valid": 100,
+        "first": 83.33333333333333,
+        "last": 81.77083333333333,
+        "changed": 0.5208333333333334
+      },
+      "inverse": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "correction": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      }
+    },
+    "coco": {
+      "base": {
+        "success": 0,
+        "single": 31.132075471698112,
+        "valid": 100,
+        "first": 28.30188679245283,
+        "last": 33.9622641509434,
+        "changed": 0
+      },
+      "uniform": {
+        "success": 0,
+        "single": 34.276729559748425,
+        "valid": 100,
+        "first": 32.70440251572327,
+        "last": 35.84905660377358,
+        "changed": 13.20754716981132
+      },
+      "spatial": {
+        "success": 0,
+        "single": 34.90566037735849,
+        "valid": 100,
+        "first": 33.333333333333336,
+        "last": 36.47798742138365,
+        "changed": 13.522012578616353
+      },
+      "inverse": {
+        "success": 0,
+        "single": 34.59119496855346,
+        "valid": 100,
+        "first": 33.333333333333336,
+        "last": 35.84905660377358,
+        "changed": 13.522012578616351
+      },
+      "correction": {
+        "success": 0,
+        "single": 34.59119496855346,
+        "valid": 100,
+        "first": 33.333333333333336,
+        "last": 35.84905660377358,
+        "changed": 13.20754716981132
+      }
+    },
+    "count": {
+      "base": {
+        "success": 82.68839103869654,
+        "single": 82.68839103869654,
+        "valid": 100,
+        "first": 82.68839103869654,
+        "last": 82.68839103869654,
+        "changed": 0
+      },
+      "uniform": {
+        "success": 84.79293957909029,
+        "single": 84.79293957909029,
+        "valid": 100,
+        "first": 84.79293957909029,
+        "last": 84.79293957909029,
+        "changed": 2.5797691785471826
+      },
+      "spatial": {
+        "success": 84.99660556687033,
+        "single": 84.99660556687033,
+        "valid": 100,
+        "first": 84.99660556687033,
+        "last": 84.99660556687033,
+        "changed": 2.987101154107264
+      },
+      "inverse": {
+        "success": 84.3856076035302,
+        "single": 84.3856076035302,
+        "valid": 100,
+        "first": 84.3856076035302,
+        "last": 84.3856076035302,
+        "changed": 1.8329938900203666
+      },
+      "correction": {
+        "success": 84.65716225390359,
+        "single": 84.65716225390359,
+        "valid": 100,
+        "first": 84.65716225390359,
+        "last": 84.65716225390359,
+        "changed": 2.0366598778004072
+      }
+    }
+  },
+  "per_model": {
+    "g3_short": {
+      "base": {
+        "success": 27.500000000000004,
+        "single": 36.25,
+        "valid": 100,
+        "first": 32.5,
+        "last": 40.0,
+        "changed": 0
+      },
+      "uniform-913": {
+        "success": 52.5,
+        "single": 61.25000000000001,
+        "valid": 100,
+        "first": 65.0,
+        "last": 57.49999999999999,
+        "changed": 43.75
+      },
+      "spatial-913": {
+        "success": 55.00000000000001,
+        "single": 61.25000000000001,
+        "valid": 100,
+        "first": 65.0,
+        "last": 57.49999999999999,
+        "changed": 46.25
+      },
+      "inverse-913": {
+        "success": 52.5,
+        "single": 62.5,
+        "valid": 100,
+        "first": 65.0,
+        "last": 60.0,
+        "changed": 45.0
+      },
+      "correction-913": {
+        "success": 55.00000000000001,
+        "single": 63.74999999999999,
+        "valid": 100,
+        "first": 67.5,
+        "last": 60.0,
+        "changed": 46.25
+      },
+      "uniform-916": {
+        "success": 50.0,
+        "single": 58.75,
+        "valid": 100,
+        "first": 60.0,
+        "last": 57.49999999999999,
+        "changed": 42.5
+      },
+      "spatial-916": {
+        "success": 50.0,
+        "single": 57.49999999999999,
+        "valid": 100,
+        "first": 57.49999999999999,
+        "last": 57.49999999999999,
+        "changed": 43.75
+      },
+      "inverse-916": {
+        "success": 52.5,
+        "single": 61.25000000000001,
+        "valid": 100,
+        "first": 62.5,
+        "last": 60.0,
+        "changed": 43.75
+      },
+      "correction-916": {
+        "success": 52.5,
+        "single": 61.25000000000001,
+        "valid": 100,
+        "first": 62.5,
+        "last": 60.0,
+        "changed": 43.75
+      },
+      "uniform-917": {
+        "success": 57.49999999999999,
+        "single": 63.74999999999999,
+        "valid": 100,
+        "first": 67.5,
+        "last": 60.0,
+        "changed": 50.0
+      },
+      "spatial-917": {
+        "success": 55.00000000000001,
+        "single": 62.5,
+        "valid": 100,
+        "first": 67.5,
+        "last": 57.49999999999999,
+        "changed": 51.24999999999999
+      },
+      "inverse-917": {
+        "success": 55.00000000000001,
+        "single": 66.25,
+        "valid": 100,
+        "first": 72.5,
+        "last": 60.0,
+        "changed": 51.24999999999999
+      },
+      "correction-917": {
+        "success": 57.49999999999999,
+        "single": 66.25,
+        "valid": 100,
+        "first": 72.5,
+        "last": 60.0,
+        "changed": 52.5
+      }
+    },
+    "g3_side": {
+      "base": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 0,
+        "last": 10.0,
+        "changed": 0
+      },
+      "uniform-913": {
+        "success": 0,
+        "single": 0,
+        "valid": 100,
+        "first": 0,
+        "last": 0,
+        "changed": 60.0
+      },
+      "spatial-913": {
+        "success": 0,
+        "single": 0,
+        "valid": 100,
+        "first": 0,
+        "last": 0,
+        "changed": 65.0
+      },
+      "inverse-913": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 62.5
+      },
+      "correction-913": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 65.0
+      },
+      "uniform-916": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 56.25
+      },
+      "spatial-916": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 56.25
+      },
+      "inverse-916": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 55.00000000000001
+      },
+      "correction-916": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 56.25
+      },
+      "uniform-917": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 71.25
+      },
+      "spatial-917": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 73.75
+      },
+      "inverse-917": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 71.25
+      },
+      "correction-917": {
+        "success": 0,
+        "single": 1.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 0,
+        "changed": 71.25
+      }
+    },
+    "g3_detour": {
+      "base": {
+        "success": 17.5,
+        "single": 28.749999999999996,
+        "valid": 100,
+        "first": 25.0,
+        "last": 32.5,
+        "changed": 0
+      },
+      "uniform-913": {
+        "success": 35.0,
+        "single": 51.24999999999999,
+        "valid": 100,
+        "first": 52.5,
+        "last": 50.0,
+        "changed": 50.0
+      },
+      "spatial-913": {
+        "success": 37.5,
+        "single": 45.0,
+        "valid": 100,
+        "first": 42.5,
+        "last": 47.5,
+        "changed": 52.5
+      },
+      "inverse-913": {
+        "success": 37.5,
+        "single": 50.0,
+        "valid": 98.75,
+        "first": 47.5,
+        "last": 52.5,
+        "changed": 51.24999999999999
+      },
+      "correction-913": {
+        "success": 35.0,
+        "single": 50.0,
+        "valid": 98.75,
+        "first": 52.5,
+        "last": 47.5,
+        "changed": 53.75
+      },
+      "uniform-916": {
+        "success": 35.0,
+        "single": 48.75,
+        "valid": 100,
+        "first": 50.0,
+        "last": 47.5,
+        "changed": 47.5
+      },
+      "spatial-916": {
+        "success": 32.5,
+        "single": 45.0,
+        "valid": 100,
+        "first": 47.5,
+        "last": 42.5,
+        "changed": 47.5
+      },
+      "inverse-916": {
+        "success": 32.5,
+        "single": 45.0,
+        "valid": 100,
+        "first": 45.0,
+        "last": 45.0,
+        "changed": 50.0
+      },
+      "correction-916": {
+        "success": 32.5,
+        "single": 43.75,
+        "valid": 100,
+        "first": 42.5,
+        "last": 45.0,
+        "changed": 51.24999999999999
+      },
+      "uniform-917": {
+        "success": 27.500000000000004,
+        "single": 42.5,
+        "valid": 100,
+        "first": 52.5,
+        "last": 32.5,
+        "changed": 71.25
+      },
+      "spatial-917": {
+        "success": 27.500000000000004,
+        "single": 42.5,
+        "valid": 100,
+        "first": 50.0,
+        "last": 35.0,
+        "changed": 70.0
+      },
+      "inverse-917": {
+        "success": 32.5,
+        "single": 42.5,
+        "valid": 100,
+        "first": 47.5,
+        "last": 37.5,
+        "changed": 70.0
+      },
+      "correction-917": {
+        "success": 30.0,
+        "single": 41.25,
+        "valid": 100,
+        "first": 47.5,
+        "last": 35.0,
+        "changed": 71.25
+      }
+    },
+    "g5_short": {
+      "base": {
+        "success": 0,
+        "single": 12.5,
+        "valid": 100,
+        "first": 7.5,
+        "last": 17.5,
+        "changed": 0,
+        "follow": 22.5,
+        "retain": 5.0,
+        "changed_outer": 42.5,
+        "changed_target": 5.0
+      },
+      "uniform-913": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 2.5,
+        "last": 7.5,
+        "changed": 36.25,
+        "follow": 40.0,
+        "retain": 2.5,
+        "changed_outer": 55.00000000000001,
+        "changed_target": 5.0
+      },
+      "spatial-913": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 2.5,
+        "last": 7.5,
+        "changed": 36.25,
+        "follow": 40.0,
+        "retain": 2.5,
+        "changed_outer": 52.5,
+        "changed_target": 5.0
+      },
+      "inverse-913": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 2.5,
+        "last": 7.5,
+        "changed": 43.75,
+        "follow": 35.0,
+        "retain": 2.5,
+        "changed_outer": 55.00000000000001,
+        "changed_target": 7.5
+      },
+      "correction-913": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 2.5,
+        "last": 7.5,
+        "changed": 38.75,
+        "follow": 35.0,
+        "retain": 2.5,
+        "changed_outer": 52.5,
+        "changed_target": 5.0
+      },
+      "uniform-916": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 2.5,
+        "last": 7.5,
+        "changed": 38.75,
+        "follow": 32.5,
+        "retain": 2.5,
+        "changed_outer": 60.0,
+        "changed_target": 7.5
+      },
+      "spatial-916": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 2.5,
+        "last": 7.5,
+        "changed": 37.5,
+        "follow": 35.0,
+        "retain": 2.5,
+        "changed_outer": 65.0,
+        "changed_target": 12.5
+      },
+      "inverse-916": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 10.0,
+        "changed": 46.25,
+        "follow": 27.500000000000004,
+        "retain": 2.5,
+        "changed_outer": 55.00000000000001,
+        "changed_target": 5.0
+      },
+      "correction-916": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 10.0,
+        "changed": 45.0,
+        "follow": 27.500000000000004,
+        "retain": 2.5,
+        "changed_outer": 52.5,
+        "changed_target": 7.5
+      },
+      "uniform-917": {
+        "success": 0,
+        "single": 3.75,
+        "valid": 100,
+        "first": 2.5,
+        "last": 5.0,
+        "changed": 46.25,
+        "follow": 35.0,
+        "retain": 2.5,
+        "changed_outer": 60.0,
+        "changed_target": 10.0
+      },
+      "spatial-917": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 2.5,
+        "last": 7.5,
+        "changed": 48.75,
+        "follow": 37.5,
+        "retain": 2.5,
+        "changed_outer": 57.49999999999999,
+        "changed_target": 2.5
+      },
+      "inverse-917": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 2.5,
+        "last": 10.0,
+        "changed": 47.5,
+        "follow": 32.5,
+        "retain": 0,
+        "changed_outer": 60.0,
+        "changed_target": 7.5
+      },
+      "correction-917": {
+        "success": 0,
+        "single": 3.75,
+        "valid": 100,
+        "first": 2.5,
+        "last": 5.0,
+        "changed": 50.0,
+        "follow": 40.0,
+        "retain": 0,
+        "changed_outer": 60.0,
+        "changed_target": 7.5
+      }
+    },
+    "g5_side": {
+      "base": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 7.5,
+        "last": 5.0,
+        "changed": 0
+      },
+      "uniform-913": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 7.5,
+        "last": 5.0,
+        "changed": 42.5
+      },
+      "spatial-913": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 10.0,
+        "last": 2.5,
+        "changed": 41.25
+      },
+      "inverse-913": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 10.0,
+        "last": 2.5,
+        "changed": 43.75
+      },
+      "correction-913": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 10.0,
+        "last": 2.5,
+        "changed": 42.5
+      },
+      "uniform-916": {
+        "success": 0,
+        "single": 7.5,
+        "valid": 100,
+        "first": 10.0,
+        "last": 5.0,
+        "changed": 45.0
+      },
+      "spatial-916": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 7.5,
+        "last": 5.0,
+        "changed": 45.0
+      },
+      "inverse-916": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 7.5,
+        "last": 5.0,
+        "changed": 45.0
+      },
+      "correction-916": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 7.5,
+        "last": 5.0,
+        "changed": 46.25
+      },
+      "uniform-917": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 7.5,
+        "last": 2.5,
+        "changed": 52.5
+      },
+      "spatial-917": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 10.0,
+        "last": 2.5,
+        "changed": 52.5
+      },
+      "inverse-917": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 5.0,
+        "last": 5.0,
+        "changed": 56.25
+      },
+      "correction-917": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 5.0,
+        "last": 5.0,
+        "changed": 57.49999999999999
+      }
+    },
+    "g5_detour": {
+      "base": {
+        "success": 0,
+        "single": 8.75,
+        "valid": 100,
+        "first": 5.0,
+        "last": 12.5,
+        "changed": 0
+      },
+      "uniform-913": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 5.0,
+        "last": 7.5,
+        "changed": 38.75
+      },
+      "spatial-913": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 5.0,
+        "last": 7.5,
+        "changed": 38.75
+      },
+      "inverse-913": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 5.0,
+        "last": 7.5,
+        "changed": 43.75
+      },
+      "correction-913": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 5.0,
+        "last": 7.5,
+        "changed": 41.25
+      },
+      "uniform-916": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 5.0,
+        "last": 7.5,
+        "changed": 46.25
+      },
+      "spatial-916": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 7.5,
+        "last": 5.0,
+        "changed": 43.75
+      },
+      "inverse-916": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 5.0,
+        "last": 7.5,
+        "changed": 53.75
+      },
+      "correction-916": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 5.0,
+        "last": 7.5,
+        "changed": 52.5
+      },
+      "uniform-917": {
+        "success": 0,
+        "single": 6.25,
+        "valid": 100,
+        "first": 5.0,
+        "last": 7.5,
+        "changed": 60.0
+      },
+      "spatial-917": {
+        "success": 0,
+        "single": 5.0,
+        "valid": 100,
+        "first": 5.0,
+        "last": 5.0,
+        "changed": 60.0
+      },
+      "inverse-917": {
+        "success": 0,
+        "single": 7.5,
+        "valid": 100,
+        "first": 5.0,
+        "last": 10.0,
+        "changed": 63.74999999999999
+      },
+      "correction-917": {
+        "success": 0,
+        "single": 7.5,
+        "valid": 100,
+        "first": 5.0,
+        "last": 10.0,
+        "changed": 63.74999999999999
+      }
+    },
+    "g5_outer": {
+      "base": {
+        "success": 22.5,
+        "single": 33.75,
+        "valid": 100,
+        "first": 35.0,
+        "last": 32.5,
+        "changed": 0
+      },
+      "uniform-913": {
+        "success": 30.0,
+        "single": 46.25,
+        "valid": 100,
+        "first": 45.0,
+        "last": 47.5,
+        "changed": 43.75
+      },
+      "spatial-913": {
+        "success": 30.0,
+        "single": 46.25,
+        "valid": 100,
+        "first": 47.5,
+        "last": 45.0,
+        "changed": 43.75
+      },
+      "inverse-913": {
+        "success": 30.0,
+        "single": 50.0,
+        "valid": 100,
+        "first": 52.5,
+        "last": 47.5,
+        "changed": 47.5
+      },
+      "correction-913": {
+        "success": 32.5,
+        "single": 51.24999999999999,
+        "valid": 100,
+        "first": 52.5,
+        "last": 50.0,
+        "changed": 48.75
+      },
+      "uniform-916": {
+        "success": 30.0,
+        "single": 47.5,
+        "valid": 100,
+        "first": 47.5,
+        "last": 47.5,
+        "changed": 38.75
+      },
+      "spatial-916": {
+        "success": 32.5,
+        "single": 50.0,
+        "valid": 100,
+        "first": 52.5,
+        "last": 47.5,
+        "changed": 37.5
+      },
+      "inverse-916": {
+        "success": 22.5,
+        "single": 45.0,
+        "valid": 100,
+        "first": 45.0,
+        "last": 45.0,
+        "changed": 55.00000000000001
+      },
+      "correction-916": {
+        "success": 22.5,
+        "single": 43.75,
+        "valid": 100,
+        "first": 42.5,
+        "last": 45.0,
+        "changed": 50.0
+      },
+      "uniform-917": {
+        "success": 22.5,
+        "single": 47.5,
+        "valid": 100,
+        "first": 45.0,
+        "last": 50.0,
+        "changed": 55.00000000000001
+      },
+      "spatial-917": {
+        "success": 30.0,
+        "single": 48.75,
+        "valid": 100,
+        "first": 47.5,
+        "last": 50.0,
+        "changed": 53.75
+      },
+      "inverse-917": {
+        "success": 25.0,
+        "single": 46.25,
+        "valid": 100,
+        "first": 45.0,
+        "last": 47.5,
+        "changed": 56.25
+      },
+      "correction-917": {
+        "success": 25.0,
+        "single": 45.0,
+        "valid": 100,
+        "first": 42.5,
+        "last": 47.5,
+        "changed": 60.0
+      }
+    },
+    "g5_coordinate": {
+      "base": {
+        "success": 45.0,
+        "single": 50.0,
+        "valid": 100,
+        "first": 50.0,
+        "last": 50.0,
+        "changed": 0
+      },
+      "uniform-913": {
+        "success": 40.0,
+        "single": 52.5,
+        "valid": 100,
+        "first": 55.00000000000001,
+        "last": 50.0,
+        "changed": 8.75
+      },
+      "spatial-913": {
+        "success": 45.0,
+        "single": 55.00000000000001,
+        "valid": 100,
+        "first": 55.00000000000001,
+        "last": 55.00000000000001,
+        "changed": 10.0
+      },
+      "inverse-913": {
+        "success": 37.5,
+        "single": 52.5,
+        "valid": 100,
+        "first": 57.49999999999999,
+        "last": 47.5,
+        "changed": 11.25
+      },
+      "correction-913": {
+        "success": 37.5,
+        "single": 50.0,
+        "valid": 100,
+        "first": 55.00000000000001,
+        "last": 45.0,
+        "changed": 8.75
+      },
+      "uniform-916": {
+        "success": 42.5,
+        "single": 52.5,
+        "valid": 100,
+        "first": 55.00000000000001,
+        "last": 50.0,
+        "changed": 8.75
+      },
+      "spatial-916": {
+        "success": 42.5,
+        "single": 53.75,
+        "valid": 100,
+        "first": 57.49999999999999,
+        "last": 50.0,
+        "changed": 10.0
+      },
+      "inverse-916": {
+        "success": 40.0,
+        "single": 52.5,
+        "valid": 100,
+        "first": 55.00000000000001,
+        "last": 50.0,
+        "changed": 8.75
+      },
+      "correction-916": {
+        "success": 37.5,
+        "single": 51.24999999999999,
+        "valid": 100,
+        "first": 55.00000000000001,
+        "last": 47.5,
+        "changed": 10.0
+      },
+      "uniform-917": {
+        "success": 40.0,
+        "single": 53.75,
+        "valid": 100,
+        "first": 57.49999999999999,
+        "last": 50.0,
+        "changed": 13.750000000000002
+      },
+      "spatial-917": {
+        "success": 40.0,
+        "single": 53.75,
+        "valid": 100,
+        "first": 57.49999999999999,
+        "last": 50.0,
+        "changed": 13.750000000000002
+      },
+      "inverse-917": {
+        "success": 40.0,
+        "single": 53.75,
+        "valid": 100,
+        "first": 57.49999999999999,
+        "last": 50.0,
+        "changed": 13.750000000000002
+      },
+      "correction-917": {
+        "success": 40.0,
+        "single": 53.75,
+        "valid": 100,
+        "first": 57.49999999999999,
+        "last": 50.0,
+        "changed": 12.5
+      }
+    },
+    "nyu": {
+      "base": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "uniform-913": {
+        "success": 71.875,
+        "single": 82.8125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 82.8125,
+        "changed": 0.78125
+      },
+      "spatial-913": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "inverse-913": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "correction-913": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "uniform-916": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "spatial-916": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "inverse-916": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "correction-916": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "uniform-917": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "spatial-917": {
+        "success": 71.875,
+        "single": 83.59375,
+        "valid": 100,
+        "first": 84.375,
+        "last": 82.8125,
+        "changed": 1.5625
+      },
+      "inverse-917": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      },
+      "correction-917": {
+        "success": 71.875,
+        "single": 82.03125,
+        "valid": 100,
+        "first": 82.8125,
+        "last": 81.25,
+        "changed": 0
+      }
+    },
+    "coco": {
+      "base": {
+        "success": 0,
+        "single": 31.132075471698112,
+        "valid": 100,
+        "first": 28.30188679245283,
+        "last": 33.9622641509434,
+        "changed": 0
+      },
+      "uniform-913": {
+        "success": 0,
+        "single": 33.0188679245283,
+        "valid": 100,
+        "first": 32.075471698113205,
+        "last": 33.9622641509434,
+        "changed": 9.433962264150944
+      },
+      "spatial-913": {
+        "success": 0,
+        "single": 33.0188679245283,
+        "valid": 100,
+        "first": 32.075471698113205,
+        "last": 33.9622641509434,
+        "changed": 8.49056603773585
+      },
+      "inverse-913": {
+        "success": 0,
+        "single": 33.9622641509434,
+        "valid": 100,
+        "first": 32.075471698113205,
+        "last": 35.84905660377358,
+        "changed": 11.320754716981133
+      },
+      "correction-913": {
+        "success": 0,
+        "single": 33.9622641509434,
+        "valid": 100,
+        "first": 32.075471698113205,
+        "last": 35.84905660377358,
+        "changed": 9.433962264150944
+      },
+      "uniform-916": {
+        "success": 0,
+        "single": 33.9622641509434,
+        "valid": 100,
+        "first": 32.075471698113205,
+        "last": 35.84905660377358,
+        "changed": 13.20754716981132
+      },
+      "spatial-916": {
+        "success": 0,
+        "single": 35.84905660377358,
+        "valid": 100,
+        "first": 33.9622641509434,
+        "last": 37.735849056603776,
+        "changed": 15.09433962264151
+      },
+      "inverse-916": {
+        "success": 0,
+        "single": 34.90566037735849,
+        "valid": 100,
+        "first": 33.9622641509434,
+        "last": 35.84905660377358,
+        "changed": 13.20754716981132
+      },
+      "correction-916": {
+        "success": 0,
+        "single": 36.79245283018868,
+        "valid": 100,
+        "first": 37.735849056603776,
+        "last": 35.84905660377358,
+        "changed": 16.037735849056602
+      },
+      "uniform-917": {
+        "success": 0,
+        "single": 35.84905660377358,
+        "valid": 100,
+        "first": 33.9622641509434,
+        "last": 37.735849056603776,
+        "changed": 16.9811320754717
+      },
+      "spatial-917": {
+        "success": 0,
+        "single": 35.84905660377358,
+        "valid": 100,
+        "first": 33.9622641509434,
+        "last": 37.735849056603776,
+        "changed": 16.9811320754717
+      },
+      "inverse-917": {
+        "success": 0,
+        "single": 34.90566037735849,
+        "valid": 100,
+        "first": 33.9622641509434,
+        "last": 35.84905660377358,
+        "changed": 16.037735849056602
+      },
+      "correction-917": {
+        "success": 0,
+        "single": 33.0188679245283,
+        "valid": 100,
+        "first": 30.18867924528302,
+        "last": 35.84905660377358,
+        "changed": 14.150943396226415
+      }
+    },
+    "count": {
+      "base": {
+        "success": 82.68839103869654,
+        "single": 82.68839103869654,
+        "valid": 100,
+        "first": 82.68839103869654,
+        "last": 82.68839103869654,
+        "changed": 0
+      },
+      "uniform-913": {
+        "success": 84.928716904277,
+        "single": 84.928716904277,
+        "valid": 100,
+        "first": 84.928716904277,
+        "last": 84.928716904277,
+        "changed": 2.6476578411405294
+      },
+      "spatial-913": {
+        "success": 85.33604887983707,
+        "single": 85.33604887983707,
+        "valid": 100,
+        "first": 85.33604887983707,
+        "last": 85.33604887983707,
+        "changed": 3.054989816700611
+      },
+      "inverse-913": {
+        "success": 84.928716904277,
+        "single": 84.928716904277,
+        "valid": 100,
+        "first": 84.928716904277,
+        "last": 84.928716904277,
+        "changed": 2.240325865580448
+      },
+      "correction-913": {
+        "success": 84.72505091649694,
+        "single": 84.72505091649694,
+        "valid": 100,
+        "first": 84.72505091649694,
+        "last": 84.72505091649694,
+        "changed": 2.0366598778004072
+      },
+      "uniform-916": {
+        "success": 84.31771894093686,
+        "single": 84.31771894093686,
+        "valid": 100,
+        "first": 84.31771894093686,
+        "last": 84.31771894093686,
+        "changed": 1.8329938900203666
+      },
+      "spatial-916": {
+        "success": 84.928716904277,
+        "single": 84.928716904277,
+        "valid": 100,
+        "first": 84.928716904277,
+        "last": 84.928716904277,
+        "changed": 2.6476578411405294
+      },
+      "inverse-916": {
+        "success": 83.70672097759673,
+        "single": 83.70672097759673,
+        "valid": 100,
+        "first": 83.70672097759673,
+        "last": 83.70672097759673,
+        "changed": 1.2219959266802443
+      },
+      "correction-916": {
+        "success": 84.5213849287169,
+        "single": 84.5213849287169,
+        "valid": 100,
+        "first": 84.5213849287169,
+        "last": 84.5213849287169,
+        "changed": 2.0366598778004072
+      },
+      "uniform-917": {
+        "success": 85.13238289205702,
+        "single": 85.13238289205702,
+        "valid": 100,
+        "first": 85.13238289205702,
+        "last": 85.13238289205702,
+        "changed": 3.2586558044806515
+      },
+      "spatial-917": {
+        "success": 84.72505091649694,
+        "single": 84.72505091649694,
+        "valid": 100,
+        "first": 84.72505091649694,
+        "last": 84.72505091649694,
+        "changed": 3.2586558044806515
+      },
+      "inverse-917": {
+        "success": 84.5213849287169,
+        "single": 84.5213849287169,
+        "valid": 100,
+        "first": 84.5213849287169,
+        "last": 84.5213849287169,
+        "changed": 2.0366598778004072
+      },
+      "correction-917": {
+        "success": 84.72505091649694,
+        "single": 84.72505091649694,
+        "valid": 100,
+        "first": 84.72505091649694,
+        "last": 84.72505091649694,
+        "changed": 2.0366598778004072
+      }
+    }
+  },
+  "contrasts": [
+    {
+      "task": "g3_short",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 1.67,
+      "low": -1.67,
+      "high": 5.0
+    },
+    {
+      "task": "g3_short",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": -3.33,
+      "high": 3.33
+    },
+    {
+      "task": "g3_short",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 40,
+      "clusters": 40,
+      "delta": 1.67,
+      "low": 0.0,
+      "high": 4.17
+    },
+    {
+      "task": "g3_short",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 27.5,
+      "low": 15.0,
+      "high": 40.83
+    },
+    {
+      "task": "g3_short",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 25.83,
+      "low": 14.17,
+      "high": 38.33
+    },
+    {
+      "task": "g3_short",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": -2.5,
+      "high": 2.5
+    },
+    {
+      "task": "g3_side",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g3_side",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g3_side",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g3_side",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g3_side",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g3_side",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g3_detour",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": -5.0,
+      "high": 5.83
+    },
+    {
+      "task": "g3_detour",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 1.67,
+      "low": -3.33,
+      "high": 7.5
+    },
+    {
+      "task": "g3_detour",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 40,
+      "clusters": 40,
+      "delta": -1.67,
+      "low": -4.17,
+      "high": 0.0
+    },
+    {
+      "task": "g3_detour",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 15.0,
+      "low": 0.83,
+      "high": 30.0
+    },
+    {
+      "task": "g3_detour",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 15.0,
+      "low": 0.83,
+      "high": 30.0
+    },
+    {
+      "task": "g3_detour",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": -4.17,
+      "high": 4.17
+    },
+    {
+      "task": "g5_short",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_short",
+      "metric": "follow",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": -1.67,
+      "low": -7.5,
+      "high": 4.17
+    },
+    {
+      "task": "g5_short",
+      "metric": "single",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.42,
+      "low": 0.0,
+      "high": 1.25
+    },
+    {
+      "task": "g5_short",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_short",
+      "metric": "follow",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": -4.17,
+      "low": -10.0,
+      "high": 1.67
+    },
+    {
+      "task": "g5_short",
+      "metric": "single",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 1.25,
+      "low": 0.0,
+      "high": 3.33
+    },
+    {
+      "task": "g5_short",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_short",
+      "metric": "follow",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 40,
+      "clusters": 40,
+      "delta": 2.5,
+      "low": 0.0,
+      "high": 5.83
+    },
+    {
+      "task": "g5_short",
+      "metric": "single",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 40,
+      "clusters": 40,
+      "delta": -0.83,
+      "low": -2.08,
+      "high": 0.0
+    },
+    {
+      "task": "g5_short",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_short",
+      "metric": "follow",
+      "arm": "correction",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 11.67,
+      "low": -1.67,
+      "high": 25.0
+    },
+    {
+      "task": "g5_short",
+      "metric": "single",
+      "arm": "correction",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": -7.5,
+      "low": -14.17,
+      "high": -1.25
+    },
+    {
+      "task": "g5_short",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_short",
+      "metric": "follow",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 13.33,
+      "low": 2.5,
+      "high": 25.83
+    },
+    {
+      "task": "g5_short",
+      "metric": "single",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": -7.92,
+      "low": -14.58,
+      "high": -1.67
+    },
+    {
+      "task": "g5_short",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_short",
+      "metric": "follow",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 1.67,
+      "low": -2.5,
+      "high": 5.83
+    },
+    {
+      "task": "g5_short",
+      "metric": "single",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.42,
+      "low": 0.0,
+      "high": 1.25
+    },
+    {
+      "task": "g5_side",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_side",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_side",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_side",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_side",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_side",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_detour",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_detour",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_detour",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_detour",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_detour",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_detour",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "g5_outer",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": -0.83,
+      "low": -4.17,
+      "high": 2.5
+    },
+    {
+      "task": "g5_outer",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": -1.67,
+      "low": -7.5,
+      "high": 4.17
+    },
+    {
+      "task": "g5_outer",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 40,
+      "clusters": 40,
+      "delta": 0.83,
+      "low": -3.33,
+      "high": 5.0
+    },
+    {
+      "task": "g5_outer",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 4.17,
+      "low": -9.17,
+      "high": 16.67
+    },
+    {
+      "task": "g5_outer",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": 5.0,
+      "low": -5.83,
+      "high": 16.67
+    },
+    {
+      "task": "g5_outer",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 3.33,
+      "low": -1.67,
+      "high": 8.33
+    },
+    {
+      "task": "g5_coordinate",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": -2.5,
+      "low": -5.83,
+      "high": 0.0
+    },
+    {
+      "task": "g5_coordinate",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": -1.67,
+      "low": -4.17,
+      "high": 0.0
+    },
+    {
+      "task": "g5_coordinate",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 40,
+      "clusters": 40,
+      "delta": -0.83,
+      "low": -2.5,
+      "high": 0.0
+    },
+    {
+      "task": "g5_coordinate",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": -6.67,
+      "low": -15.83,
+      "high": 0.83
+    },
+    {
+      "task": "g5_coordinate",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 40,
+      "clusters": 40,
+      "delta": -4.17,
+      "low": -12.5,
+      "high": 3.33
+    },
+    {
+      "task": "g5_coordinate",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 40,
+      "clusters": 40,
+      "delta": 1.67,
+      "low": 0.0,
+      "high": 4.17
+    },
+    {
+      "task": "nyu",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 64,
+      "clusters": 64,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "nyu",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 64,
+      "clusters": 64,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "nyu",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 64,
+      "clusters": 64,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "nyu",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 64,
+      "clusters": 64,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "nyu",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 64,
+      "clusters": 64,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "nyu",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 64,
+      "clusters": 64,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "coco",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 53,
+      "clusters": 53,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "coco",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 53,
+      "clusters": 53,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "coco",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 53,
+      "clusters": 53,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "coco",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 53,
+      "clusters": 53,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "coco",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 53,
+      "clusters": 53,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "coco",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 53,
+      "clusters": 53,
+      "delta": 0.0,
+      "low": 0.0,
+      "high": 0.0
+    },
+    {
+      "task": "count",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "uniform",
+      "units": 491,
+      "clusters": 485,
+      "delta": -0.14,
+      "low": -0.54,
+      "high": 0.27
+    },
+    {
+      "task": "count",
+      "metric": "success",
+      "arm": "inverse",
+      "reference": "uniform",
+      "units": 491,
+      "clusters": 485,
+      "delta": -0.41,
+      "low": -0.94,
+      "high": 0.0
+    },
+    {
+      "task": "count",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "inverse",
+      "units": 491,
+      "clusters": 485,
+      "delta": 0.27,
+      "low": 0.07,
+      "high": 0.55
+    },
+    {
+      "task": "count",
+      "metric": "success",
+      "arm": "correction",
+      "reference": "base",
+      "units": 491,
+      "clusters": 485,
+      "delta": 1.97,
+      "low": 0.88,
+      "high": 3.27
+    },
+    {
+      "task": "count",
+      "metric": "success",
+      "arm": "uniform",
+      "reference": "base",
+      "units": 491,
+      "clusters": 485,
+      "delta": 2.1,
+      "low": 0.95,
+      "high": 3.46
+    },
+    {
+      "task": "count",
+      "metric": "success",
+      "arm": "spatial",
+      "reference": "uniform",
+      "units": 491,
+      "clusters": 485,
+      "delta": 0.2,
+      "low": -0.14,
+      "high": 0.61
+    }
+  ],
+  "retention": {
+    "base": {
+      "left": 32,
+      "right": 1,
+      "gain": 0,
+      "loss": 0,
+      "lower": 0,
+      "changes": 0
+    },
+    "uniform-913": {
+      "left": 34,
+      "right": 1,
+      "gain": 11,
+      "loss": 0,
+      "lower": 13,
+      "changes": 13
+    },
+    "spatial-913": {
+      "left": 34,
+      "right": 1,
+      "gain": 13,
+      "loss": 0,
+      "lower": 15,
+      "changes": 15
+    },
+    "inverse-913": {
+      "left": 35,
+      "right": 1,
+      "gain": 11,
+      "loss": 0,
+      "lower": 11,
+      "changes": 11
+    },
+    "correction-913": {
+      "left": 35,
+      "right": 1,
+      "gain": 10,
+      "loss": 0,
+      "lower": 10,
+      "changes": 10
+    },
+    "uniform-916": {
+      "left": 35,
+      "right": 1,
+      "gain": 8,
+      "loss": 0,
+      "lower": 9,
+      "changes": 9
+    },
+    "spatial-916": {
+      "left": 37,
+      "right": 1,
+      "gain": 11,
+      "loss": 0,
+      "lower": 13,
+      "changes": 13
+    },
+    "inverse-916": {
+      "left": 36,
+      "right": 1,
+      "gain": 5,
+      "loss": 0,
+      "lower": 6,
+      "changes": 6
+    },
+    "correction-916": {
+      "left": 38,
+      "right": 1,
+      "gain": 9,
+      "loss": 0,
+      "lower": 10,
+      "changes": 10
+    },
+    "uniform-917": {
+      "left": 37,
+      "right": 1,
+      "gain": 13,
+      "loss": 1,
+      "lower": 16,
+      "changes": 16
+    },
+    "spatial-917": {
+      "left": 37,
+      "right": 1,
+      "gain": 12,
+      "loss": 2,
+      "lower": 16,
+      "changes": 16
+    },
+    "inverse-917": {
+      "left": 36,
+      "right": 1,
+      "gain": 9,
+      "loss": 0,
+      "lower": 10,
+      "changes": 10
+    },
+    "correction-917": {
+      "left": 34,
+      "right": 1,
+      "gain": 10,
+      "loss": 0,
+      "lower": 10,
+      "changes": 10
+    }
+  },
+  "outputs": 18265,
+  "seconds": 1840.8,
+  "peak": 4.7663116455078125
+}

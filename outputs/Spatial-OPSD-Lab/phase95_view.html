@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>方向与位置 · Phase 9.5</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f4f6;color:#182c3d;font:16px/1.65 system-ui,"Microsoft Yahei",sans-serif;margin:0}
+main{max-width:1120px;margin:auto;padding:30px 22px}header,.controls,nav{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}header{color:#195a6c;font-size:14px;letter-spacing:.06em}a{color:#14657a}
+h1{font-size:clamp(27px,4vw,39px);margin:16px 0 3px;letter-spacing:-.03em}h2{font-size:20px;margin:0 0 7px}p{margin:4px 0 15px}
+section{background:#fff;border:1px solid #d6e0e6;padding:20px;border-radius:16px;margin:15px 0}
+select,button{background:#fff;font:inherit;color:#173c4a;border:1px solid #9eb8c4;padding:6px 10px;border-radius:8px;cursor:pointer}
+button:hover,button:focus{background:#dbf5f2}small{color:#586c7b}
+.layout{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+.boards{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:center;font-size:14px}
+.board{display:grid;width:100%;gap:3px;margin:9px auto}.cell{display:grid;place-items:center;aspect-ratio:1;background:#edf1f4;font:600 clamp(16px,2.1vw,24px) monospace;border-radius:5px}
+.track{background:#cce2f3}.goal{background:#00796e;color:white}.swap{box-shadow:inset 0 0 0 3px #df8b38}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:right}th,td{padding:7px 4px;border-bottom:1px solid #e2eaee;white-space:nowrap}th{font-size:14px;color:#415a6a}td:first-child,th:first-child{text-align:left}
+.ok{color:#00695d;font-weight:700}.wrong{color:#923c16}.accent{color:#00695d;font-weight:700}#prompt{font-size:19px;font-weight:700;margin:16px 0 2px}#legend{font-size:14px;margin-top:10px}
+.scroll{overflow:auto}.scale{background:linear-gradient(to right,#cce9e5 var(--w),transparent var(--w))}.risk{background:linear-gradient(to right,#fce2c9 var(--w),transparent var(--w))}
+@media(max-width:860px){.layout{grid-template-columns:1fr}.boards{max-width:540px;margin:auto}.cell{font-size:20px}section{padding:14px}main{padding:18px 10px}body{font-size:14px}th,td{padding:6px 4px}}
+</style>
+<main>
+<header><strong>SPATIAL-OPSD　/　09.5</strong><nav><a href="report.md">完整报告</a><a href="predictions.csv">逐题回答</a></nav></header>
+<h1>答案变化时，模型跟着哪一格走？</h1>
+<p>从中心每次移动一格。切换交换位置，观察模型在同一个问题上的两次回答。</p>
+<section>
+<div class="controls"><select id="mode" aria-label="干预条件">
+<option value="outer">交换外角 · 答案不变</option><option value="inner">交换内圈目标 · 答案改变</option>
+<option value="other">交换无关两角 · 答案不变</option><option value="direct">改为直接给行列</option>
+<option value="core">3×3 两步</option><option value="detour">四步绕行到内圈</option><option value="far">四步到外角</option>
+</select>
+<select id="seed" aria-label="随机种子"><option>913</option><option>916</option><option>917</option></select>
+<nav><button id="prev">上一组</button><span id="index"></span><button id="next">下一组</button></nav></div>
+<div id="prompt"></div><p id="instruction"></p>
+<div class="layout">
+<div>
+<div class="boards"><div>原图<div id="left" class="board"></div></div><div>交换后<div id="right" class="board"></div></div></div>
+<div id="legend">深绿是正确终点，浅蓝是途经格，橙框是交换的两格。</div>
+<small>按原始标签重绘。模型看到未标色的手写数字。高亮只用于核对。</small>
+</div>
+<div class="scroll"><table><thead><tr><th>训练条件</th><th>原图</th><th>交换后</th><th>表现</th></tr></thead>
+<tbody id="answers"></tbody></table><small>只有原图和交换后都答对，才计为一对成功。</small></div>
+</div>
+</section>
+<section>
+<h2>40 组图的整体表现</h2>
+<p>适配器结果取三个种子的平均值。内圈两图正确率越高越好，错误外角跟随率越低越好。降低跟随率也可能只是换了一种错误。</p>
+<div class="scroll"><table><thead><tr><th>训练条件</th><th>内圈两图正确 ↑</th><th>错误外角跟随 ↓</th><th>内圈单张</th><th>3×3 两步</th><th>直接给行列</th></tr></thead><tbody id="stats"></tbody></table></div>
+<p><small>C 与 D 是原定门控对照。E 和 F 是追加实验，分别检查裁剪顺序及教师裁图的影响。直接给行列是单独的对照提示。</small></p>
+</section>
+<small><a href="training.csv">训练审计</a>　<a href="pairs.csv">成对计分</a>　<a href="diagnostic.csv">教师输入诊断</a></small>
+</main>
+<script>
+const P=@@DATA@@;
+const el=id=>document.getElementById(id);
+let idx=0;
+const cell=(row,v,cls="")=>{const c=row.insertCell();c.className=cls;c.textContent=v;return c};
+function draw(){
+ const mode=el("mode").value,task=["inner","outer","other"].includes(mode)?"short":mode;
+ const var2=task==="short"?mode:task==="far"?"outer":task==="core"?"core-inner":"inner";
+ const records=P.data.filter(r=>r.pair===idx&&r.task===task),a=records[0],b=records.find(r=>r.var===var2);
+ const n=task==="core"?3:5,pos=a.pos;
+ const path=new Set();let p=(n*n-1)/2;
+ if(mode!=="direct"){
+  path.add(p);
+  for(const move of a.moves){p+=({up:-n,down:n,left:-1,right:1})[move];path.add(p)}
+  if(p!==pos)throw Error("Endpoint");
+ }
+ el("index").textContent=(idx+1)+" / 40";
+ const location="第 "+(1+Math.floor(pos/n))+" 行第 "+(1+pos%n)+" 列";
+ el("prompt").textContent=mode==="direct"?"读取"+location:"中心 → "+a.moves.map(x=>({up:"上",down:"下",left:"左",right:"右"})[x]).join(" → ")+"　·　"+location;
+ el("instruction").textContent="正确答案　"+a.gold+" → "+b.gold+"　"+(mode==="outer"?"同方向外角的数字为 "+a.grid[a.outer]+" → "+b.grid[b.outer]+"。":a.gold===b.gold?"目标格没有变化。":"目标格的数字变了。");
+ for(const [j,r] of [a,b].entries()){
+  const board=el(j?"right":"left");board.replaceChildren();board.style.gridTemplateColumns="repeat("+n+",1fr)";
+  [...r.grid].forEach((d,k)=>{const c=document.createElement("div");c.textContent=d;c.className="cell "+(k===pos?"goal":path.has(k)?"track":"")+(a.grid[k]!==b.grid[k]?" swap":"");board.appendChild(c)})
+ }
+ el("answers").replaceChildren();
+ for(const [arm,name] of Object.entries(P.names)){
+  const k=P.keys.indexOf(arm==="base"?arm:arm+"-"+el("seed").value);
+  const x=a.outputs[k],y=b.outputs[k],ok=x===a.gold&&y===b.gold;
+  const tr=el("answers").insertRow();
+  cell(tr,arm==="base"?name:arm+" "+name);cell(tr,x||"空",x===a.gold?"ok":"wrong");cell(tr,y||"空",y===b.gold?"ok":"wrong");
+  cell(tr,ok?"两图都对":mode==="outer"&&x===a.grid[a.outer]&&y===b.grid[b.outer]?"跟随外角":x===y?"回答相同":"改答",ok?"accent":"");
+ }
+}
+for(const [arm,name] of Object.entries(P.names)){
+ const tr=el("stats").insertRow();cell(tr,arm==="base"?name:arm+" "+name);
+ for(const key of ["inner","shortcut","singles","core","direct"]){
+  const v=P.rates[arm][key],c=cell(tr,v.toFixed(1)+"%",key==="shortcut"?"risk":"scale");c.style.setProperty("--w",v+"%")
+ }
+}
+el("next").onclick=()=>{idx=(idx+1)%40;draw()};el("prev").onclick=()=>{idx=(idx+39)%40;draw()};
+el("seed").onchange=el("mode").onchange=draw;draw();
+</script></html>

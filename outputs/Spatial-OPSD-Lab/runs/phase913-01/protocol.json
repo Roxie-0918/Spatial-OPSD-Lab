@@ -1,0 +1,22 @@
+{
+  "spec": {
+    "long": 512,
+    "prefill": 12,
+    "prefix": "Final row,column: ",
+    "short": 12,
+    "vision_batch": 10,
+    "rule": "require EOS, score strict whole response and separate terminal-line coordinate; never scan reasoning",
+    "objective": "measure output contract failures separately from text planning and predicted crop reading"
+  },
+  "weights": {
+    "base": "base",
+    "correction-913": "05e0de907b84fd2a5860aa2c55498b5d24eeac8d0872ac4706d4b7208eea07b1",
+    "correction-916": "c98613d3d08b34f48a9e3e85eea023b229c5f9ba495f506157f2efa7e825fb43",
+    "correction-917": "1265965a9a91d12a3622d414f721a0d32c0b3e7ddb445d26557ee312b29f1962"
+  },
+  "prior": "d593f9bf9126cd2c09e0625d9ed63e4f4c0c65982c31a3c97993e1ab56995962",
+  "code": {
+    "phase913_design.py": "b73ea71d62cdfa460f85717ee98201c34215f42778c81d468c126d1ef8e45271",
+    "phase913_run.py": "7da20e4a83d2b5cc421ebc56c484828a16355fd72e49c66c95c6c068d82026e1"
+  }
+}

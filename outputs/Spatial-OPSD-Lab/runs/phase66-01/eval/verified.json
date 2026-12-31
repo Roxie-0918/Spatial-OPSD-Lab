@@ -1,0 +1,21 @@
+{
+  "epochs": {
+    "0": "a85ec7271837e793ee328cb21482b2ef769231a240407c71b7eb87c4cc7e1184",
+    "1": "a9b7874f239b677a0f3eee4aaef6fcd8232a94393f8f6f18b0b78e4ec6a1acd8",
+    "3": "7384da9bc87955ca84c9e3f13abbdbd1309586ddc2f022d7793bbfb240a921c8",
+    "5": "25f2a46fcddc37eb13d775b975bac6093c64cea4ae88a310e1d9e1b5d6bdc902"
+  },
+  "seconds": 424.5504673999999,
+  "script_sha256": "212e140af1948152a4ad6a237f1707820481575f731fcb6d15774d4e6f0dc1f9",
+  "dev_sha256": "4008972d1d2cd7dc285bbbd889dbf584b47cd510b359fc70a68c8fbb5347de7c",
+  "ids": [
+    32,
+    33
+  ],
+  "gray_rgb": [
+    128,
+    128,
+    128
+  ],
+  "unique_gray_prompts": 124
+}

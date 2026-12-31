@@ -1,0 +1,12 @@
+{
+  "step512": "6c139a1a85b245829ae9619c5015701f5aa022487896483e7ce5b2a2a2312e09",
+  "seed": 42,
+  "model": "Qwen3-VL-2B-Instruct",
+  "blink_sha256": "4cd1d5840a2f9e3ad86b310865bd44a29555344b0c6b67b36f9ab1c1029a4d1a",
+  "script_sha256": "6887ca787c554088c67507266d3a6b2631be1e0e8d7c6ee2096533207e864893",
+  "gray": 128,
+  "max_new_tokens": 12,
+  "nyu_eval": "4f39f59b7eda95c1857fa46d27bf7443607650447a5d9224435468e97dd98e52",
+  "nyu_dev": "4008972d1d2cd7dc285bbbd889dbf584b47cd510b359fc70a68c8fbb5347de7c",
+  "n": 344
+}
