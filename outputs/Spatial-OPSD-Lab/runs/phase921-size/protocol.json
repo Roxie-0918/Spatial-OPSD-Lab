@@ -1,0 +1,9 @@
+{
+  "code": "0849282e3fe667d24eb5443c0903b020c350a82276d2a7d5f9a1f5513a6efe74",
+  "manifest": "1387d900027cb86a3d7ba9cafb7ca1ecf88304c9410b76ecc02dbd2324373357",
+  "source": "c50e90ba3cf8fde14bf99a66d623a3292f4f1fca7dd27085255f730bef84adf7",
+  "reader": "c4534cd4b6116866966a0ead220ea13e8c7f845c2ae1f3c8a45b82aac4f6a425",
+  "primary": "T2 vs base, 7x7 paired digit top1, all paths",
+  "control": "base and reader with supplied endpoint; identical glyphs, only new perimeter",
+  "scoring": "greedy unrestricted first generated token, three seed average within path"
+}

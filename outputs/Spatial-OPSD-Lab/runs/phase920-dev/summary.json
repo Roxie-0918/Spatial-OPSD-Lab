@@ -1,0 +1,47 @@
+{
+  "base": {
+    "format": 48,
+    "location": 3,
+    "both": 0,
+    "exact": 0,
+    "joint": 0,
+    "robust": 0
+  },
+  "coordinate": {
+    "matched": 35,
+    "format": 48,
+    "location": 6,
+    "both": 1,
+    "exact": 1,
+    "joint": 0,
+    "robust": 1
+  },
+  "teacher": {
+    "matched": 28,
+    "format": 48,
+    "location": 5,
+    "both": 0,
+    "exact": 0,
+    "joint": 0,
+    "robust": 0,
+    "delta": [
+      -2.08,
+      -6.25,
+      0.0
+    ]
+  },
+  "greedy": {
+    "matched": 36,
+    "format": 48,
+    "location": 5,
+    "both": 1,
+    "exact": 1,
+    "joint": 0,
+    "robust": 1,
+    "delta": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

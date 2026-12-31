@@ -1,0 +1,1824 @@
+[
+  {
+    "id": "000000000326",
+    "split": "train",
+    "image": "1761c5b1e58c1c82904f5c8a2b768f8779e794eccfb45f2b7763d82808b5bee8",
+    "boxes": [
+      [
+        238,
+        212,
+        808,
+        999
+      ],
+      [
+        362,
+        82,
+        748,
+        700
+      ]
+    ],
+    "crops": [
+      "0b9435f4e038b3f297d69162243ecc8759ca188d9a2720ba12b67ce5caa6d439",
+      "0e773baaafb373f6046a7d42d846c1d0665520ee5c2c0898b96ba71b571a0756"
+    ]
+  },
+  {
+    "id": "000000000572",
+    "split": "train",
+    "image": "1f80e2f82f34d6014c6909938f970de79dac65d72cb4771819945876177d603e",
+    "boxes": [
+      [
+        327,
+        91,
+        668,
+        937
+      ],
+      [
+        677,
+        592,
+        1000,
+        939
+      ]
+    ],
+    "crops": [
+      "cb207cfdff9573b9cc68a7f82e90e5182e91814068f3b3d4b678a916ae85657a",
+      "60c040e4dc5afbdb08aa2e0936ba84aa62abd1ea0ed35ef0b2277ab0da2ac790"
+    ]
+  },
+  {
+    "id": "000000000092",
+    "split": "train",
+    "image": "f28a3f51dfc8d94774bc3f1580b47367bfc089d305289f95f81cd663f159e7d8",
+    "boxes": [
+      [
+        196,
+        2,
+        784,
+        688
+      ],
+      [
+        654,
+        278,
+        911,
+        1000
+      ]
+    ],
+    "crops": [
+      "bebf4998566b68ab0b3c72569c67f837d5ce52fb9a4a0ac419f330e01be2e287",
+      "2c9f3f8f707de8dbd67c7745d5746b492d5f50962bc2792233056914f2184d16"
+    ]
+  },
+  {
+    "id": "000000000623",
+    "split": "train",
+    "image": "791d338babcacf1ebb59be14cc026648e4744cc3e1d18dc2002c9e0f526a465b",
+    "boxes": [
+      [
+        3,
+        63,
+        950,
+        989
+      ],
+      [
+        433,
+        3,
+        997,
+        984
+      ]
+    ],
+    "crops": [
+      "68df4986b99b8432c048a48feb62e04ed008be9b8f89f1a55bbfcd1dba53a747",
+      "689ea43bc69ae6d366b8cdbc081cc045f6ef3969772a7ca7f630b10ee521c3d3"
+    ]
+  },
+  {
+    "id": "000000000620",
+    "split": "train",
+    "image": "3870c4d1e30ceb9709a469da234dcd41ffd836d6f79da8b05606488ed16145ca",
+    "boxes": [
+      [
+        506,
+        5,
+        1000,
+        915
+      ],
+      [
+        201,
+        395,
+        663,
+        622
+      ]
+    ],
+    "crops": [
+      "4862b89591b7b8075d6eacf7b14666d8f132f14f84197e0ef82c3125fe72d612",
+      "5b1030b47c05655045f78cb202688049984db780176b83613b2c3047003439bc"
+    ]
+  },
+  {
+    "id": "000000000309",
+    "split": "train",
+    "image": "f831599fd754138bc5ff1eda19664f4e554181f8e33373e2f65b18e26516bb0b",
+    "boxes": [
+      [
+        122,
+        392,
+        324,
+        822
+      ],
+      [
+        700,
+        119,
+        855,
+        325
+      ]
+    ],
+    "crops": [
+      "d5194b33dcc2c827b0c36dd79ca69dea9383d88bf25a2e69f3ed63a4a4112ee3",
+      "d4e05b240b552d2fb68738af0b007895e59c16dae9418191eb83caad17959ab8"
+    ]
+  },
+  {
+    "id": "000000000443",
+    "split": "train",
+    "image": "c07cfb2aeb5d8c31a1df5f85b3a58a36443e4e108b5a17da9e49e6122607fbd7",
+    "boxes": [
+      [
+        2,
+        4,
+        891,
+        984
+      ],
+      [
+        184,
+        2,
+        996,
+        987
+      ]
+    ],
+    "crops": [
+      "93874405d0b214001475597d81dca0a27d434ff458dcb998909ae7add17114fa",
+      "046aa94601d813906ad6d5db6c02d21abf595fb421eb40bf11717efa39baeb14"
+    ]
+  },
+  {
+    "id": "000000000359",
+    "split": "train",
+    "image": "bceee9a76db235dad660a2ba258ccacfd8cc70d05095d9846a23a31475904d66",
+    "boxes": [
+      [
+        0,
+        874,
+        247,
+        987
+      ],
+      [
+        308,
+        303,
+        438,
+        406
+      ]
+    ],
+    "crops": [
+      "8adf476b12122c24cde68c91cfc341604dfe5a8035580c0473a30eb38ca12f30",
+      "aa32ac17e2d3953b5931d731e9a181a0a00381d43a01b271533f25a0b3684757"
+    ]
+  },
+  {
+    "id": "000000000192",
+    "split": "train",
+    "image": "05cc9c63ef5f052002e85f8c87a42ffa9578c302127099d0c6a5423171a240b7",
+    "boxes": [
+      [
+        546,
+        528,
+        752,
+        987
+      ],
+      [
+        21,
+        795,
+        77,
+        988
+      ]
+    ],
+    "crops": [
+      "b7a9a7bec80724ff99142066e07ca0c40b43a2727970574da080b0ba8988f0ff",
+      "2e1ffeb89429bc714a0b5bcc2bc84531ddcd5d34a9e08088ac4d782242d92db3"
+    ]
+  },
+  {
+    "id": "000000000349",
+    "split": "train",
+    "image": "3770511ed507e8d3f503fa601f5d895585bb2d3c7189a76f925296d20c59903b",
+    "boxes": [
+      [
+        0,
+        272,
+        843,
+        809
+      ],
+      [
+        619,
+        584,
+        718,
+        747
+      ]
+    ],
+    "crops": [
+      "6612693a437d5ecc10f064ec2b7576ef1eae2bb3980244a91525426581dcdadd",
+      "c0257a1be4899e970d0a3d2299a291377c22edc2bf9fa62c01b4b1ab0cd234b5"
+    ]
+  },
+  {
+    "id": "000000000634",
+    "split": "train",
+    "image": "ec57ea4e8f2fb40ec0bc1d5b39242a90349417c5e6cfe31d12be764d7f3e9450",
+    "boxes": [
+      [
+        135,
+        413,
+        815,
+        742
+      ],
+      [
+        363,
+        698,
+        740,
+        782
+      ]
+    ],
+    "crops": [
+      "5d0b55833252dfe1d3bec2d3516325dcf6d358c76ebec050ffed5453f57883ca",
+      "7265de290cfccbd1cf5ec0a61265680f3c56920531ffd1c0904d3a79a8b2879b"
+    ]
+  },
+  {
+    "id": "000000000196",
+    "split": "train",
+    "image": "f49c7c06b6539c89ed952a0d2fab2a3a5090ac1522b40faf1ba6423ccd12b79f",
+    "boxes": [
+      [
+        0,
+        87,
+        1000,
+        1000
+      ],
+      [
+        567,
+        703,
+        819,
+        993
+      ]
+    ],
+    "crops": [
+      "5bc1ecc856061d096f1a984b5f9523be90037a99252477a759d07bb0ffe7693c",
+      "00255ba4dc0a8d7b3dae533f2fa0a7a73d7e9a0e19ab659f51cb459844b308f4"
+    ]
+  },
+  {
+    "id": "000000000142",
+    "split": "train",
+    "image": "caa9932881f6b5d01ef4a92de3f1c972ee751a29c7599092b4725dc7af2de3cf",
+    "boxes": [
+      [
+        0,
+        354,
+        1000,
+        707
+      ],
+      [
+        155,
+        588,
+        913,
+        1000
+      ]
+    ],
+    "crops": [
+      "35e9134a6c18e1e94bd53d487fab87674c6fa1050d629a355507ef1db1bbb025",
+      "776d9a6585a3280f1596605f281d318e31890abbe5051d6f1a9fd0a28d5bc4fc"
+    ]
+  },
+  {
+    "id": "000000000605",
+    "split": "train",
+    "image": "5e3195c48cf6835df0e8bde672f6cb4cee6a7efce71930e51c24b965b72e80f1",
+    "boxes": [
+      [
+        0,
+        5,
+        1000,
+        1000
+      ],
+      [
+        454,
+        258,
+        806,
+        623
+      ]
+    ],
+    "crops": [
+      "0c93ae00a70587051d5b674ab38203830c2eba77c63fc5763b672735d2ff3fb6",
+      "91d527b4bcedbe6b38fdef2ede92d05e2f827c06fde6e45a4027b5f3b461668d"
+    ]
+  },
+  {
+    "id": "000000000315",
+    "split": "train",
+    "image": "0eb3fbde781a47189313c3366a9594045c64d73df1b3988715c01eefe9c441ca",
+    "boxes": [
+      [
+        0,
+        226,
+        249,
+        837
+      ],
+      [
+        318,
+        645,
+        774,
+        951
+      ]
+    ],
+    "crops": [
+      "4ae27df113c162a53992b90233d77401637924fe4c60b71cc0aae4eb5e1f5799",
+      "8bd58ba09414e0f2244391efdb609c09b1fe5e63514c071cd332845544306a40"
+    ]
+  },
+  {
+    "id": "000000000127",
+    "split": "train",
+    "image": "2448090e8a410aa4e89f1909776d5486e09bcb7a9e7852260717f6851163e6ac",
+    "boxes": [
+      [
+        168,
+        306,
+        999,
+        1000
+      ],
+      [
+        175,
+        257,
+        909,
+        597
+      ]
+    ],
+    "crops": [
+      "b172c2cd8a64a2c21c6d55e0ad4563ed46075299e5070bd1f55be03232ecdb57",
+      "1859a011d971080d0d0d2bdb75f248903be042d8f2fa1e6a2c040241eae66e73"
+    ]
+  },
+  {
+    "id": "000000000030",
+    "split": "train",
+    "image": "30cdfe51e807dd6dadbeceabe32b2e1d30ce8112863eb65acb93bed0bb41630c",
+    "boxes": [
+      [
+        320,
+        72,
+        718,
+        830
+      ],
+      [
+        371,
+        364,
+        631,
+        820
+      ]
+    ],
+    "crops": [
+      "323a378e081fea4545c47ff9fad16be871e973cd3a75c9c54c2e996d75eaa1dd",
+      "63648d2b8c4db791797b957224abdebf982e0efb87b7596302ea08a1830b7e7d"
+    ]
+  },
+  {
+    "id": "000000000136",
+    "split": "train",
+    "image": "aa753786c37c31a6b232c99ac2c081a1f1c94e50052516d901107528905fa10f",
+    "boxes": [
+      [
+        164,
+        311,
+        535,
+        987
+      ],
+      [
+        0,
+        164,
+        138,
+        1000
+      ]
+    ],
+    "crops": [
+      "e591e88c43bb6dcc2a97b21637303d30b26f4e54f251f578fc8293831a42f138",
+      "e84aa6156e08fddc621344b13547c08e4ec6d9bc4a3cf3be44d76d4cf28674c0"
+    ]
+  },
+  {
+    "id": "000000000389",
+    "split": "train",
+    "image": "03830726fbe09457d5c998121c0805f257ca618aefb963f593a241d96cd8c15a",
+    "boxes": [
+      [
+        220,
+        175,
+        795,
+        987
+      ],
+      [
+        603,
+        555,
+        723,
+        1000
+      ]
+    ],
+    "crops": [
+      "e94912c80368c5e4246690e2d53bb2d9a3d4ef9a65bd5768df7b7d400fa17058",
+      "c5409ec21c549ffaa502587d2025d272a452d72c7fa8c7e22c3239f9374a7c10"
+    ]
+  },
+  {
+    "id": "000000000338",
+    "split": "train",
+    "image": "22463326089d185ae210909b4f3b023200f813ae71326427ed338f5678b9b502",
+    "boxes": [
+      [
+        340,
+        458,
+        490,
+        1000
+      ],
+      [
+        511,
+        434,
+        652,
+        996
+      ]
+    ],
+    "crops": [
+      "2d81acae54dbc9b7a4f102238198a9f9d6034a118c97ad46e478282133b69d57",
+      "29fda981d74b95b57e31aa1a6625bd6cc058eba695557ef43fd34a9f4e55de4b"
+    ]
+  },
+  {
+    "id": "000000000241",
+    "split": "train",
+    "image": "ae6877056316f795e23e57c00821915f57dc71f132aafe18f8bb634d9cf5bf38",
+    "boxes": [
+      [
+        276,
+        10,
+        694,
+        989
+      ],
+      [
+        651,
+        392,
+        999,
+        855
+      ]
+    ],
+    "crops": [
+      "8e3fecbb35c672f6b879220495891130c3592d1a28692d5ffe6173e2ca3a0119",
+      "367c5aade6042c3a7a36214c10ceb5b89654eb316ee4b87d5762d4cf01fe0b24"
+    ]
+  },
+  {
+    "id": "000000000321",
+    "split": "train",
+    "image": "9e63a81994dfb1242edabfe7666fb91fd12dc1d5d6b6abac84598fff736c2116",
+    "boxes": [
+      [
+        123,
+        91,
+        460,
+        881
+      ],
+      [
+        568,
+        416,
+        956,
+        917
+      ]
+    ],
+    "crops": [
+      "e892a24b5e11c0f5bf0a9216b02090ab70a216416dce438bc7533d0a7c872426",
+      "73ca1a58b250c79a9a1e1daab2787820425d5eb47e6c170a3f44b894be7fbf18"
+    ]
+  },
+  {
+    "id": "000000000370",
+    "split": "train",
+    "image": "7a9f3680bd6eb024a555571f64009174570d051644bb8b01da916772ff9d22cf",
+    "boxes": [
+      [
+        189,
+        38,
+        1000,
+        1000
+      ],
+      [
+        505,
+        402,
+        1000,
+        783
+      ]
+    ],
+    "crops": [
+      "51565811048a18af4d7880d741c067f56975e894e31064277b26b22724660623",
+      "1002129030322d9c55c1a64709a30aec89481b9315376ee8c8c73cd286542e93"
+    ]
+  },
+  {
+    "id": "000000000165",
+    "split": "train",
+    "image": "c0402494969acfdafbbdf0a55e34096cad76b596c476bc3fb4e0787500a0cbea",
+    "boxes": [
+      [
+        9,
+        45,
+        563,
+        987
+      ],
+      [
+        108,
+        235,
+        575,
+        769
+      ]
+    ],
+    "crops": [
+      "72e8afc87fdfbc17856357857b4af03e89f5f6fb551bd9a15143d925f47e84dc",
+      "8e2381753868c11b8120f66737c6af1b47395e768d401f4f61a745bcac682f43"
+    ]
+  },
+  {
+    "id": "000000000208",
+    "split": "train",
+    "image": "b417deb00b1eb3173b5da3e358a8c8027e64b43a206fb996682d8091dce70a1c",
+    "boxes": [
+      [
+        2,
+        227,
+        1000,
+        991
+      ],
+      [
+        247,
+        355,
+        546,
+        540
+      ]
+    ],
+    "crops": [
+      "39999b23df8f2581c6a2d538ac7163a74fd0ad46aab645cad8a22d7542f223ea",
+      "5a9f2e5d4435c42c53651679548baeff41e30c336e26de626caaca010fd1e031"
+    ]
+  },
+  {
+    "id": "000000000650",
+    "split": "train",
+    "image": "dddb287c864fd994b78ffead9cb2b9671899a3e3ce64308d8eb0e4aaa52e6461",
+    "boxes": [
+      [
+        4,
+        655,
+        1000,
+        987
+      ],
+      [
+        281,
+        258,
+        758,
+        830
+      ]
+    ],
+    "crops": [
+      "a4482c72e332d5a557d5f8ae58d3ec02fba57bd1e466588fdd4f5092a30ee93a",
+      "9d44dd8b72df848205e7be0aebff6b9834668dd323ca06d6e8216636ac222754"
+    ]
+  },
+  {
+    "id": "000000000510",
+    "split": "train",
+    "image": "d323d5d4fa366535ca2b18295e45dc3cd9e600863c7e6d866d789264fe753f57",
+    "boxes": [
+      [
+        66,
+        472,
+        952,
+        892
+      ],
+      [
+        397,
+        271,
+        633,
+        893
+      ]
+    ],
+    "crops": [
+      "bf20f08a0f5cd26e38312e090ce131ef2a182dd1ba8722a1346e79374827692c",
+      "4a8996c4554b774b9f58a12c242efa276f6d767d5a1a6d63b0ee17490aec7f40"
+    ]
+  },
+  {
+    "id": "000000000194",
+    "split": "train",
+    "image": "8b77e79fb49116ef9f7220c8c2ef9ba23c059653afc88f5a16b94abc6db0c564",
+    "boxes": [
+      [
+        2,
+        85,
+        1000,
+        987
+      ],
+      [
+        789,
+        865,
+        947,
+        1000
+      ]
+    ],
+    "crops": [
+      "1cb3edf6bae8c4c94c27c3b63ab1fd15452abed10a398637f5965c080853534a",
+      "d62bb74133dafc924e844d71a0986778fc3add6a541feec73f3f2668959c681e"
+    ]
+  },
+  {
+    "id": "000000000474",
+    "split": "train",
+    "image": "e757bccdf3300523a461b3925f81721a6bd9439dc5a546cbdb30765ee2d69990",
+    "boxes": [
+      [
+        10,
+        85,
+        999,
+        944
+      ],
+      [
+        30,
+        469,
+        295,
+        612
+      ]
+    ],
+    "crops": [
+      "24444908e893155c0c9b2a34a787edb3c43c8a9e69070bf503064d2caf18ea6a",
+      "ba06219abb4a5a4d027449592799bb29d4089b84d7e5d5eafcb31cbcec4972f9"
+    ]
+  },
+  {
+    "id": "000000000294",
+    "split": "train",
+    "image": "29e024e1782e17ac918bd80325e144e01b033ede15c0d1e3e0ca7ef0f4ba4a33",
+    "boxes": [
+      [
+        43,
+        164,
+        613,
+        1000
+      ],
+      [
+        793,
+        733,
+        999,
+        989
+      ]
+    ],
+    "crops": [
+      "8ce1872a432e96f154590548e5ca9f73a2dedd2bd1892b20b05558f86f862489",
+      "99c7e9cd7a4f5685b6887f159de161b42c9efcaec1c4f93438a9e66b354c05a0"
+    ]
+  },
+  {
+    "id": "000000000394",
+    "split": "train",
+    "image": "57543ef10c38ed5b28e5ffa22aa7b7ddc3dd65824b08f58bd91ee0027c9490cc",
+    "boxes": [
+      [
+        0,
+        26,
+        978,
+        963
+      ],
+      [
+        368,
+        304,
+        923,
+        781
+      ]
+    ],
+    "crops": [
+      "f7416d10e229af52fbeca185858beb900d82963020e1b2d12503ab28b54c92d5",
+      "677c3691ee28897e527b3c70b746efb64f608e81178f8f4543a81ea0e86a1e13"
+    ]
+  },
+  {
+    "id": "000000000431",
+    "split": "train",
+    "image": "0129b049569e15d806b882822930465cd54f9ac296fe8bb1e2f7b1265cc3dd3b",
+    "boxes": [
+      [
+        240,
+        173,
+        486,
+        822
+      ],
+      [
+        464,
+        409,
+        591,
+        568
+      ]
+    ],
+    "crops": [
+      "64e24b0192806f2772caa5530f4a6cc793d5392a13dc74be533ed5c17362e3fd",
+      "fad4af415ac82fdcba0f9a17f56dc87fbfde18acceafe0b3bcea8c38c5f928a0"
+    ]
+  },
+  {
+    "id": "000000000400",
+    "split": "train",
+    "image": "09a6ce8716fbecd12612f609511789a6b0ccaa6435853c4d04907eb3bfee9616",
+    "boxes": [
+      [
+        2,
+        101,
+        1000,
+        847
+      ],
+      [
+        654,
+        233,
+        807,
+        356
+      ]
+    ],
+    "crops": [
+      "b216568c952928372f75892d4b0d8ce09b54fa0aca1bda74b1094c5fe153e9aa",
+      "36949f0297ff4bb91815e2929eb6ddc08cc3a3751a7f747e343e924fc08c7176"
+    ]
+  },
+  {
+    "id": "000000000113",
+    "split": "train",
+    "image": "fe37279d895f3baccc54df76a7c446dd72ff14d4afed49a1791723d7401f7006",
+    "boxes": [
+      [
+        47,
+        614,
+        1000,
+        1000
+      ],
+      [
+        356,
+        70,
+        826,
+        674
+      ]
+    ],
+    "crops": [
+      "07819e71c5545ec61cc314d128dd505371edd0287c360233a0f487e66fb81bca",
+      "48d3831c67cd0080b24887ae21e9af6a94da3b2968bb250690833226ceb62d33"
+    ]
+  },
+  {
+    "id": "000000000459",
+    "split": "train",
+    "image": "8be6efb87925e9ddfa49bbc8f0bbe0ff69530649674b529669607c59b5ac9a7f",
+    "boxes": [
+      [
+        0,
+        133,
+        998,
+        989
+      ],
+      [
+        315,
+        436,
+        434,
+        811
+      ]
+    ],
+    "crops": [
+      "5656a0227c24d9ab6595692320b8baed7293a27a9cceece071de7760b33f9883",
+      "fb0e1b57f7f805de5e87ee6f4b3c4f4a14ecc391aae863c7003470781033796f"
+    ]
+  },
+  {
+    "id": "000000000049",
+    "split": "train",
+    "image": "a2ce561b655448a6a325a942a8f3995cde1f58008050b407f977844e6b1e847f",
+    "boxes": [
+      [
+        427,
+        453,
+        769,
+        822
+      ],
+      [
+        534,
+        521,
+        706,
+        667
+      ]
+    ],
+    "crops": [
+      "a794f25920e1c536637d28dba071ef9840a4f70e9e5bdb1b602ec4be195700f4",
+      "eb896d3ee812368eb5630c69ca65d2484cad69e632d2ae241de64380396a4fd9"
+    ]
+  },
+  {
+    "id": "000000000247",
+    "split": "train",
+    "image": "271bd8b2f9eb98f1bea8d8f7fae91a90111ff752af952e4ef251e861274c801f",
+    "boxes": [
+      [
+        4,
+        1,
+        1000,
+        988
+      ],
+      [
+        87,
+        439,
+        221,
+        523
+      ]
+    ],
+    "crops": [
+      "f75edaab805f1690f30bce794e85cc2b254d60d33e867d2eda0421536febf8ef",
+      "d54d91067c772d505b92727a628ada08c8f4f356661833ea5feba7646871773b"
+    ]
+  },
+  {
+    "id": "000000000328",
+    "split": "train",
+    "image": "8003c3578e1d8f853203b2f75e741ed47ef84c7f705e1076046c97b615e2c20f",
+    "boxes": [
+      [
+        1,
+        213,
+        919,
+        977
+      ],
+      [
+        526,
+        119,
+        917,
+        987
+      ]
+    ],
+    "crops": [
+      "1591150186a4361121c5224634d688554fc4ea988ed0df1937999e39e941f5a5",
+      "c8be03ff78b27e4e315fd5ed2fafe38ce1a9560ddccbbe1d8d3da6e230b88c95"
+    ]
+  },
+  {
+    "id": "000000000436",
+    "split": "train",
+    "image": "faf6c871e17708cd12b383bc2cbf9a8d7937a76282247e996b0aafe9eed03fcc",
+    "boxes": [
+      [
+        17,
+        5,
+        1000,
+        982
+      ],
+      [
+        515,
+        371,
+        757,
+        484
+      ]
+    ],
+    "crops": [
+      "927cb96b482903d8f7eafa8fb04765fdd1f4da288cadddbd7de4c333e1de0f3e",
+      "159acce69b4461430e64575a60745122d7c1806b615cca6e72178c8f6bbbfef1"
+    ]
+  },
+  {
+    "id": "000000000612",
+    "split": "train",
+    "image": "52d644e6b86dc06f6e8b10a57e36390345d96c8fcc7bb8af2b73e613f4670537",
+    "boxes": [
+      [
+        184,
+        490,
+        850,
+        990
+      ],
+      [
+        629,
+        595,
+        846,
+        811
+      ]
+    ],
+    "crops": [
+      "6813c543cda4fd16e53a6d470bb2ebafad84621a6f19516e84d3cd0a9eb9ae35",
+      "3e1effc956fb29ced451fe0ace88b4c7f15ba60577d316c3dfb2a54e70512752"
+    ]
+  },
+  {
+    "id": "000000000164",
+    "split": "train",
+    "image": "066f34ea52da89bdbe42768dbd4046ec1d0f137c2d20cb5d72f32428bfaba2af",
+    "boxes": [
+      [
+        670,
+        356,
+        821,
+        644
+      ],
+      [
+        249,
+        852,
+        485,
+        1000
+      ]
+    ],
+    "crops": [
+      "22d18fe8883a39935cf0837824c111ba924e46f09029e05e4ea94d14e1215b75",
+      "b09f164740eb9ed7a40f134f02c621e646e12b129294f0c219db32e91abba89b"
+    ]
+  },
+  {
+    "id": "000000000387",
+    "split": "train",
+    "image": "10aaed5f86cdfbfaa5327a7d4270837025b12dee5873d45af7cf8d52537b5a53",
+    "boxes": [
+      [
+        238,
+        105,
+        974,
+        756
+      ],
+      [
+        520,
+        233,
+        848,
+        428
+      ]
+    ],
+    "crops": [
+      "a0288e128b77a0ac01f6f256020ca634c567d4659cdb200906928aab497c6d4a",
+      "02e9d90c253c615d933b91da5d40bed756ab0b08976fed10d569465a38a4fd7a"
+    ]
+  },
+  {
+    "id": "000000000564",
+    "split": "train",
+    "image": "8602ad2e424208fc62707019a3a921593987f0be3cea644ce211b28d369e81ce",
+    "boxes": [
+      [
+        443,
+        524,
+        727,
+        960
+      ],
+      [
+        448,
+        357,
+        576,
+        478
+      ]
+    ],
+    "crops": [
+      "0316fbb0db017a5cdfb176e31a1127206eace7d7f732b019b986d671010411f9",
+      "df32b5df09df2dca6ea213726892b6dc80a4a5835284f7aa34968f20b7bfc396"
+    ]
+  },
+  {
+    "id": "000000000428",
+    "split": "train",
+    "image": "35f8008ccee65e94b898dedb2777000b727d04e163cbd7209a4a1b9cf7ca3023",
+    "boxes": [
+      [
+        355,
+        91,
+        911,
+        989
+      ],
+      [
+        633,
+        652,
+        907,
+        990
+      ]
+    ],
+    "crops": [
+      "d78772130a9ab290190870dc531d16cbd4636c96b34140bf09614ec494285e50",
+      "e16e0881d242e76aa1eda742fa9cf4be7eba7690acbfdad58f66953920436b4c"
+    ]
+  },
+  {
+    "id": "000000000009",
+    "split": "dev",
+    "image": "891e5627365c08c52859eac97a6a5271115c0a2fbb674e2883b3ce91626dcddc",
+    "boxes": [
+      [
+        2,
+        391,
+        957,
+        987
+      ],
+      [
+        390,
+        478,
+        884,
+        988
+      ]
+    ],
+    "crops": [
+      "1c15efd0d6afc2dc8b41c5d4e204ccd9a4f6631152ba5511fc0ea01932c6f934",
+      "3e3e08749c73a072439e1a2b53d37b6599bebd9b3b7fcf92803a9f14d815e8a4"
+    ],
+    "labels": [
+      "bowl",
+      "broccoli"
+    ]
+  },
+  {
+    "id": "000000000308",
+    "split": "dev",
+    "image": "a00d2f9c99497679bfb5d4f904cdf3c9bd8879ccfcde830eb5a02ed17c8805b6",
+    "boxes": [
+      [
+        0,
+        111,
+        289,
+        1000
+      ],
+      [
+        0,
+        400,
+        106,
+        699
+      ]
+    ],
+    "crops": [
+      "ada7cea5c98524a058ae42cde67509ebcb7fa3e9464c6ea77dbb0ebf65218785",
+      "7891c2880ca54fdb2b6f7bb494a83c44119190db0e474c31ff8d66a673aed13a"
+    ],
+    "labels": [
+      "person",
+      "wine glass"
+    ]
+  },
+  {
+    "id": "000000000257",
+    "split": "dev",
+    "image": "ba871c08e3856eb1dfa257d3689d709064518e30344bc1d667815c0340288d05",
+    "boxes": [
+      [
+        389,
+        579,
+        710,
+        835
+      ],
+      [
+        218,
+        720,
+        330,
+        1000
+      ]
+    ],
+    "crops": [
+      "ccee23f7f8c14a66f62ad69d93d741162bd8ad0be1c4d29a37089260b0928d4d",
+      "9ff5b782d91cbd6cda19d305b45871128413617bc807e21a8a4b3dc4e8d5ec4d"
+    ],
+    "labels": [
+      "truck",
+      "person"
+    ]
+  },
+  {
+    "id": "000000000307",
+    "split": "dev",
+    "image": "48f0581da57b0e983328196b2c4d91c42705d1ed3540b53be6250836767f8adb",
+    "boxes": [
+      [
+        635,
+        412,
+        903,
+        762
+      ],
+      [
+        549,
+        764,
+        659,
+        987
+      ]
+    ],
+    "crops": [
+      "f2bd0ff17c0c59a7e05edc43200addb898e343da10a08a86fee6bdbf73e567a7",
+      "527c448ff9d1cc0a8e0a8e9fa3771041d3937c265d2495ea49127da8709bb34f"
+    ],
+    "labels": [
+      "dog",
+      "frisbee"
+    ]
+  },
+  {
+    "id": "000000000360",
+    "split": "dev",
+    "image": "11de0e1cc788a6b213e903cc6e443c9bae554de95df1b38713711e0ffb0285e8",
+    "boxes": [
+      [
+        481,
+        413,
+        585,
+        524
+      ],
+      [
+        522,
+        370,
+        626,
+        469
+      ]
+    ],
+    "crops": [
+      "a8c31b6b710b3ec11d7455a71c5d5a9cb9649835c7902bd06008ff22bb42736a",
+      "e0844c22f555bce5cf55e431882d71c0f43a7b7fd745dcf99d10803d942d86be"
+    ],
+    "labels": [
+      "snowboard",
+      "person"
+    ]
+  },
+  {
+    "id": "000000000488",
+    "split": "dev",
+    "image": "8cc003196bcf253e8c9be0d79106de0c8049186e4af1982eb30447322c85b5fe",
+    "boxes": [
+      [
+        175,
+        604,
+        374,
+        877
+      ],
+      [
+        336,
+        556,
+        435,
+        669
+      ]
+    ],
+    "crops": [
+      "1dff92b6eec1460706cd90760f9db38bb25617c15f2e948af5aa977f11495e79",
+      "302ef1d9ab80898a97f208c3e7e322153a7a2f41bf5ae011b69beff2d2b91e00"
+    ],
+    "labels": [
+      "person",
+      "baseball bat"
+    ]
+  },
+  {
+    "id": "000000000074",
+    "split": "dev",
+    "image": "1a9f362617b75ea822a9aef5bf85b4bee717e73be66bbeaf434edcdf30157693",
+    "boxes": [
+      [
+        4,
+        9,
+        253,
+        742
+      ],
+      [
+        97,
+        648,
+        560,
+        891
+      ]
+    ],
+    "crops": [
+      "9501d2480cfca93f1b8f046c22fda657807c5d9eed04c0264ff5502ab08e89fb",
+      "221fb7898d82c311fc9fb2fc5cda93b4f0d22bcd976065196cd18867a229e9a7"
+    ],
+    "labels": [
+      "bicycle",
+      "dog"
+    ]
+  },
+  {
+    "id": "000000000450",
+    "split": "dev",
+    "image": "c43885e9151db3eac108cce2615c85f0b4dbf9da1220f6f5626d1ab692e9988c",
+    "boxes": [
+      [
+        0,
+        2,
+        1000,
+        1000
+      ],
+      [
+        0,
+        29,
+        885,
+        983
+      ]
+    ],
+    "crops": [
+      "01d07f940c4e924a3b6042e370c9a8fcf7b24b8d0fecd588cc28ef3944e79d54",
+      "82c2b743dab197a31e8bf751e4b0563ccb0b1000ac72f7921dca21b6c27b8d76"
+    ],
+    "labels": [
+      "dining table",
+      "pizza"
+    ]
+  },
+  {
+    "id": "000000000089",
+    "split": "dev",
+    "image": "e2508ef7402f083759da217020779c02fa07b3a24578f15237fd9c7897df1235",
+    "boxes": [
+      [
+        216,
+        422,
+        742,
+        985
+      ],
+      [
+        0,
+        91,
+        185,
+        393
+      ]
+    ],
+    "crops": [
+      "8f42d0cc79a0c0f56ed144384f4b04663fbc669d08284970c21255f52d34d1c3",
+      "4c6f1c5623093b2c5da43ed18ba78079eca5155d707b6447ceab76783c7a1197"
+    ],
+    "labels": [
+      "oven",
+      "microwave"
+    ]
+  },
+  {
+    "id": "000000000397",
+    "split": "dev",
+    "image": "48eecea94fe7e582ac0cbec7d0ab1e169870d19c209d6d6e4af78a240ac42afd",
+    "boxes": [
+      [
+        7,
+        92,
+        993,
+        951
+      ],
+      [
+        2,
+        727,
+        789,
+        1000
+      ]
+    ],
+    "crops": [
+      "806fc06f8a2c90fb4673aa94cefcf7ad0a2c8e15075f85e03d666610e746c46e",
+      "f75f97aabdba86afab5331c49811b4516ca72d2886fa8f8df5f3924d185d0c46"
+    ],
+    "labels": [
+      "pizza",
+      "dining table"
+    ]
+  },
+  {
+    "id": "000000000446",
+    "split": "dev",
+    "image": "73d3fc75f0fb1ec5c5cb085ca606ebadfb90eb91a34104b17bd464e0397408b4",
+    "boxes": [
+      [
+        158,
+        194,
+        746,
+        1000
+      ],
+      [
+        3,
+        775,
+        187,
+        985
+      ]
+    ],
+    "crops": [
+      "2535e359a9cf87582c3eb18e65dbc1736756cab30076f815975e0115fb101ae0",
+      "772455d6d6c691d16002e0c9a2dddec0f98a396e9a02baae7b9d56e0764ac342"
+    ],
+    "labels": [
+      "person",
+      "couch"
+    ]
+  },
+  {
+    "id": "000000000086",
+    "split": "dev",
+    "image": "afdc2793e4087431cc3ff87761b7acc1301520a619da29d70d9333e6aa06a286",
+    "boxes": [
+      [
+        254,
+        541,
+        829,
+        992
+      ],
+      [
+        297,
+        286,
+        549,
+        874
+      ]
+    ],
+    "crops": [
+      "65f2b7ba90753a9ee10f0fa204ed1e359047c587be5fdcd63412ce2a389e6d37",
+      "34f63845853de1deec2ccf2cf7468161434bf3dd4d9a182ffbc6fb2b438a9bd1"
+    ],
+    "labels": [
+      "motorcycle",
+      "person"
+    ]
+  },
+  {
+    "id": "000000000283",
+    "split": "dev",
+    "image": "2720bc145fc7845305750ad89a7dfb3309e7c3b160c91c0283dc3f1ce5b5150c",
+    "boxes": [
+      [
+        0,
+        329,
+        992,
+        986
+      ],
+      [
+        347,
+        105,
+        1000,
+        556
+      ]
+    ],
+    "crops": [
+      "201687f8989185b23aed7e1001173b43d452bdcf36cb12a03b41fde0a0fe0c68",
+      "8b9f9b0c6b449aefa66ceac15771d1bce88e75b059c70f239b925b96be5435de"
+    ],
+    "labels": [
+      "dining table",
+      "chair"
+    ]
+  },
+  {
+    "id": "000000000643",
+    "split": "dev",
+    "image": "71861c53989ab21f2faf8f0bab1a365409d1d859c84d768e765e8f491fb191cc",
+    "boxes": [
+      [
+        212,
+        452,
+        632,
+        981
+      ],
+      [
+        134,
+        674,
+        227,
+        982
+      ]
+    ],
+    "crops": [
+      "ccdce5d849e7a18167216a82943efc4ed89b52f682c5a2e440c60f4f0af50503",
+      "17df703f40be9fd28b90bbb569eee2d2c03df4991a5b4cf153e8a334b81a8515"
+    ],
+    "labels": [
+      "tv",
+      "bottle"
+    ]
+  },
+  {
+    "id": "000000000260",
+    "split": "dev",
+    "image": "23cf2a69edee8f5221136e3c5350b1aa405504252f907a1bf5bddc75b81ff917",
+    "boxes": [
+      [
+        5,
+        282,
+        137,
+        756
+      ],
+      [
+        522,
+        420,
+        626,
+        929
+      ]
+    ],
+    "crops": [
+      "203a87fe16a1eed7e057c285f411995db25893f2e529d6a072d98ba27a132810",
+      "9a013ff427e13f8f2d502b3eba493e45534ee9f8d0e21a5929904abafe52381d"
+    ],
+    "labels": [
+      "bus",
+      "person"
+    ]
+  },
+  {
+    "id": "000000000584",
+    "split": "dev",
+    "image": "f0306038dcced184611b774177a69a9222e99f8ad9f4d39f40a4f60e99c4c370",
+    "boxes": [
+      [
+        0,
+        34,
+        1000,
+        982
+      ],
+      [
+        9,
+        3,
+        537,
+        166
+      ]
+    ],
+    "crops": [
+      "ae04e429e6b57cdd3b4546b539f01f7ef67b350e81addf4b400feee16b705e6c",
+      "d6fee947738e40605e68de9a08757107b895d62bb92741577e33b451defa9ce7"
+    ],
+    "labels": [
+      "bowl",
+      "spoon"
+    ]
+  },
+  {
+    "id": "000000000529",
+    "split": "dev",
+    "image": "da074921246f2a19863869a0fa7a4a6c7e78e13ff8dbcac3f508a6ba92868d0e",
+    "boxes": [
+      [
+        41,
+        373,
+        890,
+        918
+      ],
+      [
+        254,
+        119,
+        791,
+        761
+      ]
+    ],
+    "crops": [
+      "e8b2a23bf6162963e4c0cb13851b7091a83ed598a3e4492e04e5ee2ceb8911dd",
+      "b05a67aa93c5d6292bdff57fcd95f4ad1f5acea48cf580a343b6c997631d6141"
+    ],
+    "labels": [
+      "motorcycle",
+      "person"
+    ]
+  },
+  {
+    "id": "000000000542",
+    "split": "dev",
+    "image": "cabe921f08818b0a64a5c75f26af4faca14b218d9e64aa4a7642be553db23387",
+    "boxes": [
+      [
+        5,
+        9,
+        1000,
+        672
+      ],
+      [
+        348,
+        392,
+        456,
+        776
+      ]
+    ],
+    "crops": [
+      "0dd22d95cc28f93fa69b1c7f290be66892484c1c082a77beda7b665c9eb15604",
+      "d05bf2ba7b8344f3e30db5a0ac0190229ee87160abbb5903e57301648f8a0acd"
+    ],
+    "labels": [
+      "airplane",
+      "person"
+    ]
+  },
+  {
+    "id": "000000000064",
+    "split": "dev",
+    "image": "7b0ffcac9ebcc5a1019d95776d7914420aa6172e4106de2e0ed7e13dde2a2e68",
+    "boxes": [
+      [
+        109,
+        606,
+        477,
+        852
+      ],
+      [
+        233,
+        66,
+        555,
+        304
+      ]
+    ],
+    "crops": [
+      "838b7a05ef5a7e12a75929535d846884e61dee30bf25038aae822bfbc5ddcadb",
+      "027f97579e2563239df2267b3653716117813adeb93d7563d7d34afe830bb89a"
+    ],
+    "labels": [
+      "car",
+      "clock"
+    ]
+  },
+  {
+    "id": "000000000332",
+    "split": "dev",
+    "image": "32dc1fa7fd52095a62db9f3bd21a95f5d3e950817c762694bb282d3ef7c59a0c",
+    "boxes": [
+      [
+        5,
+        79,
+        1000,
+        989
+      ],
+      [
+        263,
+        167,
+        748,
+        689
+      ]
+    ],
+    "crops": [
+      "f6e447e90d7b602734db441aba7fb9d7a87d6f4970c1403850ec309dc3b935ab",
+      "5be882f793c016cd3193f2f3a3b710a5e04eacfb766da8f1ad5d272ffbf632ed"
+    ],
+    "labels": [
+      "bowl",
+      "carrot"
+    ]
+  },
+  {
+    "id": "000000000560",
+    "split": "dev",
+    "image": "3c3a0ac9959663b220ef0b83507ceb9912119fb603509f3c1dd2f1b2b34239e7",
+    "boxes": [
+      [
+        174,
+        624,
+        422,
+        835
+      ],
+      [
+        118,
+        404,
+        239,
+        604
+      ]
+    ],
+    "crops": [
+      "01684afce61df9d066a57de12e0e20a35eb016b99a35fd9929af0289b0eb134d",
+      "ed6a11922343ede4a96e4d66d814b9b5c1539d5ccfddafbab8002e0853278cc3"
+    ],
+    "labels": [
+      "sink",
+      "potted plant"
+    ]
+  },
+  {
+    "id": "000000000599",
+    "split": "dev",
+    "image": "ba91ff996a3c29209ed0608a1833a7b69ebbb273efb3820d740e5c96bef36c15",
+    "boxes": [
+      [
+        0,
+        4,
+        968,
+        990
+      ],
+      [
+        1,
+        91,
+        646,
+        990
+      ]
+    ],
+    "crops": [
+      "a790aec83c789acc6a8f62099877eceebdea0a9a187d2bb7cd092bdcb971d6c6",
+      "46722da0804924a873a5630000b317661d7c22d3170bd457dc50eaed0a52df46"
+    ],
+    "labels": [
+      "couch",
+      "cat"
+    ]
+  },
+  {
+    "id": "000000000562",
+    "split": "dev",
+    "image": "a67e47418d69473eae8970260ae0471858056c167f52ac4e2531a9bfd6b3fced",
+    "boxes": [
+      [
+        149,
+        121,
+        880,
+        944
+      ],
+      [
+        446,
+        90,
+        631,
+        437
+      ]
+    ],
+    "crops": [
+      "6f0e015ace27b5b0b73065e8e422a1e8950e42ec88fc098f27c2e942745d20b0",
+      "5e734c4a7a3cb2de7424686bd2f5701219e34a0b048a2bc73c0ef60a04d2525f"
+    ],
+    "labels": [
+      "cup",
+      "toothbrush"
+    ]
+  },
+  {
+    "id": "000000000486",
+    "split": "dev",
+    "image": "b5be1fef0132d655783c80fcd592daf1ef617accc33a1550aadb30f0d5424563",
+    "boxes": [
+      [
+        613,
+        644,
+        1000,
+        1000
+      ],
+      [
+        394,
+        702,
+        600,
+        909
+      ]
+    ],
+    "crops": [
+      "39571c35e14ce6289432f73d9719d0f2e4c81ceb8ad23e514cbe60fa43cf0ee5",
+      "8127f8d0f98246d3af6f8ddb637d23a9336511287149c865d14014f5a13392b0"
+    ],
+    "labels": [
+      "oven",
+      "bowl"
+    ]
+  },
+  {
+    "id": "000000000536",
+    "split": "dev",
+    "image": "684aa6a5ce04b32119a4bd16293f31ca68364d50cc93061c29ebabf7d87eefff",
+    "boxes": [
+      [
+        654,
+        399,
+        1000,
+        989
+      ],
+      [
+        644,
+        414,
+        993,
+        996
+      ]
+    ],
+    "crops": [
+      "2a9ad06be24b314e50d145a51a48c3ba2b796bc787d5b4b85c1218f974d3b01a",
+      "e2c11c6f6005cdf9df066c7b4c0acd42c378ae99829238f167632eb235e71e79"
+    ],
+    "labels": [
+      "person",
+      "chair"
+    ]
+  },
+  {
+    "id": "000000000532",
+    "split": "dev",
+    "image": "7190d9a11c8d6ca41ccb96d9b9651537dad2644cd4184187236448be82cd3e24",
+    "boxes": [
+      [
+        135,
+        265,
+        856,
+        811
+      ],
+      [
+        420,
+        489,
+        490,
+        814
+      ]
+    ],
+    "crops": [
+      "8ea30d489b1f70b345139ddc6e7ada7677930afd6f3336912c9e4e97b1247d16",
+      "8c4881ec63ab7ec52aedc1dadfb98c5b3a2e34a89e590b62bb772972036e963a"
+    ],
+    "labels": [
+      "bus",
+      "person"
+    ]
+  },
+  {
+    "id": "000000000036",
+    "split": "dev",
+    "image": "efb312df46c2ecb395f44e7114af54538283599c5cc0764d0fd348b447d6aaa5",
+    "boxes": [
+      [
+        0,
+        78,
+        952,
+        751
+      ],
+      [
+        348,
+        255,
+        994,
+        981
+      ]
+    ],
+    "crops": [
+      "4b4e84afbdf1fc65ef269f681274efd99fa52ac146589f3d5655f7e84ffe65e9",
+      "ea7e544543002ed6889efbd82ec281e9ce3c0d3b3f33b617c47f11965dfd0b2e"
+    ],
+    "labels": [
+      "umbrella",
+      "person"
+    ]
+  },
+  {
+    "id": "000000000138",
+    "split": "dev",
+    "image": "d02077ab15995be2aa2e7b180f76c9b6aede660f746e077e493d63118c27b957",
+    "boxes": [
+      [
+        406,
+        306,
+        594,
+        930
+      ],
+      [
+        26,
+        179,
+        218,
+        609
+      ]
+    ],
+    "crops": [
+      "64ffb4cdd268036934f68f958b8083012838d307ee14074166301d29b75328ce",
+      "553d597c8b296ec3c07f838f819ac3a55e3f09e4ecee9266074b9f2c7482d158"
+    ],
+    "labels": [
+      "oven",
+      "refrigerator"
+    ]
+  },
+  {
+    "id": "000000000110",
+    "split": "dev",
+    "image": "8350a28f0add6ec0e354a7268ab1d00fe788fdcfed7c85df59ede0040a5f2085",
+    "boxes": [
+      [
+        325,
+        0,
+        1000,
+        989
+      ],
+      [
+        5,
+        786,
+        1000,
+        1000
+      ]
+    ],
+    "crops": [
+      "e8f931a611d2be1002673a39ac3dfd843e30b7f46429d08da00027a3623d4ea8",
+      "c21d376cd95f1e1ceb2d7cad1c1c46d29d8e67dbef207b294f845a6dd5af22f7"
+    ],
+    "labels": [
+      "person",
+      "dining table"
+    ]
+  },
+  {
+    "id": "000000000490",
+    "split": "dev",
+    "image": "1b69d78ecf248e4613812a0632a70053a8435192aea79a285645f2f98d6357c5",
+    "boxes": [
+      [
+        610,
+        276,
+        792,
+        784
+      ],
+      [
+        92,
+        390,
+        272,
+        679
+      ]
+    ],
+    "crops": [
+      "51420015066f588710b3a832298022bdbc64fad5b693f6f95daf6419dcfd97c0",
+      "4629806d73bdd66b284f85b47d85fa11246c975e8216378b7ba651a824df7c4a"
+    ],
+    "labels": [
+      "skateboard",
+      "dog"
+    ]
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "models": [
+    "base",
+    "warm",
+    "coordinate",
+    "fixed",
+    "aligned"
+  ],
+  "modes": [
+    "user",
+    "route_user",
+    "compact",
+    "sentence",
+    "original"
+  ],
+  "source": "1387d900027cb86a3d7ba9cafb7ca1ecf88304c9410b76ecc02dbd2324373357",
+  "pilot": "e836a08f89ed83f6531566d1f443570800b21f232f368a954d595714567d3aa4",
+  "warm": "8f2f75b2658757f01cba42853f1821d3a1f1ec650446e4556230ec4c52e054bf",
+  "code": {
+    "phase924_design.py": "875d7ce689c81faf9f78e1316d0ca91c1246c3a1117044773ba86ba7a5e6f61c",
+    "phase924_run.py": "4e171dbd4c2bd1b3366f5d3609b638254637383fb537a553722bb3a130e4e916",
+    "phase921_run.py": "0849282e3fe667d24eb5443c0903b020c350a82276d2a7d5f9a1f5513a6efe74"
+  },
+  "primary": "base route_user versus original; all conditions have the exact target location",
+  "metric": "greedy next token; paired original and target digit replacement; also require control success",
+  "scope": "exploratory 64 reused Phase 9.21 groups; whole image only; oracle positions supplied; no student updates"
+}

@@ -1,0 +1,46 @@
+{
+  "route": {
+    "rates": {
+      "base5_both": 1.5625,
+      "base5_robust": 1.5625,
+      "student5_both": 2.083333333333333,
+      "student5_robust": 1.0416666666666665,
+      "base7_both": 1.5625,
+      "base7_robust": 1.5625,
+      "student7_both": 0,
+      "student7_robust": 0
+    },
+    "delta": [
+      -1.56,
+      -4.69,
+      0.0
+    ],
+    "size": [
+      -2.08,
+      -4.69,
+      0.0
+    ]
+  },
+  "reader": {
+    "rates": {
+      "base5_both": 54.6875,
+      "base5_robust": 51.5625,
+      "student5_both": 59.895833333333336,
+      "student5_robust": 58.854166666666664,
+      "base7_both": 9.375,
+      "base7_robust": 9.375,
+      "student7_both": 11.979166666666668,
+      "student7_robust": 11.458333333333332
+    },
+    "delta": [
+      2.6,
+      -1.56,
+      7.81
+    ],
+    "size": [
+      -47.92,
+      -59.38,
+      -35.94
+    ]
+  }
+}

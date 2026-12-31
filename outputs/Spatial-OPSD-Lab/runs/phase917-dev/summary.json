@@ -1,0 +1,129 @@
+{
+  "scores": {
+    "base_train-route": {
+      "n": 120,
+      "both": 4,
+      "kl": 11.607331412533918,
+      "match": 39
+    },
+    "base_train-reader": {
+      "n": 120,
+      "both": 53,
+      "kl": 5.987875252479925,
+      "match": 130
+    },
+    "base_dev-route": {
+      "n": 48,
+      "both": 1,
+      "robust": 1
+    },
+    "base_dev-reader": {
+      "n": 48,
+      "both": 25,
+      "robust": 24
+    },
+    "base_dev-predicted": {
+      "n": 48,
+      "both": 20,
+      "robust": 19
+    },
+    "T3-913_train-route": {
+      "n": 120,
+      "both": 3,
+      "kl": 10.91951965726912,
+      "match": 45
+    },
+    "T3-913_dev-route": {
+      "n": 48,
+      "both": 1,
+      "robust": 0
+    },
+    "T3-916_train-route": {
+      "n": 120,
+      "both": 4,
+      "kl": 10.88485027750333,
+      "match": 51
+    },
+    "T3-916_dev-route": {
+      "n": 48,
+      "both": 1,
+      "robust": 0
+    },
+    "T3-917_train-route": {
+      "n": 120,
+      "both": 3,
+      "kl": 10.919089704131087,
+      "match": 43
+    },
+    "T3-917_dev-route": {
+      "n": 48,
+      "both": 1,
+      "robust": 1
+    },
+    "reader-913_train-reader": {
+      "n": 120,
+      "both": 55,
+      "kl": 5.408999900271996,
+      "match": 140
+    },
+    "reader-913_dev-reader": {
+      "n": 48,
+      "both": 25,
+      "robust": 25
+    },
+    "reader-913_dev-predicted": {
+      "n": 48,
+      "both": 19,
+      "robust": 19
+    },
+    "reader-916_train-reader": {
+      "n": 120,
+      "both": 55,
+      "kl": 5.37833934759674,
+      "match": 140
+    },
+    "reader-916_dev-reader": {
+      "n": 48,
+      "both": 25,
+      "robust": 25
+    },
+    "reader-916_dev-predicted": {
+      "n": 48,
+      "both": 19,
+      "robust": 19
+    },
+    "reader-917_train-reader": {
+      "n": 120,
+      "both": 56,
+      "kl": 5.423002560960458,
+      "match": 140
+    },
+    "reader-917_dev-reader": {
+      "n": 48,
+      "both": 25,
+      "robust": 25
+    },
+    "reader-917_dev-predicted": {
+      "n": 48,
+      "both": 19,
+      "robust": 19
+    }
+  },
+  "effects": {
+    "dev-route": [
+      0.0,
+      -2.08,
+      2.08
+    ],
+    "dev-reader": [
+      0.0,
+      -9.03,
+      9.03
+    ],
+    "dev-predicted": [
+      -2.08,
+      -8.33,
+      4.17
+    ]
+  }
+}

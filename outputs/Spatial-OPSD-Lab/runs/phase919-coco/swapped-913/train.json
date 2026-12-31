@@ -1,0 +1,8 @@
+{
+  "initial": "7a0e1f7cb9aa26f7ff66669977bf1badadc96b9ab41f224513e15d8dfa38f5e2",
+  "protocol": "f34c0e2228a5d416d511915f5606ecd6f03e2fda14fa6a220e98c0b13c21e3e9",
+  "adapter": "37e77cabb15838759a1332699bce61c257fa6c9a75418064e6d3a433df7c7eaf",
+  "weights": "6d97b028125c1c8194ff744bc197bff8cf903b2be8885900dc21942be6b759c5",
+  "drift": 0.0,
+  "steps": "7774a1baaf60992eb45158b6de85cf0ec4bc2fb541830d47a8bf9c74f0f6bf12"
+}

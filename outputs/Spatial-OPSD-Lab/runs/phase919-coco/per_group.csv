@@ -1,0 +1,241 @@
+﻿model,id,gold0,gold1,r0,r1,both,single,changed
+base,000000000009,bowl,broccoli,broccoli,broccoli,0,0.5,0
+base,000000000308,person,wine glass,person,wine glass,1,1,1
+base,000000000257,truck,person,truck,person,1,1,1
+base,000000000307,dog,frisbee,dog,frisbee,1,1,1
+base,000000000360,snowboard,person,snowboard,flag,0,0.5,1
+base,000000000488,person,baseball bat,catcher,base,0,0,1
+base,000000000074,bicycle,dog,bicycle,dog,1,1,1
+base,000000000450,dining table,pizza,pizza,pizza,0,0.5,0
+base,000000000089,oven,microwave,stove,microwave,0,0.5,1
+base,000000000397,pizza,dining table,pizza,dining table,1,1,1
+base,000000000446,person,couch,person,couch,1,1,1
+base,000000000086,motorcycle,person,bicycle,person,0,0.5,1
+base,000000000283,dining table,chair,dining table,cushion,0,0.5,1
+base,000000000643,tv,bottle,monitor,bottle,0,0.5,1
+base,000000000260,bus,person,bus,person,1,1,1
+base,000000000584,bowl,spoon,plate,spoon,0,0.5,1
+base,000000000529,motorcycle,person,motorcycle,motorcycle,0,0.5,0
+base,000000000542,airplane,person,airplane,person,1,1,1
+base,000000000064,car,clock,car,clock,1,1,1
+base,000000000332,bowl,carrot,bowl,carrot,1,1,1
+base,000000000560,sink,potted plant,bathtub,plant,0,0,1
+base,000000000599,couch,cat,cat,cat,0,0.5,0
+base,000000000562,cup,toothbrush,toothbrush,toothbrush,0,0.5,0
+base,000000000486,oven,bowl,counter,colander,0,0,1
+base,000000000536,person,chair,chair,chair,0,0.5,0
+base,000000000532,bus,person,bus,person,1,1,1
+base,000000000036,umbrella,person,umbrella,person,1,1,1
+base,000000000138,oven,refrigerator,stove,refrigerator,0,0.5,1
+base,000000000110,person,dining table,person,plate,0,0.5,1
+base,000000000490,skateboard,dog,skateboard,dog,1,1,1
+crop,000000000009,bowl,broccoli,bento box,broccoli,0,0.5,1
+crop,000000000308,person,wine glass,wine,wine glass,0,0.5,1
+crop,000000000257,truck,person,food truck,person,0,0.5,1
+crop,000000000307,dog,frisbee,dog,garden hose,0,0.5,1
+crop,000000000360,snowboard,person,glove,person,0,0.5,1
+crop,000000000488,person,baseball bat,catcher,bat,0,0,1
+crop,000000000074,bicycle,dog,bicycle,dog,1,1,1
+crop,000000000450,dining table,pizza,pizza,pizza,0,0.5,0
+crop,000000000089,oven,microwave,stove,microwave,0,0.5,1
+crop,000000000397,pizza,dining table,pizza,pizza,0,0.5,0
+crop,000000000446,person,couch,person,couch,1,1,1
+crop,000000000086,motorcycle,person,motorcycle,motorcycle,0,0.5,0
+crop,000000000283,dining table,chair,wine glass,glass,0,0,1
+crop,000000000643,tv,bottle,monitor,jar,0,0,1
+crop,000000000260,bus,person,bus,person,1,1,1
+crop,000000000584,bowl,spoon,dish,spoon,0,0.5,1
+crop,000000000529,motorcycle,person,motorcycle,motorcycle,0,0.5,0
+crop,000000000542,airplane,person,airplane,person,1,1,1
+crop,000000000064,car,clock,car,clock,1,1,1
+crop,000000000332,bowl,carrot,bowl,food,0,0.5,1
+crop,000000000560,sink,potted plant,jacuzzi,plant,0,0,1
+crop,000000000599,couch,cat,cat,cat,0,0.5,0
+crop,000000000562,cup,toothbrush,toothbrush,toothbrush,0,0.5,0
+crop,000000000486,oven,bowl,counter,colander,0,0,1
+crop,000000000536,person,chair,person,person,0,0.5,0
+crop,000000000532,bus,person,bus,person,1,1,1
+crop,000000000036,umbrella,person,umbrella,person,1,1,1
+crop,000000000138,oven,refrigerator,cooker,refrigerator,0,0.5,1
+crop,000000000110,person,dining table,pizza,pizza,0,0,0
+crop,000000000490,skateboard,dog,skateboard,dog,1,1,1
+matched-913,000000000009,bowl,broccoli,broccoli,broccoli,0,0.5,0
+matched-913,000000000308,person,wine glass,person,wine glass,1,1,1
+matched-913,000000000257,truck,person,truck,person,1,1,1
+matched-913,000000000307,dog,frisbee,dog,frisbee,1,1,1
+matched-913,000000000360,snowboard,person,snowboard,snowboard,0,0.5,0
+matched-913,000000000488,person,baseball bat,catcher,base,0,0,1
+matched-913,000000000074,bicycle,dog,bicycle,dog,1,1,1
+matched-913,000000000450,dining table,pizza,pizza,pizza,0,0.5,0
+matched-913,000000000089,oven,microwave,stove,microwave,0,0.5,1
+matched-913,000000000397,pizza,dining table,pizza,pizza,0,0.5,0
+matched-913,000000000446,person,couch,person,couch,1,1,1
+matched-913,000000000086,motorcycle,person,bicycle,person,0,0.5,1
+matched-913,000000000283,dining table,chair,glass table,cushion,0,0,1
+matched-913,000000000643,tv,bottle,monitor,bottle,0,0.5,1
+matched-913,000000000260,bus,person,bus,person,1,1,1
+matched-913,000000000584,bowl,spoon,plate,spoon,0,0.5,1
+matched-913,000000000529,motorcycle,person,motorcycle,motorcycle,0,0.5,0
+matched-913,000000000542,airplane,person,airplane,person,1,1,1
+matched-913,000000000064,car,clock,car,clock,1,1,1
+matched-913,000000000332,bowl,carrot,bowl,carrot,1,1,1
+matched-913,000000000560,sink,potted plant,bathtub,plant,0,0,1
+matched-913,000000000599,couch,cat,cat,cat,0,0.5,0
+matched-913,000000000562,cup,toothbrush,toothbrush,toothbrush,0,0.5,0
+matched-913,000000000486,oven,bowl,counter,colander,0,0,1
+matched-913,000000000536,person,chair,chair,chair,0,0.5,0
+matched-913,000000000532,bus,person,bus,person,1,1,1
+matched-913,000000000036,umbrella,person,umbrella,person,1,1,1
+matched-913,000000000138,oven,refrigerator,stove,refrigerator,0,0.5,1
+matched-913,000000000110,person,dining table,person,pizza,0,0.5,1
+matched-913,000000000490,skateboard,dog,skateboard,dog,1,1,1
+matched-916,000000000009,bowl,broccoli,broccoli,broccoli,0,0.5,0
+matched-916,000000000308,person,wine glass,person,wine glass,1,1,1
+matched-916,000000000257,truck,person,truck,person,1,1,1
+matched-916,000000000307,dog,frisbee,dog,frisbee,1,1,1
+matched-916,000000000360,snowboard,person,snowboard,snowboard,0,0.5,0
+matched-916,000000000488,person,baseball bat,catcher,base,0,0,1
+matched-916,000000000074,bicycle,dog,bicycle,dog,1,1,1
+matched-916,000000000450,dining table,pizza,pizza,pizza,0,0.5,0
+matched-916,000000000089,oven,microwave,stove,microwave,0,0.5,1
+matched-916,000000000397,pizza,dining table,pizza,pizza,0,0.5,0
+matched-916,000000000446,person,couch,person,couch,1,1,1
+matched-916,000000000086,motorcycle,person,bicycle,person,0,0.5,1
+matched-916,000000000283,dining table,chair,glass table,cushion,0,0,1
+matched-916,000000000643,tv,bottle,monitor,bottle,0,0.5,1
+matched-916,000000000260,bus,person,bus,person,1,1,1
+matched-916,000000000584,bowl,spoon,plate,spoon,0,0.5,1
+matched-916,000000000529,motorcycle,person,motorcycle,motorcycle,0,0.5,0
+matched-916,000000000542,airplane,person,airplane,person,1,1,1
+matched-916,000000000064,car,clock,car,clock,1,1,1
+matched-916,000000000332,bowl,carrot,bowl,carrot,1,1,1
+matched-916,000000000560,sink,potted plant,bathtub,plant,0,0,1
+matched-916,000000000599,couch,cat,cat,cat,0,0.5,0
+matched-916,000000000562,cup,toothbrush,toothbrush,toothbrush,0,0.5,0
+matched-916,000000000486,oven,bowl,counter,colander,0,0,1
+matched-916,000000000536,person,chair,chair,chair,0,0.5,0
+matched-916,000000000532,bus,person,bus,person,1,1,1
+matched-916,000000000036,umbrella,person,umbrella,person,1,1,1
+matched-916,000000000138,oven,refrigerator,stove,refrigerator,0,0.5,1
+matched-916,000000000110,person,dining table,person,pizza,0,0.5,1
+matched-916,000000000490,skateboard,dog,skateboard,dog,1,1,1
+matched-917,000000000009,bowl,broccoli,broccoli,broccoli,0,0.5,0
+matched-917,000000000308,person,wine glass,person,wine glass,1,1,1
+matched-917,000000000257,truck,person,truck,person,1,1,1
+matched-917,000000000307,dog,frisbee,dog,frisbee,1,1,1
+matched-917,000000000360,snowboard,person,snowboard,snowboard,0,0.5,0
+matched-917,000000000488,person,baseball bat,catcher,base,0,0,1
+matched-917,000000000074,bicycle,dog,bicycle,dog,1,1,1
+matched-917,000000000450,dining table,pizza,pizza,pizza,0,0.5,0
+matched-917,000000000089,oven,microwave,stove,microwave,0,0.5,1
+matched-917,000000000397,pizza,dining table,pizza,dining table,1,1,1
+matched-917,000000000446,person,couch,person,couch,1,1,1
+matched-917,000000000086,motorcycle,person,bicycle,person,0,0.5,1
+matched-917,000000000283,dining table,chair,glass table,cushion,0,0,1
+matched-917,000000000643,tv,bottle,monitor,bottle,0,0.5,1
+matched-917,000000000260,bus,person,bus,person,1,1,1
+matched-917,000000000584,bowl,spoon,plate,spoon,0,0.5,1
+matched-917,000000000529,motorcycle,person,motorcycle,motorcycle,0,0.5,0
+matched-917,000000000542,airplane,person,airplane,person,1,1,1
+matched-917,000000000064,car,clock,car,clock,1,1,1
+matched-917,000000000332,bowl,carrot,bowl,carrot,1,1,1
+matched-917,000000000560,sink,potted plant,bathtub,plant,0,0,1
+matched-917,000000000599,couch,cat,cat,cat,0,0.5,0
+matched-917,000000000562,cup,toothbrush,toothbrush,toothbrush,0,0.5,0
+matched-917,000000000486,oven,bowl,counter,colander,0,0,1
+matched-917,000000000536,person,chair,chair,chair,0,0.5,0
+matched-917,000000000532,bus,person,bus,person,1,1,1
+matched-917,000000000036,umbrella,person,umbrella,person,1,1,1
+matched-917,000000000138,oven,refrigerator,stove,refrigerator,0,0.5,1
+matched-917,000000000110,person,dining table,person,pizza,0,0.5,1
+matched-917,000000000490,skateboard,dog,skateboard,dog,1,1,1
+swapped-913,000000000009,bowl,broccoli,broccoli,broccoli,0,0.5,0
+swapped-913,000000000308,person,wine glass,person,wine glass,1,1,1
+swapped-913,000000000257,truck,person,food truck,person,0,0.5,1
+swapped-913,000000000307,dog,frisbee,dog,frisbee,1,1,1
+swapped-913,000000000360,snowboard,person,snowboard,snowboard,0,0.5,0
+swapped-913,000000000488,person,baseball bat,baseball glove,base,0,0,1
+swapped-913,000000000074,bicycle,dog,bicycle,dog,1,1,1
+swapped-913,000000000450,dining table,pizza,pizza,pizza,0,0.5,0
+swapped-913,000000000089,oven,microwave,stove,microwave,0,0.5,1
+swapped-913,000000000397,pizza,dining table,pizza,pizza,0,0.5,0
+swapped-913,000000000446,person,couch,person,couch,1,1,1
+swapped-913,000000000086,motorcycle,person,bicycle,bicycle,0,0,0
+swapped-913,000000000283,dining table,chair,wine bottle,cushion,0,0,1
+swapped-913,000000000643,tv,bottle,computer monitor,bottle,0,0.5,1
+swapped-913,000000000260,bus,person,bus,luggage,0,0.5,1
+swapped-913,000000000584,bowl,spoon,plate,spoon,0,0.5,1
+swapped-913,000000000529,motorcycle,person,motorcycle,motorcycle,0,0.5,0
+swapped-913,000000000542,airplane,person,airplane,person,1,1,1
+swapped-913,000000000064,car,clock,car,clock,1,1,1
+swapped-913,000000000332,bowl,carrot,bowl,carrot,1,1,1
+swapped-913,000000000560,sink,potted plant,bathtub,plant,0,0,1
+swapped-913,000000000599,couch,cat,cat,cat,0,0.5,0
+swapped-913,000000000562,cup,toothbrush,toothbrush,toothbrush,0,0.5,0
+swapped-913,000000000486,oven,bowl,cabinet,colander,0,0,1
+swapped-913,000000000536,person,chair,chair,chair,0,0.5,0
+swapped-913,000000000532,bus,person,bus,person,1,1,1
+swapped-913,000000000036,umbrella,person,umbrella,umbrella,0,0.5,0
+swapped-913,000000000138,oven,refrigerator,kitchen sink,refrigerator,0,0.5,1
+swapped-913,000000000110,person,dining table,person,pizza,0,0.5,1
+swapped-913,000000000490,skateboard,dog,skateboard,dog,1,1,1
+swapped-916,000000000009,bowl,broccoli,broccoli,broccoli,0,0.5,0
+swapped-916,000000000308,person,wine glass,person,wine glass,1,1,1
+swapped-916,000000000257,truck,person,food truck,person,0,0.5,1
+swapped-916,000000000307,dog,frisbee,dog,frisbee,1,1,1
+swapped-916,000000000360,snowboard,person,snowboard,snowboard,0,0.5,0
+swapped-916,000000000488,person,baseball bat,baseball glove,base,0,0,1
+swapped-916,000000000074,bicycle,dog,bicycle,dog,1,1,1
+swapped-916,000000000450,dining table,pizza,pizza,pizza,0,0.5,0
+swapped-916,000000000089,oven,microwave,stove,microwave,0,0.5,1
+swapped-916,000000000397,pizza,dining table,pizza,pizza,0,0.5,0
+swapped-916,000000000446,person,couch,person,couch,1,1,1
+swapped-916,000000000086,motorcycle,person,bicycle,bicycle,0,0,0
+swapped-916,000000000283,dining table,chair,glass table,cushion,0,0,1
+swapped-916,000000000643,tv,bottle,computer monitor,bottle,0,0.5,1
+swapped-916,000000000260,bus,person,bus,luggage,0,0.5,1
+swapped-916,000000000584,bowl,spoon,plate,spoon,0,0.5,1
+swapped-916,000000000529,motorcycle,person,motorcycle,motorcycle,0,0.5,0
+swapped-916,000000000542,airplane,person,airplane,person,1,1,1
+swapped-916,000000000064,car,clock,car,clock,1,1,1
+swapped-916,000000000332,bowl,carrot,bowl,carrot,1,1,1
+swapped-916,000000000560,sink,potted plant,bathtub,plant,0,0,1
+swapped-916,000000000599,couch,cat,cat,cat,0,0.5,0
+swapped-916,000000000562,cup,toothbrush,toothbrush,toothbrush,0,0.5,0
+swapped-916,000000000486,oven,bowl,cabinet,colander,0,0,1
+swapped-916,000000000536,person,chair,chair,chair,0,0.5,0
+swapped-916,000000000532,bus,person,bus,person,1,1,1
+swapped-916,000000000036,umbrella,person,umbrella,umbrella,0,0.5,0
+swapped-916,000000000138,oven,refrigerator,stove,refrigerator,0,0.5,1
+swapped-916,000000000110,person,dining table,person,pizza,0,0.5,1
+swapped-916,000000000490,skateboard,dog,skateboard,dog,1,1,1
+swapped-917,000000000009,bowl,broccoli,broccoli,broccoli,0,0.5,0
+swapped-917,000000000308,person,wine glass,person,wine glass,1,1,1
+swapped-917,000000000257,truck,person,food truck,person,0,0.5,1
+swapped-917,000000000307,dog,frisbee,dog,frisbee,1,1,1
+swapped-917,000000000360,snowboard,person,snowboard,snowboard,0,0.5,0
+swapped-917,000000000488,person,baseball bat,baseball glove,base,0,0,1
+swapped-917,000000000074,bicycle,dog,bicycle,dog,1,1,1
+swapped-917,000000000450,dining table,pizza,pizza,pizza,0,0.5,0
+swapped-917,000000000089,oven,microwave,stove,microwave,0,0.5,1
+swapped-917,000000000397,pizza,dining table,pizza,pizza,0,0.5,0
+swapped-917,000000000446,person,couch,person,couch,1,1,1
+swapped-917,000000000086,motorcycle,person,bicycle,bicycle,0,0,0
+swapped-917,000000000283,dining table,chair,wine bottle,cushion,0,0,1
+swapped-917,000000000643,tv,bottle,computer monitor,bottle,0,0.5,1
+swapped-917,000000000260,bus,person,bus,luggage,0,0.5,1
+swapped-917,000000000584,bowl,spoon,plate,spoon,0,0.5,1
+swapped-917,000000000529,motorcycle,person,motorcycle,motorcycle,0,0.5,0
+swapped-917,000000000542,airplane,person,airplane,person,1,1,1
+swapped-917,000000000064,car,clock,car,clock,1,1,1
+swapped-917,000000000332,bowl,carrot,bowl,carrot,1,1,1
+swapped-917,000000000560,sink,potted plant,bathtub,plant,0,0,1
+swapped-917,000000000599,couch,cat,cat,cat,0,0.5,0
+swapped-917,000000000562,cup,toothbrush,toothbrush,toothbrush,0,0.5,0
+swapped-917,000000000486,oven,bowl,cabinet,colander,0,0,1
+swapped-917,000000000536,person,chair,chair,chair,0,0.5,0
+swapped-917,000000000532,bus,person,bus,person,1,1,1
+swapped-917,000000000036,umbrella,person,umbrella,umbrella,0,0.5,0
+swapped-917,000000000138,oven,refrigerator,stove,refrigerator,0,0.5,1
+swapped-917,000000000110,person,dining table,person,pizza,0,0.5,1
+swapped-917,000000000490,skateboard,dog,skateboard,dog,1,1,1

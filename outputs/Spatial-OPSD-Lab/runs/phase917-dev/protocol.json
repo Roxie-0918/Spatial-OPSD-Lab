@@ -1,0 +1,28 @@
+{
+  "purpose": "development: compare first-token training fit and whole-image reading",
+  "train": "9.16 T3 teacher, identical train batches and seed order, replace route by true coordinate",
+  "test": "9.15 dev only; route, supplied true location and frozen base predicted location; no crop at test",
+  "invalid": "no fallback, missing predicted location counts wrong",
+  "scoring": "unrestricted greedy first answer token only; no EOS requirement",
+  "seeds": [
+    "913",
+    "916",
+    "917"
+  ],
+  "epochs": 1,
+  "batch": 4,
+  "lr": 0.0001,
+  "clip": 1,
+  "decay": 0,
+  "code": "cecdb037dcc4e42daa68afd97d2c1f95855c618da73997fd9f5e679a57ce267e",
+  "previous": "c50e90ba3cf8fde14bf99a66d623a3292f4f1fca7dd27085255f730bef84adf7",
+  "dev": "7b8be7b637023c37e48104cb4ac38bedaf354836ed22e92cfff4854be67c4880",
+  "source": "39819ebb0abd08aad1b2c1c89869d2132f9e7de9694cdea59df3d0d3f13f9e3e",
+  "teacher": "c20ce8e33b1fb91e34da04bcbacc3a828490e38ffe1e6b7bd72f55228f68905e",
+  "selection": "4a64e67ec980d392866d2ebc2118d6b2514730699ef8bc1c0e755f95c2f264de",
+  "weights": {
+    "T3-913": "f403816f7d823519ec525790c15f9c382b35ae90006786ddbb7df3fc7670bf77",
+    "T3-916": "24d5712e62e31bf86d7743668d0bf70b7b421ace7cc84106d2d045026758041a",
+    "T3-917": "7b03229e7722f3058c2eb97233a3031a82c9a4e629503e3c6ca23d1ac3ab8970"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "weights": "a7700826bf82bfedb4dff8185a3b1bd64e2b2c42a670cd01057d83186badf58c",
+  "adapter": "88e6634efbf8486f40f924052cef795e7f3cca63ed39a22ce2175b2f4131b6d0",
+  "steps": "2f94f5dfebaa3fce79bc457f531dc29b6eb0c75955cd21cb690da8eac804eb5f",
+  "initial": "bb505de2e01fe7e0ce459dac71493f2f10c4dc03bcae8657066622aba2499853",
+  "protocol": "46d167278527dc02338464ab0804f932a69dac5c6896532ef04776ec7e9602a1",
+  "peak": 5.116296291351318,
+  "drift": 0.0,
+  "seconds": 10.25
+}

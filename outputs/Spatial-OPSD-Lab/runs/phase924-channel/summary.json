@@ -1,0 +1,281 @@
+{
+  "stats": {
+    "base-user": {
+      "both": 35,
+      "robust": 33,
+      "formatted": 63,
+      "target_change": 47,
+      "other_change": 4
+    },
+    "warm-user": {
+      "both": 36,
+      "robust": 35,
+      "formatted": 63,
+      "target_change": 43,
+      "other_change": 4
+    },
+    "coordinate-user": {
+      "both": 36,
+      "robust": 35,
+      "formatted": 63,
+      "target_change": 43,
+      "other_change": 6
+    },
+    "fixed-user": {
+      "both": 34,
+      "robust": 31,
+      "formatted": 63,
+      "target_change": 45,
+      "other_change": 5
+    },
+    "aligned-user": {
+      "both": 37,
+      "robust": 36,
+      "formatted": 63,
+      "target_change": 46,
+      "other_change": 2
+    },
+    "base-route_user": {
+      "both": 0,
+      "robust": 0,
+      "formatted": 0,
+      "target_change": 0,
+      "other_change": 0
+    },
+    "warm-route_user": {
+      "both": 0,
+      "robust": 0,
+      "formatted": 0,
+      "target_change": 0,
+      "other_change": 0
+    },
+    "coordinate-route_user": {
+      "both": 0,
+      "robust": 0,
+      "formatted": 0,
+      "target_change": 0,
+      "other_change": 0
+    },
+    "fixed-route_user": {
+      "both": 0,
+      "robust": 0,
+      "formatted": 0,
+      "target_change": 0,
+      "other_change": 0
+    },
+    "aligned-route_user": {
+      "both": 0,
+      "robust": 0,
+      "formatted": 0,
+      "target_change": 0,
+      "other_change": 0
+    },
+    "base-compact": {
+      "both": 0,
+      "robust": 0,
+      "formatted": 64,
+      "target_change": 8,
+      "other_change": 7
+    },
+    "warm-compact": {
+      "both": 0,
+      "robust": 0,
+      "formatted": 64,
+      "target_change": 4,
+      "other_change": 4
+    },
+    "coordinate-compact": {
+      "both": 0,
+      "robust": 0,
+      "formatted": 64,
+      "target_change": 4,
+      "other_change": 4
+    },
+    "fixed-compact": {
+      "both": 0,
+      "robust": 0,
+      "formatted": 64,
+      "target_change": 4,
+      "other_change": 5
+    },
+    "aligned-compact": {
+      "both": 0,
+      "robust": 0,
+      "formatted": 64,
+      "target_change": 3,
+      "other_change": 3
+    },
+    "base-sentence": {
+      "both": 10,
+      "robust": 9,
+      "formatted": 64,
+      "target_change": 18,
+      "other_change": 8
+    },
+    "warm-sentence": {
+      "both": 8,
+      "robust": 8,
+      "formatted": 64,
+      "target_change": 22,
+      "other_change": 12
+    },
+    "coordinate-sentence": {
+      "both": 8,
+      "robust": 8,
+      "formatted": 64,
+      "target_change": 23,
+      "other_change": 12
+    },
+    "fixed-sentence": {
+      "both": 10,
+      "robust": 9,
+      "formatted": 64,
+      "target_change": 23,
+      "other_change": 11
+    },
+    "aligned-sentence": {
+      "both": 10,
+      "robust": 10,
+      "formatted": 64,
+      "target_change": 24,
+      "other_change": 11
+    },
+    "base-original": {
+      "both": 4,
+      "robust": 4,
+      "formatted": 64,
+      "target_change": 16,
+      "other_change": 12
+    },
+    "warm-original": {
+      "both": 3,
+      "robust": 3,
+      "formatted": 64,
+      "target_change": 13,
+      "other_change": 16
+    },
+    "coordinate-original": {
+      "both": 3,
+      "robust": 3,
+      "formatted": 64,
+      "target_change": 18,
+      "other_change": 11
+    },
+    "fixed-original": {
+      "both": 2,
+      "robust": 2,
+      "formatted": 64,
+      "target_change": 18,
+      "other_change": 14
+    },
+    "aligned-original": {
+      "both": 2,
+      "robust": 2,
+      "formatted": 64,
+      "target_change": 13,
+      "other_change": 14
+    }
+  },
+  "effects": {
+    "base-route_user-original": [
+      -6.25,
+      -12.5,
+      -1.56
+    ],
+    "base-user-route_user": [
+      54.69,
+      42.19,
+      65.62
+    ],
+    "base-sentence-compact": [
+      15.62,
+      7.81,
+      25.0
+    ],
+    "base-original-compact": [
+      6.25,
+      1.56,
+      12.5
+    ],
+    "warm-route_user-original": [
+      -4.69,
+      -10.94,
+      0.0
+    ],
+    "warm-user-route_user": [
+      56.25,
+      43.75,
+      67.19
+    ],
+    "warm-sentence-compact": [
+      12.5,
+      4.69,
+      20.31
+    ],
+    "warm-original-compact": [
+      4.69,
+      0.0,
+      10.94
+    ],
+    "coordinate-route_user-original": [
+      -4.69,
+      -10.94,
+      0.0
+    ],
+    "coordinate-user-route_user": [
+      56.25,
+      43.75,
+      67.19
+    ],
+    "coordinate-sentence-compact": [
+      12.5,
+      4.69,
+      20.31
+    ],
+    "coordinate-original-compact": [
+      4.69,
+      0.0,
+      10.94
+    ],
+    "fixed-route_user-original": [
+      -3.12,
+      -7.81,
+      0.0
+    ],
+    "fixed-user-route_user": [
+      53.12,
+      40.62,
+      65.62
+    ],
+    "fixed-sentence-compact": [
+      15.62,
+      7.81,
+      25.0
+    ],
+    "fixed-original-compact": [
+      3.12,
+      0.0,
+      7.81
+    ],
+    "aligned-route_user-original": [
+      -3.12,
+      -7.81,
+      0.0
+    ],
+    "aligned-user-route_user": [
+      57.81,
+      45.31,
+      68.75
+    ],
+    "aligned-sentence-compact": [
+      15.62,
+      7.81,
+      23.44
+    ],
+    "aligned-original-compact": [
+      3.12,
+      0.0,
+      7.81
+    ]
+  }
+}

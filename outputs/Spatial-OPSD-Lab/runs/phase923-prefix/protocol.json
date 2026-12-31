@@ -1,0 +1,22 @@
+{
+  "code": "fb08638a67cdb1434b2491e8b5594b0dfd9089f8f57bc07672103bf80c3fc874",
+  "warm": "571deae8decb3b804a8956656af886f1c0ba151e3a9e4583a27ccff43655b8e8",
+  "selection": "4a64e67ec980d392866d2ebc2118d6b2514730699ef8bc1c0e755f95c2f264de",
+  "train": "c0b53f9c34e9b82d37c83a182ec7bcc4fa62c762179f52b869d37cdd65e32cfb",
+  "dev": "81a95de625fb33a0389c2480a9e0f6086b9e15086622bed26820b48da9d2340e",
+  "prior": "aefc506ab203a8861ee88d1c3dd3618e21f78bc77a024f4c6b459c273633de27",
+  "arms": [
+    "coordinate",
+    "fixed",
+    "aligned"
+  ],
+  "seed": 913,
+  "epochs": 1,
+  "lr": 0.0001,
+  "clip": 1.0,
+  "weight_decay": 0.0,
+  "batch": 4,
+  "objective": "all: CE frozen predicted prefix; fixed and aligned: add reverse KL on student-generated prefix",
+  "mask": "greedy 4 tokens r,c, only; invalid KL zero; no fallback; no target digits",
+  "scoring": "9.15 development only, 5 leading characters and exact format with EOS; separate oracle forced prefix"
+}

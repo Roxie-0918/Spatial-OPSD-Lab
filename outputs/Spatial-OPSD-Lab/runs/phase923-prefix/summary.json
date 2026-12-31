@@ -1,0 +1,195 @@
+{
+  "arms": {
+    "warm": {
+      "previous_raw_changes": 0,
+      "format": 48,
+      "location": 6,
+      "both": 1,
+      "joint": 0,
+      "exact": 1,
+      "robust": 1,
+      "forced": 2,
+      "forced_all": 2,
+      "moved": 10,
+      "unrelated": 6,
+      "most_common": [
+        [
+          16,
+          45
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          8,
+          13
+        ]
+      ]
+    },
+    "coordinate": {
+      "valid": 240,
+      "match": 24,
+      "student_hit": 22,
+      "teacher_hit": 226,
+      "kl_examples": 0,
+      "peak": 5.400070667266846,
+      "format": 48,
+      "location": 4,
+      "both": 0,
+      "joint": 0,
+      "exact": 0,
+      "robust": 0,
+      "forced": 2,
+      "forced_all": 2,
+      "moved": 10,
+      "unrelated": 3,
+      "most_common": [
+        [
+          16,
+          57
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          15,
+          8
+        ]
+      ]
+    },
+    "fixed": {
+      "valid": 240,
+      "match": 20,
+      "student_hit": 19,
+      "teacher_hit": 226,
+      "kl_examples": 240,
+      "peak": 5.400070667266846,
+      "format": 48,
+      "location": 4,
+      "both": 0,
+      "joint": 0,
+      "exact": 0,
+      "robust": 0,
+      "forced": 2,
+      "forced_all": 2,
+      "moved": 5,
+      "unrelated": 8,
+      "most_common": [
+        [
+          16,
+          45
+        ],
+        [
+          8,
+          22
+        ],
+        [
+          17,
+          7
+        ]
+      ]
+    },
+    "aligned": {
+      "valid": 240,
+      "match": 18,
+      "student_hit": 18,
+      "teacher_hit": 226,
+      "kl_examples": 240,
+      "peak": 5.400070667266846,
+      "format": 48,
+      "location": 5,
+      "both": 1,
+      "joint": 1,
+      "exact": 1,
+      "robust": 0,
+      "forced": 1,
+      "forced_all": 1,
+      "moved": 12,
+      "unrelated": 6,
+      "most_common": [
+        [
+          16,
+          42
+        ],
+        [
+          8,
+          19
+        ],
+        [
+          19,
+          7
+        ]
+      ]
+    }
+  },
+  "effects": {
+    "aligned-fixed": {
+      "joint": [
+        2.08,
+        0.0,
+        6.25
+      ],
+      "both": [
+        2.08,
+        0.0,
+        6.25
+      ],
+      "location": [
+        2.08,
+        0.0,
+        6.25
+      ],
+      "forced": [
+        -2.08,
+        -6.25,
+        0.0
+      ]
+    },
+    "fixed-coordinate": {
+      "joint": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "both": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location": [
+        0.0,
+        -8.33,
+        8.33
+      ],
+      "forced": [
+        0.0,
+        -8.33,
+        8.33
+      ]
+    },
+    "aligned-coordinate": {
+      "joint": [
+        2.08,
+        0.0,
+        6.25
+      ],
+      "both": [
+        2.08,
+        0.0,
+        6.25
+      ],
+      "location": [
+        2.08,
+        -6.25,
+        10.42
+      ],
+      "forced": [
+        -2.08,
+        -8.33,
+        4.17
+      ]
+    }
+  }
+}

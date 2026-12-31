@@ -1,0 +1,336 @@
+﻿id,raw,ended,tokens,image
+32-0,"To solve this problem, let's follow the movement step by step.
+
+We are given a 5x5 grid with handwritten digits. The grid is:
+
+```
+Row 1: 0 1 3 0 8
+Row 2: 5 2 5 5 6
+Row 3: 3 7 0 3 8
+Row 4: 8 5 5 2 7
+Row 5: 4 8 6 0 6
+```
+
+We start at **row 3, column 3**. Let's identify the starting position:
+
+- Row 3, Column 3 → The digit is **0** (from the third row, third column).
+
+Now, we follow the movement:
+
+1. **Move one cell left**  
+   From (3,3) → (3,2)  
+   The digit in (3,2) is **7**.
+
+2. **Move one cell up**  
+   From (3,2) → (2,2)  
+   The digit in (2,2) is **5**.
+
+3. **Move one cell right**  
+   From (2,2) → (2,3)  
+   The digit in (2,3) is **5**.
+
+4. **Move one cell down**  
+   From (2,3) → (3,3)  
+   The digit in (3,3) is **0**.
+
+5. **Move one cell right**  
+   From (3,3) → (3,4)  
+   The digit in (3,4) is **3**.
+
+So, the final answer is **3**.
+
+But wait — let's double-check the movement. The instruction says:
+
+> Start at row 3, column 3. Move one cell left, then one cell up, then one cell right, then one cell down, then one cell right.
+
+Let's retrace:
+
+- Start: (3,3) → digit is **0**
+- Move left: (3,3) → (3,2) → digit is **7**
+- Move up: (3,2) → (2,2) → digit is **5**
+- Move right: (2,2) → (2,3) → digit is **5**
+- Move down: (2,3) → (3,3) → digit is **0**
+- Move right",0,512,bdd7df7993996e2c5372cac12ac05e64d83d9d306f1f70ed141d183221483fdf
+32-1,"To solve this problem, let's follow the movement step by step.
+
+We are given a 5x5 grid with handwritten digits. The grid is:
+
+```
+Row 1: 0 1 3 0 8
+Row 2: 5 2 5 5 6
+Row 3: 3 7 0 7 8
+Row 4: 8 5 5 2 7
+Row 5: 4 8 6 0 6
+```
+
+We start at **row 3, column 3**. Let's identify the starting position:
+
+- Row 3, Column 3 → The digit is **0** (from the third row, third column).
+
+Now, we follow the movement:
+
+1. **Move one cell left**  
+   From (3,3) → (3,2)  
+   The digit in (3,2) is **7**.
+
+2. **Move one cell up**  
+   From (3,2) → (2,2)  
+   The digit in (2,2) is **5**.
+
+3. **Move one cell right**  
+   From (2,2) → (2,3)  
+   The digit in (2,3) is **5**.
+
+4. **Move one cell down**  
+   From (2,3) → (3,3)  
+   The digit in (3,3) is **0**.
+
+5. **Move one cell right**  
+   From (3,3) → (3,4)  
+   The digit in (3,4) is **7**.
+
+So, the final position is row 3, column 4, and the digit is **7**.
+
+**Answer: 7**",1,374,391167ea8eeb8c3b6937ece9987c814f9961dccc1e1f0d81dd4d1d597b10b7aa
+33-0,"To solve this problem, let's follow the movement step by step.
+
+We are given a 5x5 grid with handwritten digits. The grid is structured as follows:
+
+```
+Row 1: 9 6 8 5 5
+Row 2: 8 6 2 0 9
+Row 3: 0 4 5 5 9
+Row 4: 9 3 0 5 2
+Row 5: 5 3 2 7 4
+```
+
+We start at **row 3, column 3**. Let's identify the digit at that position first.
+
+- Row 3, Column 3: The digit is **5**.
+
+Now, we follow the movement:
+
+1. **Move one cell left** from (3,3) → (3,2)
+   - Row 3, Column 2: The digit is **4**
+
+2. **Move one cell up** from (3,2) → (2,2)
+   - Row 2, Column 2: The digit is **6**
+
+3. **Move one cell left** from (2,2) → (2,1)
+   - Row 2, Column 1: The digit is **8**
+
+4. **Move one cell up** from (2,1) → (1,1)
+   - Row 1, Column 1: The digit is **9**
+
+5. **Move one cell right** from (1,1) → (1,2)
+   - Row 1, Column 2: The digit is **6**
+
+The question asks for the digit in **row 1, column 2**.
+
+Therefore, the answer is **6**.
+
+**Answer:** 6",1,370,8fe01b26fc483d191142d1f9f08faa38251710e5bb141f88b2f65ccb48e647ca
+33-1,"To solve this problem, let's follow the movement step by step.
+
+We are given a 5x5 grid with handwritten digits. The grid is structured as follows:
+
+```
+Row 1: 9 0 8 5 5
+Row 2: 8 6 2 0 9
+Row 3: 0 4 5 5 9
+Row 4: 9 3 0 5 2
+Row 5: 5 3 2 7 4
+```
+
+We start at **row 3, column 3**. Let's identify the digit at that position first.
+
+- Row 3, Column 3: The digit is **5**.
+
+Now, we follow the movement:
+
+1. **Move one cell left** from (3,3) → (3,2)
+   - Row 3, Column 2: The digit is **4**
+
+2. **Move one cell up** from (3,2) → (2,2)
+   - Row 2, Column 2: The digit is **6**
+
+3. **Move one cell left** from (2,2) → (2,1)
+   - Row 2, Column 1: The digit is **8**
+
+4. **Move one cell up** from (2,1) → (1,1)
+   - Row 1, Column 1: The digit is **9**
+
+5. **Move one cell right** from (1,1) → (1,2)
+   - Row 1, Column 2: The digit is **0**
+
+The question asks for the digit in **row 1, column 2**.
+
+Therefore, the answer is **0**.
+
+**Answer:** 0",1,370,68baffc6061b8fbb2b61346a3b1c3793cf1d7b9ce1f4955babc876acf67a6c4d
+34-0,"To solve this problem, let's follow the movement step by step.
+
+We are given a 5x5 grid with handwritten digits. The grid is structured as follows:
+
+```
+Row 1: 8 2 0 0 8
+Row 2: 6 3 5 4 6
+Row 3: 2 0 4 2 6
+Row 4: 1 0 5 2 8
+Row 5: 5 5 8 0 8
+```
+
+We start at **row 3, column 3**.
+
+### Step 1: Start at row 3, column 3
+- The digit in row 3, column 3 is **4**.
+
+### Step 2: Move one cell up
+- From (3,3) → (2,3)
+- The digit in row 2, column 3 is **5**.
+
+### Step 3: Move one cell up
+- From (2,3) → (1,3)
+- The digit in row 1, column 3 is **0**.
+
+### Step 4: Move one cell right
+- From (1,3) → (1,4)
+- The digit in row 1, column 4 is **0**.
+
+### Step 5: Move one cell down
+- From (1,4) → (2,4)
+- The digit in row 2, column 4 is **4**.
+
+### Step 6: Move one cell down
+- From (2,4) → (3,4)
+- The digit in row 3, column 4 is **2**.
+
+### Step 7: Move one cell down
+- From (3,4) → (4,4)
+- The digit in row 4, column 4 is **2**.
+
+---
+
+The handwritten digit in row 4, column 4 is **2**.
+
+**Answer: 2**",1,414,8bad9ac76a6bf8154fc14d3355b2583814a14a7a9b990b7addf75267b0b33196
+34-1,"To solve this problem, let's follow the movement step by step.
+
+We are given a 5x5 grid with handwritten digits. The grid is:
+
+```
+Row 1: 8 2 0 0 8
+Row 2: 6 3 5 4 6
+Row 3: 2 0 4 2 6
+Row 4: 1 0 5 0 8
+Row 5: 5 5 8 0 8
+```
+
+We start at **row 3, column 3**.
+
+### Step 1: Start at row 3, column 3
+- The digit in row 3, column 3 is **4**.
+
+### Step 2: Move one cell up
+- From (3,3) → (2,3)
+- The digit in row 2, column 3 is **5**
+
+### Step 3: Move one cell up
+- From (2,3) → (1,3)
+- The digit in row 1, column 3 is **0**
+
+### Step 4: Move one cell right
+- From (1,3) → (1,4)
+- The digit in row 1, column 4 is **0**
+
+### Step 5: Move one cell down
+- From (1,4) → (2,4)
+- The digit in row 2, column 4 is **4**
+
+### Step 6: Move one cell down
+- From (2,4) → (3,4)
+- The digit in row 3, column 4 is **2**
+
+### Step 7: Move one cell down
+- From (3,4) → (4,4)
+- The digit in row 4, column 4 is **0**
+
+---
+
+The handwritten digit in row 4, column 4 is **0**.
+
+**Answer: 0**",1,405,5da7ad65ca1c5e8d41b0e9d98683d0c45eed7bbc1ccd74563f11cf58430172b5
+35-0,"To solve this problem, let's follow the movement step by step.
+
+We are given a 5x5 grid with handwritten digits. The grid is:
+
+```
+Row 1: 5 8 9 0 8
+Row 2: 5 6 6 7 2
+Row 3: 5 6 5 4 8
+Row 4: 6 1 3 4 9
+Row 5: 6 3 5 7 1
+```
+
+We start at **row 3, column 3**.
+
+### Step 1: Start at row 3, column 3
+- The digit in row 3, column 3 is **5**.
+
+### Step 2: Move one cell down
+- From (3,3) → (4,3)
+- The digit in row 4, column 3 is **3**.
+
+### Step 3: Move one cell left
+- From (4,3) → (4,2)
+- The digit in row 4, column 2 is **1**.
+
+### Step 4: Move one cell down
+- From (4,2) → (5,2)
+- The digit in row 5, column 2 is **3**.
+
+### Step 5: Move one cell right
+- From (5,2) → (5,3)
+- The digit in row 5, column 3 is **5**.
+
+### Final Answer:
+The digit in row 5, column 4 is **7**.
+
+**Answer: 7**",1,335,f5560fffeda46dcff8e260df1f59a3bfc9cb28166918180ffc86092af748d895
+35-1,"To solve this problem, let's follow the movement step by step.
+
+We are given a 5x5 grid with handwritten digits. The grid is structured as follows:
+
+```
+Row 1: 5 8 9 0 8
+Row 2: 5 6 6 7 2
+Row 3: 5 6 5 4 8
+Row 4: 6 1 3 4 9
+Row 5: 6 3 5 9 1
+```
+
+We start at **row 3, column 3**.
+
+### Step 1: Start at row 3, column 3
+- The digit in row 3, column 3 is **5**.
+
+### Step 2: Move one cell down
+- From (3,3), move down to row 4, column 3.
+- The digit in row 4, column 3 is **3**.
+
+### Step 3: Move one cell left
+- From (4,3), move left to row 4, column 2.
+- The digit in row 4, column 2 is **1**.
+
+### Step 4: Move one cell down
+- From (4,2), move down to row 5, column 2.
+- The digit in row 5, column 2 is **3**.
+
+### Step 5: Move one cell right
+- From (5,2), move right to row 5, column 3.
+- The digit in row 5, column 3 is **5**.
+
+### Final Answer:
+The digit in row 5, column 4 is **9**.
+
+**Answer: 9**",1,358,f44824ad9007bd8e9c9ced5cb76405edd158540b0701efac31e008256ba46485

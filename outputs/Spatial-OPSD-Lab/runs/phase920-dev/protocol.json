@@ -1,0 +1,22 @@
+{
+  "phase": "development 913 only",
+  "code": "9f4ba7d70ca5bad043100b1508646cce39004423976b5756a73bab629e533f6c",
+  "arms": [
+    "coordinate",
+    "teacher",
+    "greedy"
+  ],
+  "previous": "c50e90ba3cf8fde14bf99a66d623a3292f4f1fca7dd27085255f730bef84adf7",
+  "source": "c20ce8e33b1fb91e34da04bcbacc3a828490e38ffe1e6b7bd72f55228f68905e",
+  "selection": "4a64e67ec980d392866d2ebc2118d6b2514730699ef8bc1c0e755f95c2f264de",
+  "dev": "81a95de625fb33a0389c2480a9e0f6086b9e15086622bed26820b48da9d2340e",
+  "epochs": 2,
+  "batch": 4,
+  "lr": 0.0001,
+  "weight_decay": 0,
+  "clip": 1.0,
+  "target": "CE on four frozen text planner prefix tokens r,c,; no digit labels; no EOS supervision",
+  "teacher": "add full vocabulary reverse KL at digit with teacher prefix",
+  "greedy": "add same KL only for fully greedy matching prefixes, no gradient on match mask",
+  "metric": "greedy first five characters, strict EOS separate, no location input at inference"
+}

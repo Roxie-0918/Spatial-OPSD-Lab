@@ -1,0 +1,47 @@
+{
+  "depth": [
+    {
+      "depth": 8,
+      "epoch": 1,
+      "params": 458752,
+      "peak": 5.199972629547119,
+      "both": 2,
+      "robust": 1,
+      "single": 8.5
+    },
+    {
+      "depth": 8,
+      "epoch": 4,
+      "params": 458752,
+      "peak": 5.199972629547119,
+      "both": 2,
+      "robust": 2,
+      "single": 8.0
+    },
+    {
+      "depth": 16,
+      "epoch": 1,
+      "params": 917504,
+      "peak": 6.354258060455322,
+      "both": 1,
+      "robust": 1,
+      "single": 9.5
+    },
+    {
+      "depth": 16,
+      "epoch": 4,
+      "params": 917504,
+      "peak": 6.354258060455322,
+      "both": 4,
+      "robust": 4,
+      "single": 11.5
+    }
+  ],
+  "repeat": {
+    "same_weights": false,
+    "first_norm": [
+      4.183836936950684,
+      4.183847427368164
+    ]
+  }
+}

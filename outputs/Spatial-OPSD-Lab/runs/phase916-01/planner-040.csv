@@ -1,0 +1,382 @@
+﻿id,raw,ended,tokens,image
+plan-40,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. **Move one cell up**  
+2. **Move one cell left**  
+3. **Move one cell up**  
+4. **Move one cell right**  
+5. **Move one cell left**  
+6. **Move one cell left**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move up**  
+- Row decreases by 1: 3 → 2  
+- Column stays the same: 3  
+- New position: (2, 3)
+
+---
+
+**Step 2: Move left**  
+- Column decreases by 1: 3 → 2  
+- Row stays the same: 2  
+- New position: (2, 2)
+
+---
+
+**Step 3: Move up**  
+- Row decreases by 1: 2 → 1  
+- Column stays the same: 2  
+- New position: (1, 2)
+
+---
+
+**Step 4: Move right**  
+- Column increases by 1: 2 → 3  
+- Row stays the same: 1  
+- New position: (1, 3)
+
+---
+
+**Step 5: Move left**  
+- Column decreases by 1: 3 → 2  
+- Row stays the same: 1  
+- New position: (1, 2)
+
+---
+
+**Step 6: Move left**  
+- Column decreases by 1: 2 → 1  
+- Row stays the same: 1  
+- New position: (1, 1)
+
+---
+
+### Final position: (1, 1)
+
+**Answer:** 1,1",1,400,
+plan-41,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. Move **one cell left**
+2. Move **one cell left**
+3. Move **one cell right**
+4. Move **one cell up**
+5. Move **one cell up**
+
+Let's go step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Left**: (3, 3) → (3, 2)  
+2. **Left**: (3, 2) → (3, 1)  
+3. **Right**: (3, 1) → (4, 1)  
+4. **Up**: (4, 1) → (4, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1) → (3, 1)",0,512,
+plan-42,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. **Right** → move one cell right  
+2. **Right** → move one cell right  
+3. **Down** → move one cell down  
+4. **Left** → move one cell left  
+5. **Up** → move one cell up  
+6. **Up** → move one cell up  
+
+Let’s track the position step by step.
+
+---
+
+### Start: (3, 3)
+
+#### Step 1: Move Right → (3, 4)
+
+#### Step 2: Move Right → (3, 5)
+
+#### Step 3: Move Down → (4, 5)
+
+#### Step 4: Move Left → (4, 4)
+
+#### Step 5: Move Up → (3, 4)
+
+#### Step 6: Move Up → (2, 4)
+
+---
+
+### Final position: **(2, 4)**
+
+**Answer:** 2,4",1,247,
+plan-43,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to move according to the following sequence:
+
+1. **One cell right**
+2. **One cell down**
+3. **One cell right**
+4. **One cell down**
+5. **One cell left**
+
+Let's go step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move one cell right**  
+→ (3, 3) → (3, 4)  
+**Current:** (3, 4)
+
+---
+
+**Step 2: Move one cell down**  
+→ (3, 4) → (4, 4)  
+**Current:** (4, 4)
+
+---
+
+**Step 3: Move one cell right**  
+→ (4, 4) → (4, 5)  
+**Current:** (4, 5)
+
+---
+
+**Step 4: Move one cell down**  
+→ (4, 5) → (5, 5)  
+**Current:** (5, 5)
+
+---
+
+**Step 5: Move one cell left**  
+→ (5, 5) → (5, 4)  
+**Current:** (5, 4)
+
+---
+
+### Final position: **(5, 4)**
+
+✅ Answer: **5,4**",1,312,
+plan-44,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow this sequence of moves:
+
+1. **Down**  
+2. **Up**  
+3. **Right**  
+4. **Up**  
+5. **Down**
+
+Let’s go step by step.
+
+---
+
+### Start: (3, 3)
+
+#### Step 1: Move **Down**  
+- Row increases by 1 → 3 + 1 = **4**  
+- Column stays the same → **3**  
+→ **(4, 3)**
+
+#### Step 2: Move **Up**  
+- Row decreases by 1 → 4 - 1 = **3**  
+- Column stays the same → **3**  
+→ **(3, 3)**
+
+#### Step 3: Move **Right**  
+- Row stays the same → **3**  
+- Column increases by 1 → 3 + 1 = **4**  
+→ **(3, 4)**
+
+#### Step 4: Move **Up**  
+- Row decreases by 1 → 3 - 1 = **2**  
+- Column stays the same → **4**  
+→ **(2, 4)**
+
+#### Step 5: Move **Down**  
+- Row increases by 1 → 2 + 1 = **3**  
+- Column stays the same → **4**  
+→ **(3, 4)**
+
+---
+
+### Final position: **(3, 4)**
+
+✅ Answer: **3,4**
+
+**3,4**",1,360,
+plan-45,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow this sequence of moves:
+
+1. **One cell right**  
+2. **One cell right**  
+3. **One cell down**  
+4. **One cell up**  
+5. **One cell left**
+
+Let’s go step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Right**: (3, 3) → (3, 4)  
+2. **Right**: (3, 4) → (3, 5)  
+3. **Down**: (3, 5) → (4, 5)  
+4. **Up**: (4, 5) → (3, 5)  
+5. **Left**: (3, 5) → (3, 4)
+
+Wait — let's double-check the movement:
+
+- Start: (3,3)
+- Move 1: Right → (3,4)
+- Move 2: Right → (3,5)
+- Move 3: Down → (4,5)
+- Move 4: Up → (3,5)
+- Move 5: Left → (3,4)
+
+So the final position is **(3,4)**.
+
+But wait — let's make sure we didn't misread the sequence.
+
+The instruction says:
+
+> Move one cell right, then one cell right, then one cell down, then one cell up, then one cell left.
+
+So:
+
+- Right: (3,3) → (3,4)
+- Right: (3,4) → (3,5)
+- Down: (3,5) → (4,5)
+- Up: (4,5) → (3,5)
+- Left: (3,5) → (3,4)
+
+So final position: **(3,4)**
+
+But let's verify the **row and column**:
+
+- Row: 3
+- Column: 4
+
+So the final row and column are **3,4**
+
+But wait — is there a possibility we misread the direction?
+
+Let’s re-express the moves clearly:
+
+1. **Right**: (3,3) → (3,4)  
+2. **Right**: (3,4) → (3",0,512,
+plan-46,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of movements:
+
+1. **Move one cell down**  
+2. **Move one cell left**  
+3. **Move one cell right**  
+4. **Move one cell left**  
+5. **Move one cell up**  
+6. **Move one cell left**
+
+Let’s track the position step by step.
+
+---
+
+### Start: (3, 3)
+
+---
+
+**Step 1: Move down**  
+- Row increases by 1 → 3 + 1 = **4**  
+- Column stays the same → **3**  
+→ Position: **(4, 3)**
+
+---
+
+**Step 2: Move left**  
+- Row stays the same → **4**  
+- Column decreases by 1 → 3 - 1 = **2**  
+→ Position: **(4, 2)**
+
+---
+
+**Step 3: Move right**  
+- Row stays the same → **4**  
+- Column increases by 1 → 2 + 1 = **3**  
+→ Position: **(4, 3)**
+
+---
+
+**Step 4: Move left**  
+- Row stays the same → **4**  
+- Column decreases by 1 → 3 - 1 = **2**  
+→ Position: **(4, 2)**
+
+---
+
+**Step 5: Move up**  
+- Row decreases by 1 → 4 - 1 = **3**  
+- Column stays the same → **2**  
+→ Position: **(3, 2)**
+
+---
+
+**Step 6: Move left**  
+- Row stays the same → **3**  
+- Column decreases by 1 → 2 - 1 = **1**  
+→ Position: **(3, 1)**
+
+---
+
+### Final position: **(3, 1)**
+
+✅ Answer: **3,1**
+
+**3,1**",1,442,
+plan-47,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to move according to the following sequence:
+
+1. Move **one cell down**
+2. Move **one cell right**
+3. Move **one cell left**
+4. Move **one cell left**
+5. Move **one cell left**
+
+Let's go step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Move down** → row increases by 1:  
+   → (4, 3)
+
+2. **Move right** → column increases by 1:  
+   → (4, 4)
+
+3. **Move left** → column decreases by 1:  
+   → (4, 3)
+
+4. **Move left** → column decreases by 1:  
+   → (4, 2)
+
+5. **Move left** → column decreases by 1:  
+   → (4, 1)
+
+---
+
+**Final position:** (4, 1)
+
+✅ Answer: **4,1**",1,245,

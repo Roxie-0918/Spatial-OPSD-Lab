@@ -4,6 +4,16 @@
 
 仓库收录项目源码、选定的实验回答和离线报告。模型权重、原始数据集、服务器环境与第三方训练仓库需另行准备。交互式 HTML 下载后用浏览器打开。
 
+## Phase 9.15–9.24 · 裁图教师能把定位能力传给整图学生吗？
+
+[工程交接与复现](HANDOFF.md) · [9.15–9.22 实验汇总](LOCAL_RESULTS.md) · [9.23–9.24 前缀与读数实验](PHASE923_924.md)
+
+在 [9.16 的 160 组独立留出路径](outputs/Spatial-OPSD-Lab/runs/phase916-01/report.md)上，使用预测裁图教师的学生比使用相同预测坐标整图教师的学生高 0.42 个百分点，配对 95% 区间为 [−1.04, +1.88]。首回答位置蒸馏的迁移收益尚未确认。
+
+[9.23](outputs/Spatial-OPSD-Lab/runs/phase923-prefix/report.md) 进一步比较按教师位置和按学生实际生成位置裁图。[9.24](outputs/Spatial-OPSD-Lab/runs/phase924-channel/report.md) 在同一批图上检查坐标表达及回答格式。路径加行列查询的基座首 token 两图得分为零，延长到 512 token 后有 20/64 组成功，另有 43 组至少一次截断。
+
+从仓库根目录用 Python 3.11 运行 `python -X utf8 -B -S verify_924.py` 即可从已保存预测复算。脚本不联网，不加载模型，并列出缺失的可选权重数量。
+
 ## Phase 9.10–9.14 · 算出位置和从图中读出数字
 
 [新路径验证](outputs/Spatial-OPSD-Lab/runs/phase914-01/report.md) · [逐格交互复查](outputs/Spatial-OPSD-Lab/runs/phase912-01/index.html) · [开发与复核步骤](outputs/Spatial-OPSD-Lab/PHASE9.md)

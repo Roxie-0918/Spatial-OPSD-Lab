@@ -1,0 +1,395 @@
+﻿id,raw,ended,tokens,image
+plan-64,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of movements:
+
+1. **Up** → one cell up  
+2. **Left** → one cell left  
+3. **Down** → one cell down  
+4. **Right** → one cell right  
+5. **Up** → one cell up  
+6. **Right** → one cell right  
+
+We need to track the position after each step.
+
+---
+
+### Step-by-step:
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move Up**  
+- Row: 3 - 1 = 2  
+- Column: 3  
+- **Position: (2, 3)**
+
+---
+
+**Step 2: Move Left**  
+- Row: 2  
+- Column: 3 - 1 = 2  
+- **Position: (2, 2)**
+
+---
+
+**Step 3: Move Down**  
+- Row: 2 + 1 = 3  
+- Column: 2  
+- **Position: (3, 2)**
+
+---
+
+**Step 4: Move Right**  
+- Row: 3  
+- Column: 2 + 1 = 3  
+- **Position: (3, 3)**
+
+---
+
+**Step 5: Move Up**  
+- Row: 3 - 1 = 2  
+- Column: 3  
+- **Position: (2, 3)**
+
+---
+
+**Step 6: Move Right**  
+- Row: 2  
+- Column: 3 + 1 = 4  
+- **Position: (2, 4)**
+
+---
+
+### Final position: **(2, 4)**
+
+✅ Answer: **2,4**",1,396,
+plan-65,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of moves:
+
+1. **Move one cell right**  
+2. **Move one cell left**  
+3. **Move one cell down**  
+4. **Move one cell up**  
+5. **Move one cell up**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move one cell right**  
+→ (3, 3 + 1) = (3, 4)
+
+---
+
+**Step 2: Move one cell left**  
+→ (3, 4 - 1) = (3, 3)
+
+---
+
+**Step 3: Move one cell down**  
+→ (3 + 1, 3) = (4, 3)
+
+---
+
+**Step 4: Move one cell up**  
+→ (4 - 1, 3) = (3, 3)
+
+---
+
+**Step 5: Move one cell up**  
+→ (3 - 1, 3) = (2, 3)
+
+---
+
+**Final position:** (2, 3)
+
+✅ Answer: **2,3**",1,283,
+plan-66,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. **Left**  
+2. **Down**  
+3. **Left**  
+4. **Down**  
+5. **Right**  
+6. **Up**
+
+Let’s track the position step by step.
+
+---
+
+### Start: (3, 3)
+
+#### Step 1: Move **Left**  
+- From (3,3) → (3,2)  
+- **New position: (3,2)**
+
+#### Step 2: Move **Down**  
+- From (3,2) → (4,2)  
+- **New position: (4,2)**
+
+#### Step 3: Move **Left**  
+- From (4,2) → (4,1)  
+- **New position: (4,1)**
+
+#### Step 4: Move **Down**  
+- From (4,1) → (5,1)  
+- **New position: (5,1)**
+
+#### Step 5: Move **Right**  
+- From (5,1) → (5,2)  
+- **New position: (5,2)**
+
+#### Step 6: Move **Up**  
+- From (5,2) → (4,2)  
+- **New position: (4,2)**
+
+---
+
+### Final position: **(4,2)**
+
+✅ **Answer: 4,2**",1,343,
+plan-67,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow this sequence of moves:
+
+1. **Up** (1 cell up)  
+2. **Right** (1 cell right)  
+3. **Left** (1 cell left)  
+4. **Up** (1 cell up)  
+5. **Down** (1 cell down)
+
+Let’s track the position step by step.
+
+---
+
+### Start: (3, 3)
+
+#### Step 1: Move **up** → (2, 3)
+
+#### Step 2: Move **right** → (2, 4)
+
+#### Step 3: Move **left** → (2, 3)
+
+#### Step 4: Move **up** → (1, 3)
+
+#### Step 5: Move **down** → (2, 3)
+
+---
+
+### Final position: (2, 3)
+
+But wait — let's double-check the movement:
+
+- Start: (3,3)
+- Up: (2,3)
+- Right: (2,4)
+- Left: (2,3)
+- Up: (1,3)
+- Down: (2,3)
+
+So after the 5th move, we are at **(2,3)**.
+
+✅ Final row: 2  
+✅ Final column: 3
+
+**Answer: 2,3**",1,320,
+plan-68,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of movements:
+
+1. Move **one cell down**
+2. Move **one cell left**
+3. Move **one cell left**
+4. Move **one cell down**
+5. Move **one cell up**
+6. Move **one cell down**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move down**  
+→ (3+1, 3) = (4, 3)
+
+---
+
+**Step 2: Move left**  
+→ (4, 3-1) = (4, 2)
+
+---
+
+**Step 3: Move left**  
+→ (4, 2-1) = (4, 1)
+
+---
+
+**Step 4: Move down**  
+→ (4+1, 1) = (5, 1)
+
+---
+
+**Step 5: Move up**  
+→ (5-1, 1) = (4, 1)
+
+---
+
+**Step 6: Move down**  
+→ (4+1, 1) = (5, 1)
+
+---
+
+**Final position:** (5, 1)
+
+✅ Answer: **5,1**
+
+**5,1**",1,305,
+plan-69,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow a sequence of movements:
+
+1. **Move one cell down**
+2. **Move one cell right**
+3. **Move one cell down**
+4. **Move one cell up**
+5. **Move one cell left**
+6. **Move one cell right**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+---
+
+**Step 1: Move down**  
+- Row increases by 1 → 3 + 1 = 4  
+- Column stays the same → 3  
+- **New position: (4, 3)**
+
+---
+
+**Step 2: Move right**  
+- Row stays the same → 4  
+- Column increases by 1 → 3 + 1 = 4  
+- **New position: (4, 4)**
+
+---
+
+**Step 3: Move down**  
+- Row increases by 1 → 4 + 1 = 5  
+- Column stays the same → 4  
+- **New position: (5, 4)**
+
+---
+
+**Step 4: Move up**  
+- Row decreases by 1 → 5 - 1 = 4  
+- Column stays the same → 4  
+- **New position: (4, 4)**
+
+---
+
+**Step 5: Move left**  
+- Row stays the same → 4  
+- Column decreases by 1 → 4 - 1 = 3  
+- **New position: (4, 3)**
+
+---
+
+**Step 6: Move right**  
+- Row stays the same → 4  
+- Column increases by 1 → 3 + 1 = 4  
+- **Final position: (4, 4)**
+
+---
+
+✅ Final position: **(4, 4)**
+
+**Answer:** 4,4",1,425,
+plan-70,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We follow this sequence of moves:
+
+1. **Up** → move one cell up  
+2. **Left** → move one cell left  
+3. **Down** → move one cell down  
+4. **Right** → move one cell right  
+5. **Left** → move one cell left  
+6. **Up** → move one cell up  
+
+We need to track the position after each move.
+
+---
+
+### Step-by-step:
+
+**Start:** (3, 3)
+
+1. **Up**: Move up → row decreases by 1  
+   → (2, 3)
+
+2. **Left**: Move left → column decreases by 1  
+   → (2, 2)
+
+3. **Down**: Move down → row increases by 1  
+   → (3, 2)
+
+4. **Right**: Move right → column increases by 1  
+   → (3, 3)
+
+5. **Left**: Move left → column decreases by 1  
+   → (3, 2)
+
+6. **Up**: Move up → row decreases by 1  
+   → (2, 2)
+
+---
+
+### Final position: (2, 2)
+
+**Answer:** 2,2",1,297,
+plan-71,"We are given a 5×5 grid, with rows increasing from top to bottom (1 to 5) and columns increasing from left to right (1 to 5). We start at **row 3, column 3**.
+
+We are to follow a sequence of moves:
+
+1. Move **one cell right**
+2. Move **one cell up**
+3. Move **one cell up**
+4. Move **one cell down**
+5. Move **one cell up**
+
+Let’s track the position step by step.
+
+---
+
+**Start:** (3, 3)
+
+1. **Right**: (3, 3) → (3, 4)  
+2. **Up**: (3, 4) → (4, 4)  
+3. **Up**: (4, 4) → (4, 3)  
+4. **Down**: (4, 3) → (5, 3)  
+5. **Up**: (5, 3) → (5, 2)
+
+---
+
+**Final position:** (5, 2)
+
+So, the final row and column are:
+
+**5, 2**
+
+✅ Answer: **5,2**",1,245,

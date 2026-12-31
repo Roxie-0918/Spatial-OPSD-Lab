@@ -1,0 +1,38 @@
+{
+  "panel": "development",
+  "models": [
+    "base"
+  ],
+  "weights": {
+    "base": "base"
+  },
+  "source": "987256e97ce4f7b5d21994cb6c6cc26bd085c15ffe8e54264840ad3bf5a7082e",
+  "manifest": "81a95de625fb33a0389c2480a9e0f6086b9e15086622bed26820b48da9d2340e",
+  "reused": {},
+  "code": {
+    "phase915_design.py": "d7f03273b8f24ed6f47c5736db5718fe5c329a316af50b141dc02cd7e1378796",
+    "phase915_run.py": "8dc162257043aa5ad4b09076dcc1c5768ba2417ef571d1776c4e75e6b73e06b8",
+    "phase915_report.py": "4dd72ad6b4ed7045fcd61b8a2bb6c8f48debef0ffdb83aca048c596465953356",
+    "phase914_run.py": "6d2e66bd00c9391d35e71a8b2d8dde130d6ce6a01874efcc5990ee8671487f60",
+    "phase914_design.py": "2f23bfa455358f80cd86689ad27a3faf3a541c63766563d4d5f962f010fc58b1",
+    "phase913_replay.py": "fdb5c9e574fecc753f0783ca29d635424625e0e7a1daadab9f10e48040f80ebf",
+    "phase913_design.py": "b73ea71d62cdfa460f85717ee98201c34215f42778c81d468c126d1ef8e45271",
+    "phase912_design.py": "d3ec14cc156e45723b5b3bb7638fe45bce7a15e4c2ff006f679bb73c87d269cc",
+    "phase912_run.py": "f28a9e5127b1e9c7f80c1a5db702b35bb0c8fe1b9aa13dd320eb6a4c0a31778b",
+    "phase96_eval.py": "14ecd859d2dabb699968ca0705c6a1fea3633fc8fb91027a1346ccd5ff95c4d0",
+    "phase94_grids.py": "79f4f737001e1830db4392dd9e9d553bcdc5c1d50b0c63119c71747f30b9c20d",
+    "phase95_data.py": "52f5a01080e6c7f3d94a3c63bfdd07038f49c64827815c4487d4f5b20680475c"
+  },
+  "primary": "base planned minus whole, both original and target edit correct, all boards",
+  "secondary": "oracle tile minus oracle whole, paired reader diagnostics, prompt controls",
+  "invalid": "no fallback; score both predicted readers as failures",
+  "planner": 512,
+  "reason": 512,
+  "direct": 512,
+  "read": 6,
+  "batch": 8,
+  "bootstrap": 5000,
+  "seed": 91503,
+  "strata": "length x inner/outer, boards paired; seeds averaged within board",
+  "policy": "9.14 terminal parser and EOS; dev only; no selection on a test panel"
+}

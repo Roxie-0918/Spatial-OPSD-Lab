@@ -1,0 +1,31 @@
+{
+  "models": [
+    "base",
+    "matched-913",
+    "matched-916",
+    "matched-917",
+    "swapped-913",
+    "swapped-916",
+    "swapped-917"
+  ],
+  "split": "ee3204053394be104f9c77347bfff38da009d725cfb9dd380d1ecd347c212440",
+  "teacher": "frozen base on annotated crop, matched vs swapped",
+  "student": "full image with normalized box query",
+  "epochs": 2,
+  "batch": 4,
+  "lr": 0.0001,
+  "clip": 1.0,
+  "decay": 0,
+  "metric": "both answers correct per held-out image, normalized exact with Phase 9 aliases, greedy EOS <= 10",
+  "scope": "exploratory COCO128 previously used, no claim of unseen dataset",
+  "code": {
+    "phase919_run.py": "f9fb4226613a728dbe181cfc615c4ddbd77c1fc8efa6deb79c0463f1700f1807",
+    "phase919_report.py": "082b11f7a84b54ec4cb1fe3f906040be0ad695a9ff0981f8d4e730356851b54a",
+    "phase919_design.py": "fbc81efba166c9e81a53f5db0802002e2e77be2e450e96f60daee629200db035",
+    "phase916_run.py": "3502fa62a9b6faa00953584d2c0088e3b35b1f69493fa086b910d93a76a79420",
+    "phase914_run.py": "6d2e66bd00c9391d35e71a8b2d8dde130d6ce6a01874efcc5990ee8671487f60",
+    "phase98_cache.py": "39bab61c9222e13da616162b19134d883c6600a88c73c5c9555516b7cdef8285",
+    "phase97_probe.py": "fd91d63c2f2184efc7ab59a7f5d4763a45cb7b7c90b4a58afad06e260bdf1a1d",
+    "phase9_data.py": "39d2dc4c6bf7efeaf2be043b1145062b20261c558b2c431717d0aca8b93fa6d3"
+  }
+}

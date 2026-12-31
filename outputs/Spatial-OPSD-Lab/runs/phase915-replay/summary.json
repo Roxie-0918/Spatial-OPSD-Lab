@@ -1,0 +1,230 @@
+{
+  "base": {
+    "total": {
+      "valid": 27,
+      "plan_ok": 24,
+      "direct": 0,
+      "whole": 15,
+      "planned": 22,
+      "oracle": 18,
+      "tile": 30,
+      "wrong_selected_read": 3,
+      "n": 32
+    },
+    "inner": {
+      "valid": 14,
+      "plan_ok": 12,
+      "direct": 0,
+      "whole": 5,
+      "planned": 11,
+      "oracle": 6,
+      "tile": 15,
+      "wrong_selected_read": 2,
+      "n": 16
+    },
+    "correct_location": {
+      "valid": 24,
+      "plan_ok": 24,
+      "direct": 0,
+      "whole": 15,
+      "planned": 22,
+      "oracle": 15,
+      "tile": 22,
+      "wrong_selected_read": 0,
+      "n": 24
+    },
+    "contrasts": {
+      "planned-whole": [
+        21.88,
+        6.25,
+        37.5
+      ],
+      "tile-oracle": [
+        37.5,
+        18.75,
+        56.25
+      ],
+      "tile-planned": [
+        25.0,
+        12.5,
+        40.62
+      ],
+      "whole-direct": [
+        46.88,
+        31.25,
+        62.5
+      ]
+    }
+  },
+  "correction": {
+    "total": {
+      "valid": 84,
+      "plan_ok": 80,
+      "direct": 3,
+      "whole": 45,
+      "planned": 74,
+      "oracle": 50,
+      "tile": 90,
+      "wrong_selected_read": 3,
+      "n": 96
+    },
+    "inner": {
+      "valid": 42,
+      "plan_ok": 39,
+      "direct": 0,
+      "whole": 19,
+      "planned": 36,
+      "oracle": 20,
+      "tile": 45,
+      "wrong_selected_read": 3,
+      "n": 48
+    },
+    "correct_location": {
+      "valid": 80,
+      "plan_ok": 80,
+      "direct": 3,
+      "whole": 45,
+      "planned": 74,
+      "oracle": 45,
+      "tile": 74,
+      "wrong_selected_read": 0,
+      "n": 80
+    },
+    "contrasts": {
+      "planned-whole": [
+        30.21,
+        12.5,
+        47.92
+      ],
+      "tile-oracle": [
+        41.67,
+        22.92,
+        60.42
+      ],
+      "tile-planned": [
+        16.67,
+        6.25,
+        29.17
+      ],
+      "whole-direct": [
+        43.75,
+        28.12,
+        60.42
+      ]
+    }
+  },
+  "uniform": {
+    "total": {
+      "valid": 83,
+      "plan_ok": 79,
+      "direct": 3,
+      "whole": 45,
+      "planned": 73,
+      "oracle": 50,
+      "tile": 90,
+      "wrong_selected_read": 3,
+      "n": 96
+    },
+    "inner": {
+      "valid": 42,
+      "plan_ok": 39,
+      "direct": 0,
+      "whole": 20,
+      "planned": 36,
+      "oracle": 20,
+      "tile": 45,
+      "wrong_selected_read": 3,
+      "n": 48
+    },
+    "correct_location": {
+      "valid": 79,
+      "plan_ok": 79,
+      "direct": 3,
+      "whole": 45,
+      "planned": 73,
+      "oracle": 45,
+      "tile": 73,
+      "wrong_selected_read": 0,
+      "n": 79
+    },
+    "contrasts": {
+      "planned-whole": [
+        29.17,
+        12.5,
+        45.83
+      ],
+      "tile-oracle": [
+        41.67,
+        22.92,
+        60.42
+      ],
+      "tile-planned": [
+        17.71,
+        6.25,
+        30.21
+      ],
+      "whole-direct": [
+        43.75,
+        28.12,
+        60.42
+      ]
+    }
+  },
+  "inverse": {
+    "total": {
+      "valid": 84,
+      "plan_ok": 79,
+      "direct": 3,
+      "whole": 47,
+      "planned": 73,
+      "oracle": 51,
+      "tile": 90,
+      "wrong_selected_read": 3,
+      "n": 96
+    },
+    "inner": {
+      "valid": 43,
+      "plan_ok": 40,
+      "direct": 0,
+      "whole": 21,
+      "planned": 37,
+      "oracle": 21,
+      "tile": 45,
+      "wrong_selected_read": 3,
+      "n": 48
+    },
+    "correct_location": {
+      "valid": 79,
+      "plan_ok": 79,
+      "direct": 3,
+      "whole": 47,
+      "planned": 73,
+      "oracle": 47,
+      "tile": 73,
+      "wrong_selected_read": 0,
+      "n": 79
+    },
+    "contrasts": {
+      "planned-whole": [
+        27.08,
+        10.42,
+        43.75
+      ],
+      "tile-oracle": [
+        40.62,
+        21.88,
+        59.38
+      ],
+      "tile-planned": [
+        17.71,
+        6.25,
+        30.21
+      ],
+      "whole-direct": [
+        45.83,
+        30.21,
+        62.5
+      ]
+    }
+  }
+}

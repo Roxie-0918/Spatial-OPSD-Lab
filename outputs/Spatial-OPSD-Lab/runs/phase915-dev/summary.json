@@ -1,0 +1,83 @@
+{
+  "base": {
+    "total": {
+      "valid": 42,
+      "plan_ok": 40,
+      "direct": 1,
+      "whole": 21,
+      "planned": 37,
+      "oracle": 25,
+      "tile": 45,
+      "wrong_selected_read": 2,
+      "reason": 27,
+      "wrong": 0,
+      "wrong_read": 46,
+      "direct_all": 1,
+      "whole_all": 20,
+      "planned_all": 37,
+      "oracle_all": 24,
+      "tile_all": 45,
+      "n": 48
+    },
+    "inner": {
+      "valid": 20,
+      "plan_ok": 19,
+      "direct": 0,
+      "whole": 9,
+      "planned": 18,
+      "oracle": 10,
+      "tile": 23,
+      "wrong_selected_read": 1,
+      "reason": 10,
+      "wrong": 0,
+      "wrong_read": 22,
+      "direct_all": 0,
+      "whole_all": 8,
+      "planned_all": 18,
+      "oracle_all": 9,
+      "tile_all": 23,
+      "n": 24
+    },
+    "correct_location": {
+      "valid": 40,
+      "plan_ok": 40,
+      "direct": 1,
+      "whole": 21,
+      "planned": 37,
+      "oracle": 21,
+      "tile": 37,
+      "wrong_selected_read": 0,
+      "reason": 21,
+      "wrong": 0,
+      "wrong_read": 38,
+      "direct_all": 1,
+      "whole_all": 20,
+      "planned_all": 37,
+      "oracle_all": 20,
+      "tile_all": 37,
+      "n": 40
+    },
+    "contrasts": {
+      "planned-whole": [
+        33.33,
+        20.83,
+        47.92
+      ],
+      "tile-oracle": [
+        41.67,
+        27.08,
+        56.25
+      ],
+      "tile-planned": [
+        16.67,
+        8.33,
+        27.08
+      ],
+      "whole-direct": [
+        41.67,
+        27.08,
+        56.25
+      ]
+    }
+  }
+}

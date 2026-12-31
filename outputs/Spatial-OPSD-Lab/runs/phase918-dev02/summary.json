@@ -1,0 +1,196 @@
+{
+  "tiny": [
+    {
+      "mode": "route",
+      "step": "0",
+      "both": 1,
+      "match": 4,
+      "kl": 9.723964180797338
+    },
+    {
+      "mode": "route",
+      "step": "8",
+      "both": 1,
+      "match": 4,
+      "kl": 9.428337063640356
+    },
+    {
+      "mode": "route",
+      "step": "40",
+      "both": 1,
+      "match": 8,
+      "kl": 8.887565865181386
+    },
+    {
+      "mode": "route",
+      "step": "80",
+      "both": 1,
+      "match": 10,
+      "kl": 7.425979942083359
+    },
+    {
+      "mode": "route",
+      "step": "120",
+      "both": 3,
+      "match": 17,
+      "kl": 5.024573295304435
+    },
+    {
+      "mode": "reader",
+      "step": "0",
+      "both": 7,
+      "match": 15,
+      "kl": 4.371210517331491
+    },
+    {
+      "mode": "reader",
+      "step": "8",
+      "both": 7,
+      "match": 15,
+      "kl": 4.347760478347766
+    },
+    {
+      "mode": "reader",
+      "step": "40",
+      "both": 7,
+      "match": 18,
+      "kl": 3.6309344481247052
+    },
+    {
+      "mode": "reader",
+      "step": "80",
+      "both": 10,
+      "match": 23,
+      "kl": 1.8003860653358803
+    },
+    {
+      "mode": "reader",
+      "step": "120",
+      "both": 11,
+      "match": 27,
+      "kl": 1.2637924753791636
+    }
+  ],
+  "gates": {
+    "natural-uniform": {
+      "wrong": 7,
+      "weight": 1.000000000000002,
+      "ess": 119.99999999999983,
+      "both": 59,
+      "robust": 56,
+      "difference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "natural-confidence": {
+      "wrong": 7,
+      "weight": 1.1292483423338568,
+      "ess": 111.51314331811199,
+      "both": 58,
+      "robust": 55,
+      "difference": [
+        -0.69,
+        -2.08,
+        0.0
+      ]
+    },
+    "natural-tv": {
+      "wrong": 7,
+      "weight": 0.05137177797534782,
+      "ess": 113.14873016123744,
+      "both": 58,
+      "robust": 58,
+      "difference": [
+        -0.69,
+        -2.08,
+        0.0
+      ]
+    },
+    "natural-joint": {
+      "wrong": 7,
+      "weight": 0.058992355243184816,
+      "ess": 104.24659298063223,
+      "both": 57,
+      "robust": 57,
+      "difference": [
+        -1.39,
+        -3.47,
+        0.0
+      ]
+    },
+    "natural-random": {
+      "wrong": 7,
+      "weight": 0.7813727149043818,
+      "ess": 113.1487301612375,
+      "both": 59,
+      "robust": 59,
+      "difference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "stress-uniform": {
+      "wrong": 35,
+      "weight": 1.000000000000002,
+      "ess": 119.99999999999983,
+      "both": 63,
+      "robust": 60,
+      "difference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "stress-confidence": {
+      "wrong": 35,
+      "weight": 1.1036026233851057,
+      "ess": 112.42368759764366,
+      "both": 63,
+      "robust": 60,
+      "difference": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "stress-tv": {
+      "wrong": 35,
+      "weight": 0.06739603551945765,
+      "ess": 87.84563311854922,
+      "both": 61,
+      "robust": 57,
+      "difference": [
+        -1.39,
+        -6.25,
+        1.39
+      ]
+    },
+    "stress-joint": {
+      "wrong": 35,
+      "weight": 0.07843700226447455,
+      "ess": 80.62395774057532,
+      "both": 62,
+      "robust": 57,
+      "difference": [
+        -0.69,
+        -6.25,
+        4.17
+      ]
+    },
+    "stress-random": {
+      "wrong": 35,
+      "weight": 0.9404089218674744,
+      "ess": 87.84563311854913,
+      "both": 64,
+      "robust": 60,
+      "difference": [
+        0.69,
+        0.0,
+        2.08
+      ]
+    }
+  }
+}

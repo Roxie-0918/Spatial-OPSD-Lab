@@ -1,0 +1,14 @@
+{
+  "inputs": {
+    "protocol": "c50e90ba3cf8fde14bf99a66d623a3292f4f1fca7dd27085255f730bef84adf7",
+    "selection": "4a64e67ec980d392866d2ebc2118d6b2514730699ef8bc1c0e755f95c2f264de",
+    "teacher": "c20ce8e33b1fb91e34da04bcbacc3a828490e38ffe1e6b7bd72f55228f68905e",
+    "initial": "802a6eb99412e639dc2d06f3fbf7b9a8654db9f7574c77c5af62d886ef1142b8"
+  },
+  "weights": "3636cac9e09e1ed56dbc00c2b9b6c4aa1bd3c469259e9a1dc86c3e71242c09e9",
+  "adapter": "4248f953650512c6db1908cd2d71c77ca9eb6acec6f2813124c1c5a2dfbfac24",
+  "steps": "7807b5e930cdbf52a802875cd19f8ed85c8522a4549119315f7ff49f0edf71be",
+  "drift": 0.0,
+  "seconds": 12.672000000005937,
+  "peak": 5.2122673988342285
+}

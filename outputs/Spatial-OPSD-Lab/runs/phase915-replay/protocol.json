@@ -1,0 +1,61 @@
+{
+  "panel": "replay",
+  "models": [
+    "base",
+    "correction-913",
+    "correction-916",
+    "correction-917",
+    "uniform-913",
+    "uniform-916",
+    "uniform-917",
+    "inverse-913",
+    "inverse-916",
+    "inverse-917"
+  ],
+  "weights": {
+    "base": "base",
+    "correction-913": "05e0de907b84fd2a5860aa2c55498b5d24eeac8d0872ac4706d4b7208eea07b1",
+    "correction-916": "c98613d3d08b34f48a9e3e85eea023b229c5f9ba495f506157f2efa7e825fb43",
+    "correction-917": "1265965a9a91d12a3622d414f721a0d32c0b3e7ddb445d26557ee312b29f1962",
+    "uniform-913": "c5eab7c0dc21d3487ef46c332873d045e789de36fea858ff5309170148fe5deb",
+    "uniform-916": "c5631ae905ed94d702cbdb1870c53a1bf65139abf9f997448ab935e4b0e03250",
+    "uniform-917": "1bf568c9f8981410f18be92ff64481154f97102377ffef724a9f83ed4c273a15",
+    "inverse-913": "2d549d9e89995f177863c8866d076ada8a80592479a9a7baf660ee68a98d7786",
+    "inverse-916": "e969aa9e9ea7240592e24c9c1fce81851cc9e794555f1f54a4dc46eb5eba822c",
+    "inverse-917": "f3b46372eadd909c335558be91810fe9477a3aeb9222c3641c997b9741444466"
+  },
+  "source": "987256e97ce4f7b5d21994cb6c6cc26bd085c15ffe8e54264840ad3bf5a7082e",
+  "manifest": "d6af141f80fbd32e15187f76c53428d634c4f4206b900dfdb5ae9fe29ff3168b",
+  "reused": {
+    "base": "c11b98678fd5136ccf362bce853e2f97ae58f47bd5558f58f1ba3b9cb792acd0",
+    "correction-913": "560f3dcf3ef0bbbbd0fbc721a1ba77e8ec11e84e70513d7d9395e99450847a74",
+    "correction-916": "16f163a5de59d6ad9479fe248014dbbca29e6ac08c52a8a9c153a3f60e5a238a",
+    "correction-917": "64f0b26d7073459e8e11e1b8842a66838a889b1e62f1ad73ea438eda06c95a23"
+  },
+  "code": {
+    "phase915_design.py": "d7f03273b8f24ed6f47c5736db5718fe5c329a316af50b141dc02cd7e1378796",
+    "phase915_run.py": "8dc162257043aa5ad4b09076dcc1c5768ba2417ef571d1776c4e75e6b73e06b8",
+    "phase915_report.py": "4dd72ad6b4ed7045fcd61b8a2bb6c8f48debef0ffdb83aca048c596465953356",
+    "phase914_run.py": "6d2e66bd00c9391d35e71a8b2d8dde130d6ce6a01874efcc5990ee8671487f60",
+    "phase914_design.py": "2f23bfa455358f80cd86689ad27a3faf3a541c63766563d4d5f962f010fc58b1",
+    "phase913_replay.py": "fdb5c9e574fecc753f0783ca29d635424625e0e7a1daadab9f10e48040f80ebf",
+    "phase913_design.py": "b73ea71d62cdfa460f85717ee98201c34215f42778c81d468c126d1ef8e45271",
+    "phase912_design.py": "d3ec14cc156e45723b5b3bb7638fe45bce7a15e4c2ff006f679bb73c87d269cc",
+    "phase912_run.py": "f28a9e5127b1e9c7f80c1a5db702b35bb0c8fe1b9aa13dd320eb6a4c0a31778b",
+    "phase96_eval.py": "14ecd859d2dabb699968ca0705c6a1fea3633fc8fb91027a1346ccd5ff95c4d0",
+    "phase94_grids.py": "79f4f737001e1830db4392dd9e9d553bcdc5c1d50b0c63119c71747f30b9c20d",
+    "phase95_data.py": "52f5a01080e6c7f3d94a3c63bfdd07038f49c64827815c4487d4f5b20680475c"
+  },
+  "primary": "base planned minus whole, both original and target edit correct, all boards",
+  "secondary": "oracle tile minus oracle whole, paired reader diagnostics, prompt controls",
+  "invalid": "no fallback; score both predicted readers as failures",
+  "planner": 512,
+  "reason": 512,
+  "direct": 512,
+  "read": 6,
+  "batch": 8,
+  "bootstrap": 5000,
+  "seed": 91503,
+  "strata": "length x inner/outer, boards paired; seeds averaged within board",
+  "policy": "9.14 terminal parser and EOS; dev only; no selection on a test panel"
+}
